@@ -1,0 +1,333 @@
+{
+ "title": "O barco afundido",
+ "names": [
+  "o barco afundido",
+  "barco afundido",
+  "o pecio",
+  "pecio",
+  "a aventura submarina",
+  "aventura submarina"
+ ],
+ "about": "Atrapado nun pecio no fondo do mar: atopa unha saída. Baseado en Underwater Adventure de Åke Forslund.",
+ "intro": [
+  "O mergullo en pecios sempre foi a túa paixón, e un barco afundido en tan bo estado é tentador de máis para deixalo.",
+  "Atopas unha escotilla aberta, deixas caer a lanterna e nadas tras ela. Xusto cando a atravesas, algo tira das túas costas, e a pesada escotilla péchase de golpe enriba de ti. Un ferrollo encaixa no seu sitio.",
+  "Estás atrapado."
+ ],
+ "win": [
+  "A escotilla ábrese e, moi arriba, o sol brilla a través da auga. Es libre!",
+  "Mentres subes amodo cara á superficie, miras o barco que te tivo atrapado. Desde aquí fóra parece moi tranquilo. Escápanse unhas burbullas cando ris aliviado dentro da máscara."
+ ],
+ "rooms": {
+  "cabin": {
+   "name": "o camarote",
+   "names": [
+    "camarote",
+    "o cuarto escuro",
+    "o primeiro cuarto"
+   ],
+   "description": "Estás nun camarote pequeno. Unha luz azulada entra por un ollo de boi, e as paredes son de metal espido."
+  },
+  "corridor": {
+   "name": "o corredor",
+   "names": [
+    "corredor",
+    "o pasillo",
+    "pasillo"
+   ],
+   "description": "Un corredor escuro, case sen adornos. Mamparos a ambos os lados e, ao fondo, unha escaleira que sobe e baixa."
+  },
+  "galley": {
+   "name": "a cociña",
+   "names": [
+    "cociña",
+    "a cambusa",
+    "cambusa"
+   ],
+   "description": "A cociña do barco. O chan está cheo de cascallos, potas e tixolas tiradas xunto á parede, e o fogón oxidado xa frixiu o seu último ovo."
+  },
+  "bridge": {
+   "name": "a ponte",
+   "names": [
+    "ponte",
+    "a timoneira",
+    "arriba"
+   ],
+   "description": "Isto era a ponte: a parte dianteira está esmagada, pero ao fondo unha fila de mandos e indicadores oxídase lentamente na auga salgada."
+  },
+  "captain": {
+   "name": "o camarote do capitán",
+   "names": [
+    "camarote do capitán",
+    "o cuarto do capitán",
+    "capitán"
+   ],
+   "description": "Un camarote algo máis grande, cun escritorio aparafusado ao chan. O que antes eran libros xace no chan coma unha papa gris. Baixo o teito hai unha pequena bolsa de aire."
+  },
+  "engine": {
+   "name": "a sala de máquinas",
+   "names": [
+    "sala de máquinas",
+    "as máquinas",
+    "abaixo"
+   ],
+   "description": "Unha morea de maquinaria oxidada. Ata a auga semella sucia aquí abaixo."
+  },
+  "outside": {
+   "name": "mar aberto",
+   "names": [
+    "o mar",
+    "alta mar"
+   ],
+   "description": "O mar aberto, co sol moi arriba."
+  }
+ },
+ "items": {
+  "torch": {
+   "name": "a lanterna",
+   "names": [
+    "lanterna",
+    "a lámpada",
+    "lámpada",
+    "a luz"
+   ],
+   "here": "A túa lanterna está no chan e proxecta un débil cono de luz.",
+   "description": "A túa fiel lanterna. Tela desde sempre e nunca te deixou tirado."
+  },
+  "thing": {
+   "name": "o trebello",
+   "names": [
+    "trebello",
+    "o trebello do recanto",
+    "a cousa"
+   ],
+   "here": "Hai un trebello no recanto.",
+   "description": "É un trebello. Mellor non pensar moito niso."
+  },
+  "plaque": {
+   "name": "o cartaz",
+   "names": [
+    "cartaz",
+    "o póster",
+    "póster",
+    "o letreiro"
+   ],
+   "here": "Xunto a un dos mamparos colga un cartaz grande. Nunha esquina algo brilla á luz da lanterna.",
+   "description": "Un cartaz vello: Os primeiros en loitar pola liberdade!"
+  },
+  "key": {
+   "name": "a chave",
+   "names": [
+    "chave",
+    "a chave pequena"
+   ],
+   "here": "Hai unha chave pequena atascada detrás do cartaz.",
+   "description": "Unha chave pequena de latón. Ten gravada a letra C."
+  },
+  "drawer": {
+   "name": "o caixón",
+   "names": [
+    "caixón",
+    "a mesa",
+    "mesa"
+   ],
+   "here": "Un caixón dunha das mesas está entreaberto.",
+   "description": "Que desorde."
+  },
+  "knife": {
+   "name": "o coitelo de mesa",
+   "names": [
+    "coitelo de mesa",
+    "o coitelo",
+    "coitelo"
+   ],
+   "here": "O único en bo estado do caixón é un coitelo de mesa.",
+   "description": "Un coitelo moi romo, coa punta plana."
+  },
+  "controls": {
+   "name": "os mandos",
+   "names": [
+    "mandos",
+    "as pancas",
+    "pancas",
+    "o temón"
+   ],
+   "description": "Ningunha panca se move e non hai ningunha luz acesa. Este barco non está precisamente coma novo."
+  },
+  "panels": {
+   "name": "os indicadores",
+   "names": [
+    "indicadores",
+    "os instrumentos",
+    "instrumentos"
+   ],
+   "description": "As agullas dos indicadores están completamente quietas."
+  },
+  "desk": {
+   "name": "o escritorio",
+   "names": [
+    "escritorio",
+    "o escritorio do capitán"
+   ],
+   "description": "O escritorio está aparafusado ao chan."
+  },
+  "oxygen": {
+   "name": "a bombona de osíxeno",
+   "names": [
+    "bombona de osíxeno",
+    "a bombona",
+    "bombona",
+    "o osíxeno",
+    "osíxeno"
+   ],
+   "here": "Hai unha bombona de osíxeno baixo o escritorio.",
+   "description": "Unha bombona de osíxeno puro."
+  },
+  "bottle": {
+   "name": "o barco na botella",
+   "names": [
+    "barco na botella",
+    "a botella",
+    "botella"
+   ],
+   "here": "Un vello barco nunha botella flota preto do teito.",
+   "description": "Que curioso que este barquiño aguantase mellor ca o barco no que estás."
+  },
+  "welder": {
+   "name": "o soldador",
+   "names": [
+    "soldador",
+    "a soldadora",
+    "soldadora"
+   ],
+   "here": "Nun armario hai un soldador vello.",
+   "description": "Un soldador vello, sorprendentemente en bo estado. Non funciona baixo a auga. Está suxeito á parede cun par de parafusos de cabeza plana."
+  }
+ },
+ "exits": {
+  "cabin.corridor": {
+   "names": [
+    "o mamparo",
+    "mamparo",
+    "a escuridade",
+    "fóra"
+   ],
+   "here": "Un mamparo dá á escuridade."
+  },
+  "cabin.hatch": {
+   "names": [
+    "a escotilla",
+    "escotilla",
+    "arriba"
+   ],
+   "here": "Hai unha pesada escotilla no teito."
+  },
+  "corridor.cabin": {
+   "names": [
+    "atrás",
+    "de volta",
+    "o camarote"
+   ],
+   "here": "Un mamparo aberto leva de volta ao teu camarote."
+  },
+  "corridor.galley": {
+   "names": [
+    "a porta da cociña"
+   ],
+   "here": "Outro mamparo dá a algo que parece unha cociña."
+  },
+  "corridor.bridge": {
+   "names": [
+    "arriba",
+    "escaleiras arriba"
+   ],
+   "here": "Escaleiras arriba está a ponte."
+  },
+  "corridor.engine": {
+   "names": [
+    "abaixo",
+    "escaleiras abaixo"
+   ],
+   "here": "Escaleiras abaixo está a sala de máquinas."
+  },
+  "galley.corridor": {
+   "names": [
+    "atrás",
+    "de volta",
+    "fóra",
+    "a porta"
+   ],
+   "here": "Unha porta leva de volta ao corredor."
+  },
+  "bridge.corridor": {
+   "names": [
+    "abaixo",
+    "atrás",
+    "de volta",
+    "a escaleira"
+   ],
+   "here": "Unha escaleira baixa ao corredor."
+  },
+  "bridge.captain": {
+   "names": [
+    "a porta",
+    "porta",
+    "a porta do capitán"
+   ],
+   "here": "Unha porta cun letreiro: Capitán."
+  },
+  "captain.bridge": {
+   "names": [
+    "atrás",
+    "de volta",
+    "fóra"
+   ],
+   "here": "A porta leva de volta á ponte."
+  },
+  "engine.corridor": {
+   "names": [
+    "atrás",
+    "de volta",
+    "arriba",
+    "a escaleira"
+   ],
+   "here": "A escaleira sobe de volta ao corredor."
+  }
+ },
+ "flags": {
+  "cabin:air_pocket": "Formouse unha bolsa de aire arredor da escotilla."
+ },
+ "say": {
+  "key_seen": "Mirando de preto, atopas unha chave pequena detrás do cartaz.",
+  "knife_seen": "Entre a desorde do caixón hai un coitelo de mesa, o único en bo estado.",
+  "welder_unscrewed": "Co coitelo de mesa desaparafusas os parafusos un a un, ata que o soldador queda solto.",
+  "welder_stuck": "Aínda está aparafusado á parede.",
+  "door_unlocked": "Sorprendentemente, a chave xira con suavidade. A porta do capitán está aberta.",
+  "door_locked": "A porta do capitán está pechada con chave.",
+  "hatch_locked": "A escotilla ten o ferrollo botado por fóra. Terías que queimar a pechadura dalgún xeito.",
+  "air_pocket": "Abres a válvula. O osíxeno sobe burbullando e forma unha bolsa de aire arredor da escotilla.",
+  "air_already": "Aquí xa hai unha bolsa de aire.",
+  "oxygen_leaks": "Non: aquí o gas escaparíase en burbullas.",
+  "welder_needs_air": "O soldador non funciona baixo a auga. Primeiro precisas aire arredor da escotilla.",
+  "hatch_welded": "Na bolsa de aire, o soldador queima o ferrollo. A escotilla está libre!",
+  "welder_not_here": "Aquí non hai nada que soldar.",
+  "hint_torch_1": "Aí fóra está escuro. Hai algo aquí que dea luz?",
+  "hint_torch_2": "Colle a lanterna do chan: di colle a lanterna.",
+  "hint_key_1": "Nalgún lugar do corredor algo brillou á luz da lanterna.",
+  "hint_key_2": "Mira o cartaz do corredor.",
+  "hint_key_3": "Mira o cartaz e despois colle a chave.",
+  "hint_door_1": "Unha porta pechada cun C ... e unha chave cun C.",
+  "hint_door_2": "Na ponte, di: usa a chave na porta.",
+  "hint_oxygen_1": "O camarote do capitán ten máis que ofrecer ca libros vellos.",
+  "hint_oxygen_2": "Colle a bombona de osíxeno de baixo do escritorio do capitán.",
+  "hint_knife_1": "Quizais o caixón da cociña garde algo útil.",
+  "hint_knife_2": "Mira o caixón da cociña e despois colle o coitelo.",
+  "hint_welder_1": "O soldador da sala de máquinas está suxeito con parafusos de cabeza plana. Que ten un bordo plano?",
+  "hint_welder_2": "Na sala de máquinas, di: usa o coitelo no soldador.",
+  "hint_take_welder": "Agora o soldador está solto: cólleo.",
+  "hint_air_1": "Un soldador precisa aire para funcionar. De onde podería saír aire?",
+  "hint_air_2": "No teu camarote, di: usa o osíxeno na escotilla.",
+  "hint_weld_1": "Xa hai aire arredor da escotilla. Usa o soldador na escotilla.",
+  "hint_out": "A escotilla está aberta: nada cara arriba pola escotilla!"
+ }
+}

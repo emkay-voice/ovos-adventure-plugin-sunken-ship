@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "id": "sunken-ship",
+ "start": "cabin",
+ "win": "outside",
+ "music": {"style": "bossa", "tempo": 62, "parts": ["bass", "piano", "strings"], "volume": 0.25},
+ "win_music": {"style": "reggae", "tempo": 96, "parts": ["drums", "bass", "guitar", "organ"], "volume": 0.35},
+ "rooms": {
+  "cabin": {"picture": "cabin",
+            "exits": {"corridor": {}, "hatch": {"to": "outside", "locked": "hatch_open", "locked_say": "hatch_locked"}}},
+  "corridor": {"picture": "corridor", "dark": true,
+               "exits": {"cabin": {}, "galley": {}, "bridge": {}, "engine": {}}},
+  "galley": {"picture": "galley", "dark": true, "exits": {"corridor": {}}},
+  "bridge": {"picture": "bridge", "dark": true,
+             "exits": {"corridor": {}, "captain": {"locked": "door_open", "locked_say": "door_locked"}}},
+  "captain": {"picture": "captain", "dark": true, "exits": {"bridge": {}}},
+  "engine": {"picture": "engine", "dark": true, "exits": {"corridor": {}}},
+  "outside": {"picture": "outside", "exits": {}}
+ },
+ "items": {
+  "torch": {"in": "cabin", "take": true, "light": true, "at": [560, 380, 90]},
+  "thing": {"in": "cabin", "at": [80, 330, 120]},
+  "plaque": {"in": "corridor", "at": [520, 120, 150]},
+  "key": {"in": "corridor", "hidden": true, "take": true, "at": [600, 240, 50]},
+  "drawer": {"in": "galley", "at": [300, 330, 130]},
+  "knife": {"in": "galley", "hidden": true, "take": true, "at": [440, 390, 70]},
+  "controls": {"in": "bridge", "at": [120, 250, 170]},
+  "panels": {"in": "bridge", "at": [330, 150, 120]},
+  "desk": {"in": "captain", "at": [280, 300, 190]},
+  "oxygen": {"in": "captain", "take": true, "at": [330, 400, 80]},
+  "bottle": {"in": "captain", "take": true, "at": [520, 60, 90]},
+  "welder": {"in": "engine", "take": "welder_loose", "stuck": "welder_stuck", "at": [470, 260, 140]}
+ },
+ "actions": [
+  {"look": "plaque", "unless": "key_seen", "set": "key_seen", "show": "key", "say": "key_seen"},
+  {"look": "drawer", "unless": "knife_seen", "set": "knife_seen", "show": "knife", "say": "knife_seen"},
+  {"use": "knife", "on": "welder", "unless": "welder_loose", "set": "welder_loose", "say": "welder_unscrewed"},
+  {"use": "key", "on": "bridge.captain", "unless": "door_open", "set": "door_open", "say": "door_unlocked"},
+  {"use": "oxygen", "on": "cabin.hatch", "set": "air_pocket", "remove": "oxygen", "say": "air_pocket"},
+  {"use": "oxygen", "room": "captain", "say": "air_already"},
+  {"use": "oxygen", "on": "*", "say": "oxygen_leaks"},
+  {"use": "oxygen", "say": "oxygen_leaks"},
+  {"use": "welder", "on": "cabin.hatch", "needs": "air_pocket", "else": "welder_needs_air",
+   "set": "hatch_open", "say": "hatch_welded"},
+  {"use": "welder", "on": "*", "say": "welder_not_here"}
+ ],
+ "hints": [
+  {"unless": "has:torch", "say": ["hint_torch_1", "hint_torch_2"]},
+  {"unless": "has:key", "needs": "!door_open", "say": ["hint_key_1", "hint_key_2", "hint_key_3"]},
+  {"unless": "door_open", "say": ["hint_door_1", "hint_door_2"]},
+  {"unless": ["has:oxygen", "air_pocket"], "say": ["hint_oxygen_1", "hint_oxygen_2"]},
+  {"unless": ["has:knife", "welder_loose"], "say": ["hint_knife_1", "hint_knife_2"]},
+  {"unless": ["welder_loose"], "say": ["hint_welder_1", "hint_welder_2"]},
+  {"unless": ["has:welder"], "say": ["hint_take_welder"]},
+  {"unless": ["air_pocket"], "say": ["hint_air_1", "hint_air_2"]},
+  {"unless": ["hatch_open"], "say": ["hint_weld_1"]},
+  {"say": ["hint_out"]}
+ ]
+}

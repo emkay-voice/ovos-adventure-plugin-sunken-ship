@@ -1,0 +1,334 @@
+{
+ "title": "Le navire englouti",
+ "names": [
+  "le navire englouti",
+  "navire englouti",
+  "l'épave",
+  "épave",
+  "l'aventure sous-marine",
+  "aventure sous-marine"
+ ],
+ "about": "Prisonnier d'une épave au fond de la mer – trouvez une issue. D'après Underwater Adventure d'Åke Forslund.",
+ "intro": [
+  "La plongée sur épave a toujours été votre passion, et un navire englouti en si bon état est trop tentant pour passer à côté.",
+  "Vous trouvez une trappe ouverte, y laissez tomber votre lampe et nagez à sa suite. À peine passé, quelque chose vous tire dans le dos – et la lourde trappe claque au-dessus de vous. Un verrou s'enclenche.",
+  "Vous êtes prisonnier."
+ ],
+ "win": [
+  "La trappe s'ouvre, et tout là-haut le soleil scintille à travers l'eau. Vous êtes libre !",
+  "En remontant lentement vers la surface, vous regardez le navire qui vous retenait. Vu d'ici, il paraît bien paisible. Quelques bulles s'échappent quand vous riez de soulagement dans votre masque."
+ ],
+ "rooms": {
+  "cabin": {
+   "name": "la cabine",
+   "names": [
+    "cabine",
+    "la pièce sombre",
+    "la première pièce"
+   ],
+   "description": "Vous êtes dans une petite cabine. Une lumière bleutée filtre par un petit hublot, et les murs sont en métal nu."
+  },
+  "corridor": {
+   "name": "la coursive",
+   "names": [
+    "coursive",
+    "le couloir",
+    "couloir"
+   ],
+   "description": "Une coursive sombre, presque sans décoration. Des cloisons des deux côtés, et tout au bout un escalier monte et descend."
+  },
+  "galley": {
+   "name": "la cuisine",
+   "names": [
+    "cuisine",
+    "la cambuse",
+    "cambuse"
+   ],
+   "description": "La cuisine du navire. Le sol est jonché de débris, casseroles et poêles traînent le long du mur, et le vieux fourneau rouillé a cuit son dernier œuf."
+  },
+  "bridge": {
+   "name": "la passerelle",
+   "names": [
+    "passerelle",
+    "la timonerie",
+    "en haut"
+   ],
+   "description": "C'était la passerelle – l'avant est écrasé, mais au fond une rangée de commandes et de cadrans rouille lentement dans l'eau salée."
+  },
+  "captain": {
+   "name": "la cabine du capitaine",
+   "names": [
+    "cabine du capitaine",
+    "la chambre du capitaine",
+    "capitaine"
+   ],
+   "description": "Une cabine un peu plus grande, avec un bureau vissé au sol. Ce qui était autrefois des livres gît par terre en bouillie grise. Sous le plafond, il y a une petite poche d'air."
+  },
+  "engine": {
+   "name": "la salle des machines",
+   "names": [
+    "salle des machines",
+    "les machines",
+    "en bas"
+   ],
+   "description": "Un tas de machines rouillées. Même l'eau semble sale ici en bas."
+  },
+  "outside": {
+   "name": "la haute mer",
+   "names": [
+    "la mer",
+    "le large"
+   ],
+   "description": "La haute mer, avec le soleil tout là-haut."
+  }
+ },
+ "items": {
+  "torch": {
+   "name": "la lampe",
+   "names": [
+    "lampe",
+    "la lampe torche",
+    "lampe torche",
+    "la lumière"
+   ],
+   "here": "Votre lampe est par terre et projette un faible cône de lumière.",
+   "description": "Votre fidèle lampe. Vous l'avez depuis toujours, et elle ne vous a jamais laissé tomber."
+  },
+  "thing": {
+   "name": "le truc",
+   "names": [
+    "truc",
+    "le truc dans le coin",
+    "la chose"
+   ],
+   "here": "Il y a un truc dans le coin.",
+   "description": "C'est un truc. Mieux vaut ne pas trop y penser."
+  },
+  "plaque": {
+   "name": "l'affiche",
+   "names": [
+    "affiche",
+    "le panneau",
+    "panneau",
+    "le poster"
+   ],
+   "here": "Une grande affiche est accrochée près d'une cloison. Dans son coin, quelque chose brille à la lumière de votre lampe.",
+   "description": "Une vieille affiche : Les premiers au combat pour la liberté !"
+  },
+  "key": {
+   "name": "la clé",
+   "names": [
+    "clé",
+    "la petite clé"
+   ],
+   "here": "Une petite clé est coincée derrière l'affiche.",
+   "description": "Une petite clé en laiton. La lettre C y est gravée."
+  },
+  "drawer": {
+   "name": "le tiroir",
+   "names": [
+    "tiroir",
+    "la table",
+    "table"
+   ],
+   "here": "Un tiroir d'une des tables est entrouvert.",
+   "description": "Quel désordre."
+  },
+  "knife": {
+   "name": "le couteau de table",
+   "names": [
+    "couteau de table",
+    "le couteau",
+    "couteau"
+   ],
+   "here": "La seule chose en bon état dans le tiroir est un couteau de table.",
+   "description": "Un couteau très émoussé, au bout plat."
+  },
+  "controls": {
+   "name": "les commandes",
+   "names": [
+    "commandes",
+    "les leviers",
+    "leviers",
+    "la barre"
+   ],
+   "description": "Aucun levier ne bouge, et aucun voyant n'est allumé. Ce navire n'est pas vraiment à l'état neuf."
+  },
+  "panels": {
+   "name": "les cadrans",
+   "names": [
+    "cadrans",
+    "les instruments",
+    "instruments"
+   ],
+   "description": "Les aiguilles des cadrans sont parfaitement immobiles."
+  },
+  "desk": {
+   "name": "le bureau",
+   "names": [
+    "bureau",
+    "le bureau du capitaine"
+   ],
+   "description": "Le bureau est vissé au sol."
+  },
+  "oxygen": {
+   "name": "le réservoir d'oxygène",
+   "names": [
+    "réservoir d'oxygène",
+    "le réservoir",
+    "réservoir",
+    "l'oxygène",
+    "oxygène"
+   ],
+   "here": "Un réservoir d'oxygène est posé sous le bureau.",
+   "description": "Un réservoir d'oxygène pur."
+  },
+  "bottle": {
+   "name": "le bateau en bouteille",
+   "names": [
+    "bateau en bouteille",
+    "la bouteille",
+    "bouteille"
+   ],
+   "here": "Un vieux bateau en bouteille flotte près du plafond.",
+   "description": "Drôle de voir que ce petit bateau s'en est mieux tiré que celui où vous êtes."
+  },
+  "welder": {
+   "name": "le poste à souder",
+   "names": [
+    "poste à souder",
+    "la soudeuse",
+    "soudeuse"
+   ],
+   "here": "Dans une armoire se trouve un vieux poste à souder.",
+   "description": "Un vieux poste à souder, étonnamment en bon état. Il ne marche pas sous l'eau. Il est fixé au mur par quelques vis à tête plate."
+  }
+ },
+ "exits": {
+  "cabin.corridor": {
+   "names": [
+    "la cloison",
+    "cloison",
+    "l'obscurité",
+    "dehors",
+    "sortir"
+   ],
+   "here": "Une cloison donne sur l'obscurité."
+  },
+  "cabin.hatch": {
+   "names": [
+    "la trappe",
+    "trappe",
+    "en haut"
+   ],
+   "here": "Il y a une lourde trappe au plafond."
+  },
+  "corridor.cabin": {
+   "names": [
+    "en arrière",
+    "retour",
+    "la cabine"
+   ],
+   "here": "Une cloison ouverte ramène à votre cabine."
+  },
+  "corridor.galley": {
+   "names": [
+    "la porte de la cuisine"
+   ],
+   "here": "Une autre cloison s'ouvre sur ce qui ressemble à une cuisine."
+  },
+  "corridor.bridge": {
+   "names": [
+    "en haut",
+    "l'escalier qui monte"
+   ],
+   "here": "En haut de l'escalier se trouve la passerelle."
+  },
+  "corridor.engine": {
+   "names": [
+    "en bas",
+    "l'escalier qui descend"
+   ],
+   "here": "En bas de l'escalier se trouve la salle des machines."
+  },
+  "galley.corridor": {
+   "names": [
+    "en arrière",
+    "retour",
+    "dehors",
+    "la porte"
+   ],
+   "here": "Une porte ramène dans la coursive."
+  },
+  "bridge.corridor": {
+   "names": [
+    "en bas",
+    "en arrière",
+    "retour",
+    "l'escalier"
+   ],
+   "here": "Un escalier descend vers la coursive."
+  },
+  "bridge.captain": {
+   "names": [
+    "la porte",
+    "porte",
+    "la porte du capitaine"
+   ],
+   "here": "Une porte avec un écriteau : Capitaine."
+  },
+  "captain.bridge": {
+   "names": [
+    "en arrière",
+    "retour",
+    "dehors"
+   ],
+   "here": "La porte ramène sur la passerelle."
+  },
+  "engine.corridor": {
+   "names": [
+    "en arrière",
+    "retour",
+    "en haut",
+    "l'escalier"
+   ],
+   "here": "L'escalier remonte vers la coursive."
+  }
+ },
+ "flags": {
+  "cabin:air_pocket": "Une poche d'air s'est formée autour de la trappe."
+ },
+ "say": {
+  "key_seen": "En regardant de plus près, vous trouvez une petite clé derrière l'affiche.",
+  "knife_seen": "Dans le désordre du tiroir, il y a un couteau de table – la seule chose en bon état.",
+  "welder_unscrewed": "Avec le couteau de table, vous dévissez les vis une à une, jusqu'à ce que le poste à souder se détache.",
+  "welder_stuck": "Il est encore vissé au mur.",
+  "door_unlocked": "Étonnamment, la clé tourne sans peine. La porte du capitaine est déverrouillée.",
+  "door_locked": "La porte du capitaine est fermée à clé.",
+  "hatch_locked": "La trappe est verrouillée de l'extérieur. Il faudrait brûler la serrure d'une façon ou d'une autre.",
+  "air_pocket": "Vous ouvrez la valve. L'oxygène remonte en bulles et forme une poche d'air autour de la trappe.",
+  "air_already": "Il y a déjà une poche d'air ici.",
+  "oxygen_leaks": "Non – le gaz s'échapperait en bulles ici.",
+  "welder_needs_air": "Le poste à souder ne marche pas sous l'eau. Il vous faut d'abord de l'air autour de la trappe.",
+  "hatch_welded": "Dans la poche d'air, le poste à souder brûle le verrou. La trappe est libre !",
+  "welder_not_here": "Il n'y a rien à souder ici.",
+  "hint_torch_1": "Il fait noir là-bas. Y a-t-il quelque chose ici qui éclaire ?",
+  "hint_torch_2": "Prenez la lampe par terre : dites prends la lampe.",
+  "hint_key_1": "Quelque part dans la coursive, quelque chose a brillé à la lumière de votre lampe.",
+  "hint_key_2": "Regardez l'affiche dans la coursive.",
+  "hint_key_3": "Regardez l'affiche, puis prenez la clé.",
+  "hint_door_1": "Une porte fermée avec un C ... et une clé avec un C.",
+  "hint_door_2": "Sur la passerelle, dites : utilise la clé sur la porte.",
+  "hint_oxygen_1": "La cabine du capitaine a plus à offrir que de vieux livres.",
+  "hint_oxygen_2": "Prenez le réservoir d'oxygène sous le bureau du capitaine.",
+  "hint_knife_1": "Le tiroir de la cuisine cache peut-être quelque chose d'utile.",
+  "hint_knife_2": "Regardez le tiroir dans la cuisine, puis prenez le couteau.",
+  "hint_welder_1": "Le poste à souder de la salle des machines tient par des vis à tête plate. Qu'est-ce qui a un bord plat ?",
+  "hint_welder_2": "Dans la salle des machines, dites : utilise le couteau sur le poste à souder.",
+  "hint_take_welder": "Le poste à souder est libre – prenez-le.",
+  "hint_air_1": "Un poste à souder a besoin d'air. D'où pourrait venir de l'air ?",
+  "hint_air_2": "Dans votre cabine, dites : utilise le réservoir sur la trappe.",
+  "hint_weld_1": "Il y a maintenant de l'air autour de la trappe. Utilisez le poste à souder sur la trappe.",
+  "hint_out": "La trappe est ouverte – nagez vers le haut par la trappe !"
+ }
+}

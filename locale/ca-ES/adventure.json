@@ -1,0 +1,328 @@
+{
+ "title": "El vaixell enfonsat",
+ "names": [
+  "el vaixell enfonsat",
+  "vaixell enfonsat",
+  "el derelicte",
+  "derelicte",
+  "l'aventura submarina",
+  "aventura submarina"
+ ],
+ "about": "Atrapat en un derelicte al fons del mar: troba una sortida. Basat en Underwater Adventure d'Åke Forslund.",
+ "intro": [
+  "El submarinisme en derelictes sempre ha estat la teva passió, i un vaixell enfonsat en tan bon estat és massa temptador per deixar-lo estar.",
+  "Trobes una escotilla oberta, hi deixes caure la llanterna i nedes darrere seu. Just quan l'has travessada, alguna cosa t'estira l'esquena, i la pesada escotilla es tanca de cop damunt teu. Un forrellat encaixa al seu lloc.",
+  "Estàs atrapat."
+ ],
+ "win": [
+  "L'escotilla s'obre i, molt amunt, el sol brilla a través de l'aigua. Ets lliure!",
+  "Mentre puges a poc a poc cap a la superfície, mires avall el vaixell que t'havia atrapat. Des d'aquí fora sembla ben tranquil. S'escapen unes bombolles quan rius alleujat dins la màscara."
+ ],
+ "rooms": {
+  "cabin": {
+   "name": "la cabina",
+   "names": [
+    "cabina",
+    "l'habitació fosca",
+    "la primera habitació"
+   ],
+   "description": "Ets en una cabina petita. Una llum blavosa entra per un ull de bou, i les parets són de metall nu."
+  },
+  "corridor": {
+   "name": "el passadís",
+   "names": [
+    "passadís",
+    "el corredor",
+    "corredor"
+   ],
+   "description": "Un passadís fosc, gairebé sense decoració. Mampares a banda i banda i, al fons, una escala que puja i baixa."
+  },
+  "galley": {
+   "name": "la cuina",
+   "names": [
+    "cuina",
+    "la cambusa",
+    "cambusa"
+   ],
+   "description": "La cuina del vaixell. El terra és ple de runa, olles i paelles escampades vora la paret, i el fogó rovellat ja ha fregit el seu últim ou."
+  },
+  "bridge": {
+   "name": "el pont",
+   "names": [
+    "pont",
+    "la timoneria",
+    "a dalt"
+   ],
+   "description": "Això era el pont: la part del davant està aixafada, però al fons una filera de comandaments i indicadors es rovella lentament a l'aigua salada."
+  },
+  "captain": {
+   "name": "la cabina del capità",
+   "names": [
+    "cabina del capità",
+    "l'habitació del capità",
+    "capità"
+   ],
+   "description": "Una cabina una mica més gran, amb un escriptori cargolat al terra. El que abans eren llibres jeu al terra com una pasta grisa. Sota el sostre hi ha una petita bossa d'aire."
+  },
+  "engine": {
+   "name": "la sala de màquines",
+   "names": [
+    "sala de màquines",
+    "les màquines",
+    "a baix"
+   ],
+   "description": "Un munt de maquinària rovellada. Fins i tot l'aigua sembla bruta aquí baix."
+  },
+  "outside": {
+   "name": "mar obert",
+   "names": [
+    "el mar",
+    "alta mar"
+   ],
+   "description": "El mar obert, amb el sol molt amunt."
+  }
+ },
+ "items": {
+  "torch": {
+   "name": "la llanterna",
+   "names": [
+    "llanterna",
+    "el llum",
+    "llum"
+   ],
+   "here": "La teva llanterna és a terra i fa un feble con de llum.",
+   "description": "La teva fidel llanterna. La tens des de sempre i mai no t'ha fallat."
+  },
+  "thing": {
+   "name": "l'andròmina",
+   "names": [
+    "andròmina",
+    "l'andròmina del racó",
+    "la cosa"
+   ],
+   "here": "Hi ha una andròmina al racó.",
+   "description": "És una andròmina. Millor no pensar-hi gaire."
+  },
+  "plaque": {
+   "name": "el cartell",
+   "names": [
+    "cartell",
+    "el pòster",
+    "pòster",
+    "el rètol"
+   ],
+   "here": "Al costat d'una de les mampares penja un cartell gran. En un racó, alguna cosa brilla a la llum de la llanterna.",
+   "description": "Un cartell vell: Els primers a lluitar per la llibertat!"
+  },
+  "key": {
+   "name": "la clau",
+   "names": [
+    "clau",
+    "la clau petita"
+   ],
+   "here": "Hi ha una clau petita encallada darrere el cartell.",
+   "description": "Una clau petita de llautó. Té gravada la lletra C."
+  },
+  "drawer": {
+   "name": "el calaix",
+   "names": [
+    "calaix",
+    "la taula",
+    "taula"
+   ],
+   "here": "Un calaix d'una de les taules està entreobert.",
+   "description": "Quin desordre."
+  },
+  "knife": {
+   "name": "el ganivet de taula",
+   "names": [
+    "ganivet de taula",
+    "el ganivet",
+    "ganivet"
+   ],
+   "here": "L'única cosa en bon estat del calaix és un ganivet de taula.",
+   "description": "Un ganivet molt esmussat, amb la punta plana."
+  },
+  "controls": {
+   "name": "els comandaments",
+   "names": [
+    "comandaments",
+    "les palanques",
+    "palanques",
+    "el timó"
+   ],
+   "description": "Cap palanca no es mou i no hi ha cap llum encès. Aquest vaixell no està precisament com nou."
+  },
+  "panels": {
+   "name": "els indicadors",
+   "names": [
+    "indicadors",
+    "els instruments",
+    "instruments"
+   ],
+   "description": "Les agulles dels indicadors estan del tot quietes."
+  },
+  "desk": {
+   "name": "l'escriptori",
+   "names": [
+    "escriptori",
+    "l'escriptori del capità"
+   ],
+   "description": "L'escriptori està cargolat al terra."
+  },
+  "oxygen": {
+   "name": "la bombona d'oxigen",
+   "names": [
+    "bombona d'oxigen",
+    "la bombona",
+    "bombona",
+    "l'oxigen",
+    "oxigen"
+   ],
+   "here": "Hi ha una bombona d'oxigen sota l'escriptori.",
+   "description": "Una bombona d'oxigen pur."
+  },
+  "bottle": {
+   "name": "el vaixell dins l'ampolla",
+   "names": [
+    "vaixell dins l'ampolla",
+    "l'ampolla",
+    "ampolla"
+   ],
+   "here": "Un vell vaixell dins una ampolla sura a prop del sostre.",
+   "description": "Quina gràcia que aquest vaixellet hagi aguantat millor que el vaixell on ets."
+  },
+  "welder": {
+   "name": "el soldador",
+   "names": [
+    "soldador",
+    "la soldadora",
+    "soldadora"
+   ],
+   "here": "En un armari hi ha un soldador vell.",
+   "description": "Un soldador vell, sorprenentment en bon estat. No funciona sota l'aigua. Està subjecte a la paret amb un parell de cargols de cap pla."
+  }
+ },
+ "exits": {
+  "cabin.corridor": {
+   "names": [
+    "la mampara",
+    "mampara",
+    "la foscor",
+    "fora",
+    "enfora"
+   ],
+   "here": "Una mampara dona a la foscor."
+  },
+  "cabin.hatch": {
+   "names": [
+    "l'escotilla",
+    "escotilla",
+    "amunt"
+   ],
+   "here": "Hi ha una escotilla pesada al sostre."
+  },
+  "corridor.cabin": {
+   "names": [
+    "enrere",
+    "la cabina"
+   ],
+   "here": "Una mampara oberta torna a la teva cabina."
+  },
+  "corridor.galley": {
+   "names": [
+    "la porta de la cuina"
+   ],
+   "here": "Una altra mampara dona a una cosa que sembla una cuina."
+  },
+  "corridor.bridge": {
+   "names": [
+    "amunt",
+    "escales amunt"
+   ],
+   "here": "Escales amunt hi ha el pont."
+  },
+  "corridor.engine": {
+   "names": [
+    "avall",
+    "escales avall"
+   ],
+   "here": "Escales avall hi ha la sala de màquines."
+  },
+  "galley.corridor": {
+   "names": [
+    "enrere",
+    "fora",
+    "la porta"
+   ],
+   "here": "Una porta torna al passadís."
+  },
+  "bridge.corridor": {
+   "names": [
+    "avall",
+    "enrere",
+    "l'escala"
+   ],
+   "here": "Una escala baixa al passadís."
+  },
+  "bridge.captain": {
+   "names": [
+    "la porta",
+    "porta",
+    "la porta del capità"
+   ],
+   "here": "Una porta amb un rètol: Capità."
+  },
+  "captain.bridge": {
+   "names": [
+    "enrere",
+    "fora"
+   ],
+   "here": "La porta torna al pont."
+  },
+  "engine.corridor": {
+   "names": [
+    "enrere",
+    "amunt",
+    "l'escala"
+   ],
+   "here": "L'escala torna a pujar al passadís."
+  }
+ },
+ "flags": {
+  "cabin:air_pocket": "S'ha format una bossa d'aire al voltant de l'escotilla."
+ },
+ "say": {
+  "key_seen": "Mirant-t'ho de prop, trobes una clau petita darrere el cartell.",
+  "knife_seen": "Entre el desordre del calaix hi ha un ganivet de taula, l'única cosa en bon estat.",
+  "welder_unscrewed": "Amb el ganivet de taula descargoles els cargols un a un, fins que el soldador queda solt.",
+  "welder_stuck": "Encara està cargolat a la paret.",
+  "door_unlocked": "Sorprenentment, la clau gira suau. La porta del capità és oberta.",
+  "door_locked": "La porta del capità està tancada amb clau.",
+  "hatch_locked": "L'escotilla té el forrellat posat per fora. Hauries de cremar el pany d'alguna manera.",
+  "air_pocket": "Obres la vàlvula. L'oxigen puja fent bombolles i forma una bossa d'aire al voltant de l'escotilla.",
+  "air_already": "Aquí ja hi ha una bossa d'aire.",
+  "oxygen_leaks": "No: aquí el gas s'escaparia en bombolles.",
+  "welder_needs_air": "El soldador no funciona sota l'aigua. Primer necessites aire al voltant de l'escotilla.",
+  "hatch_welded": "A la bossa d'aire, el soldador crema el forrellat. L'escotilla és lliure!",
+  "welder_not_here": "Aquí no hi ha res per soldar.",
+  "hint_torch_1": "Allà fora és fosc. Hi ha res aquí que faci llum?",
+  "hint_torch_2": "Agafa la llanterna de terra: digues agafa la llanterna.",
+  "hint_key_1": "En algun lloc del passadís alguna cosa ha brillat a la llum de la llanterna.",
+  "hint_key_2": "Mira el cartell del passadís.",
+  "hint_key_3": "Mira el cartell i després agafa la clau.",
+  "hint_door_1": "Una porta tancada amb una C ... i una clau amb una C.",
+  "hint_door_2": "Al pont, digues: fes servir la clau a la porta.",
+  "hint_oxygen_1": "La cabina del capità té més coses que llibres vells.",
+  "hint_oxygen_2": "Agafa la bombona d'oxigen de sota l'escriptori del capità.",
+  "hint_knife_1": "Potser el calaix de la cuina amaga alguna cosa útil.",
+  "hint_knife_2": "Mira el calaix de la cuina i després agafa el ganivet.",
+  "hint_welder_1": "El soldador de la sala de màquines està subjecte amb cargols de cap pla. Què té una vora plana?",
+  "hint_welder_2": "A la sala de màquines, digues: fes servir el ganivet al soldador.",
+  "hint_take_welder": "Ara el soldador està solt: agafa'l.",
+  "hint_air_1": "Un soldador necessita aire per funcionar. D'on podria sortir aire?",
+  "hint_air_2": "A la teva cabina, digues: fes servir l'oxigen a l'escotilla.",
+  "hint_weld_1": "Ara hi ha aire al voltant de l'escotilla. Fes servir el soldador a l'escotilla.",
+  "hint_out": "L'escotilla és oberta: neda amunt per l'escotilla!"
+ }
+}

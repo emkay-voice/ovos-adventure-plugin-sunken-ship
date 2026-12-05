@@ -1,0 +1,334 @@
+{
+ "title": "The sunken ship",
+ "names": [
+  "sunken ship",
+  "the shipwreck",
+  "shipwreck",
+  "underwater adventure",
+  "the underwater adventure",
+  "the wreck"
+ ],
+ "about": "Trapped in a wreck at the bottom of the sea – find a way out. Based on Åke Forslund's Underwater Adventure.",
+ "intro": [
+  "Wreck diving has always been your passion, and a sunken ship in this good condition is too tempting to leave alone.",
+  "You find an open hatch, drop your torch through it and swim down after it. Just as you are through, something tugs at your back – and the heavy hatch slams shut above you. A bolt snaps into place.",
+  "You are trapped."
+ ],
+ "win": [
+  "The hatch swings open, and far above the sun glimmers through the water. You are free!",
+  "As you rise slowly towards the surface, you look down at the ship that trapped you. From out here it looks quite peaceful. A few bubbles escape as you laugh with relief into your mask."
+ ],
+ "rooms": {
+  "cabin": {
+   "name": "the cabin",
+   "names": [
+    "cabin",
+    "the dark room",
+    "the first room"
+   ],
+   "description": "You are in a small cabin. A bluish light filters in through a little round window, and the walls are bare metal."
+  },
+  "corridor": {
+   "name": "the corridor",
+   "names": [
+    "corridor",
+    "the hallway",
+    "hallway"
+   ],
+   "description": "A dark corridor with hardly any decoration. Bulkheads line both sides, and at the far end a stairwell leads up and down."
+  },
+  "galley": {
+   "name": "the galley",
+   "names": [
+    "galley",
+    "the kitchen",
+    "kitchen"
+   ],
+   "description": "The ship's galley. The floor is covered in debris, pots and pans lie scattered along the wall, and the rusty stove has fried its last egg."
+  },
+  "bridge": {
+   "name": "the bridge",
+   "names": [
+    "bridge",
+    "the wheelhouse",
+    "wheelhouse",
+    "upstairs"
+   ],
+   "description": "This was the bridge – the front of it is crushed, but at the back a rack of controls and gauges is slowly rusting in the salty water."
+  },
+  "captain": {
+   "name": "the captain's cabin",
+   "names": [
+    "captain's cabin",
+    "captain's quarters",
+    "the captain's room",
+    "captain"
+   ],
+   "description": "A slightly bigger cabin, with a desk bolted to the floor in the middle. What were once books lie on the floor as a grey mush. Under the ceiling there is a small pocket of air."
+  },
+  "engine": {
+   "name": "the engine room",
+   "names": [
+    "engine room",
+    "the engine",
+    "downstairs"
+   ],
+   "description": "A heap of rusting machinery. Even the water feels dirty down here."
+  },
+  "outside": {
+   "name": "the open sea",
+   "names": [
+    "outside",
+    "the sea"
+   ],
+   "description": "The open sea, with the sun far above."
+  }
+ },
+ "items": {
+  "torch": {
+   "name": "the torch",
+   "names": [
+    "torch",
+    "flashlight",
+    "the flashlight",
+    "the lamp",
+    "lamp",
+    "light"
+   ],
+   "here": "Your torch lies on the floor, casting a dim cone of light.",
+   "description": "Your trusty torch. You have had it forever, and it has never let you down."
+  },
+  "thing": {
+   "name": "the thing",
+   "names": [
+    "thing",
+    "the thing in the corner"
+   ],
+   "here": "There's a thing in the corner.",
+   "description": "It's a thing. Better not to think too much about it."
+  },
+  "plaque": {
+   "name": "the plaque",
+   "names": [
+    "plaque",
+    "the poster",
+    "poster",
+    "the sign"
+   ],
+   "here": "A large plaque hangs beside one of the bulkheads. Something in its corner glints in your torchlight.",
+   "description": "An old poster: First to fight for freedom!"
+  },
+  "key": {
+   "name": "the key",
+   "names": [
+    "key",
+    "the little key"
+   ],
+   "here": "A small key is stuck behind the plaque.",
+   "description": "A small brass key. The letter C is engraved on it."
+  },
+  "drawer": {
+   "name": "the drawer",
+   "names": [
+    "drawer",
+    "the table",
+    "table"
+   ],
+   "here": "A drawer in one of the tables stands slightly open.",
+   "description": "What a mess."
+  },
+  "knife": {
+   "name": "the table knife",
+   "names": [
+    "table knife",
+    "knife",
+    "the knife"
+   ],
+   "here": "The only thing in decent shape in the drawer is a table knife.",
+   "description": "A very blunt knife with a flat tip."
+  },
+  "controls": {
+   "name": "the controls",
+   "names": [
+    "controls",
+    "the levers",
+    "levers",
+    "the wheel"
+   ],
+   "description": "None of the levers move, and none of the lights are on. This ship isn't exactly in mint condition."
+  },
+  "panels": {
+   "name": "the gauges",
+   "names": [
+    "gauges",
+    "the panels",
+    "panels",
+    "the dials"
+   ],
+   "description": "The needles in the gauges are perfectly still."
+  },
+  "desk": {
+   "name": "the desk",
+   "names": [
+    "desk",
+    "the captain's desk"
+   ],
+   "description": "The desk is bolted to the floor."
+  },
+  "oxygen": {
+   "name": "the oxygen tank",
+   "names": [
+    "oxygen tank",
+    "oxygen",
+    "the tank",
+    "tank",
+    "the oxygen"
+   ],
+   "here": "An oxygen tank lies under the desk.",
+   "description": "A tank of pure oxygen."
+  },
+  "bottle": {
+   "name": "the ship in a bottle",
+   "names": [
+    "ship in a bottle",
+    "bottle",
+    "the bottle"
+   ],
+   "here": "An old ship in a bottle floats near the ceiling.",
+   "description": "Funny how this little ship has fared better than the one you're in."
+  },
+  "welder": {
+   "name": "the welder",
+   "names": [
+    "welder",
+    "the welding machine",
+    "welding machine",
+    "the weld"
+   ],
+   "here": "In a cupboard stands an old welder.",
+   "description": "An old welding machine, in surprisingly good shape. It won't work under water. It is held to the wall by a couple of flat-head screws."
+  }
+ },
+ "exits": {
+  "cabin.corridor": {
+   "names": [
+    "the bulkhead",
+    "bulkhead",
+    "the darkness",
+    "out"
+   ],
+   "here": "A bulkhead leads out into darkness."
+  },
+  "cabin.hatch": {
+   "names": [
+    "the hatch",
+    "hatch",
+    "up"
+   ],
+   "here": "There is a heavy hatch in the ceiling."
+  },
+  "corridor.cabin": {
+   "names": [
+    "back",
+    "the cabin"
+   ],
+   "here": "An open bulkhead leads back to your cabin."
+  },
+  "corridor.galley": {
+   "names": [
+    "the galley door"
+   ],
+   "here": "Another bulkhead opens onto what looks like a galley."
+  },
+  "corridor.bridge": {
+   "names": [
+    "up",
+    "up the stairs"
+   ],
+   "here": "Up the stairs is the bridge."
+  },
+  "corridor.engine": {
+   "names": [
+    "down",
+    "down the stairs"
+   ],
+   "here": "Down the stairs is the engine room."
+  },
+  "galley.corridor": {
+   "names": [
+    "back",
+    "out",
+    "the door"
+   ],
+   "here": "A door leads back out into the corridor."
+  },
+  "bridge.corridor": {
+   "names": [
+    "down",
+    "back",
+    "the stairs"
+   ],
+   "here": "A stair leads down to the corridor."
+  },
+  "bridge.captain": {
+   "names": [
+    "the door",
+    "door",
+    "the captain's door"
+   ],
+   "here": "A door with a sign: Captain."
+  },
+  "captain.bridge": {
+   "names": [
+    "back",
+    "out",
+    "the door"
+   ],
+   "here": "The door leads back out to the bridge."
+  },
+  "engine.corridor": {
+   "names": [
+    "back",
+    "up",
+    "the stairs"
+   ],
+   "here": "The stairs lead back up to the corridor."
+  }
+ },
+ "flags": {
+  "cabin:air_pocket": "A pocket of air has formed around the hatch."
+ },
+ "say": {
+  "key_seen": "Looking closer, you find a small key stuck behind the plaque.",
+  "knife_seen": "Among the mess in the drawer lies a table knife – the only thing in decent shape.",
+  "welder_unscrewed": "Using the table knife, you undo the screws one by one, until the welder comes free.",
+  "welder_stuck": "It's still screwed to the wall.",
+  "door_unlocked": "Surprisingly, the key turns smoothly. The captain's door is unlocked.",
+  "door_locked": "The captain's door is locked.",
+  "hatch_locked": "The hatch is bolted shut from the outside. You'd have to burn through the lock somehow.",
+  "air_pocket": "You open the valve. The oxygen bubbles up and forms a pocket of air around the hatch.",
+  "air_already": "There is already a pocket of air in here.",
+  "oxygen_leaks": "No – the gas would just bubble away here.",
+  "welder_needs_air": "The welder won't work under water. You need some air around the hatch first.",
+  "hatch_welded": "In the pocket of air, the welder burns through the locking bolt. The hatch is free!",
+  "welder_not_here": "There's nothing to weld here.",
+  "hint_torch_1": "It's dark out there. Is there anything here that gives light?",
+  "hint_torch_2": "Take the torch from the floor: say take the torch.",
+  "hint_key_1": "Somewhere in the corridor something glinted in your torchlight.",
+  "hint_key_2": "Look at the plaque in the corridor.",
+  "hint_key_3": "Look at the plaque, then take the key.",
+  "hint_door_1": "A locked door with a C on it ... and a key with a C on it.",
+  "hint_door_2": "On the bridge, say: use the key on the door.",
+  "hint_oxygen_1": "The captain's cabin has more to offer than old books.",
+  "hint_oxygen_2": "Take the oxygen tank under the captain's desk.",
+  "hint_knife_1": "The galley's drawer might hold something useful.",
+  "hint_knife_2": "Look at the drawer in the galley, then take the knife.",
+  "hint_welder_1": "The welder in the engine room is held by flat-head screws. What has a flat edge?",
+  "hint_welder_2": "In the engine room, say: use the knife on the welder.",
+  "hint_take_welder": "Now the welder is loose – take it.",
+  "hint_air_1": "A welder needs air to work. Where could air come from?",
+  "hint_air_2": "In your cabin, say: use the oxygen on the hatch.",
+  "hint_weld_1": "Now there is air around the hatch. Use the welder on the hatch.",
+  "hint_out": "The hatch is open – go up through the hatch!"
+ }
+}

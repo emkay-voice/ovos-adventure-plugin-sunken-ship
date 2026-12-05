@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-adventure-plugin-sunken-ship"
+version = "0.1.0a1"
+description = "The sunken ship: a voice adventure for ovos-skill-adventure - trapped in a wreck, find a way out. Based on Åke Forslund's Underwater Adventure. Made for Emkay."
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "adventure", "interactive-fiction", "game", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-skill-adventure @ git+https://github.com/emkay-voice/ovos-skill-adventure"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship"
+Issues = "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png"
+
+[project.entry-points."ovos.adventure"]
+sunken-ship = "ovos_adventure_plugin_sunken_ship:folder"
+
+[tool.setuptools]
+packages = ["ovos_adventure_plugin_sunken_ship"]
+
+[tool.setuptools.package-dir]
+ovos_adventure_plugin_sunken_ship = ""
+
+[tool.setuptools.package-data]
+ovos_adventure_plugin_sunken_ship = ["adventure.json", "locale/**/*", "pictures/*.svg", "*.png", "*.svg"]
