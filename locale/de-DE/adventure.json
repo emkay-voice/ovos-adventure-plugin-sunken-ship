@@ -18,316 +18,246 @@
   "Die Luke schwingt auf, und weit oben glitzert die Sonne durchs Wasser. Du bist frei!",
   "Während du langsam zur Oberfläche aufsteigst, blickst du hinunter auf das Schiff, das dich gefangen hielt. Von hier draußen wirkt es ganz friedlich. Ein paar Blasen entweichen, als du erleichtert in deine Maske lachst."
  ],
- "rooms": {
-  "cabin": {
-   "name": "die Kajüte",
-   "names": [
-    "kajüte",
-    "der dunkle raum",
-    "der erste raum"
-   ],
-   "description": "Du bist in einer kleinen Kajüte. Bläuliches Licht fällt durch ein kleines rundes Fenster, und die Wände sind nacktes Metall."
-  },
-  "corridor": {
-   "name": "der Gang",
-   "names": [
-    "gang",
-    "der flur",
-    "flur",
-    "korridor"
-   ],
-   "description": "Ein dunkler Gang fast ohne Schmuck. Schotten auf beiden Seiten, und am Ende führt eine Treppe nach oben und unten."
-  },
-  "galley": {
-   "name": "die Kombüse",
-   "names": [
-    "kombüse",
-    "die küche",
-    "küche"
-   ],
-   "description": "Die Kombüse des Schiffs. Der Boden ist voller Trümmer, Töpfe und Pfannen liegen an der Wand verstreut, und der rostige Herd hat sein letztes Ei gebraten."
-  },
-  "bridge": {
-   "name": "die Brücke",
-   "names": [
-    "brücke",
-    "das steuerhaus",
-    "oben"
-   ],
-   "description": "Das war die Brücke – vorne ist sie eingedrückt, aber hinten rostet eine Reihe von Hebeln und Anzeigen langsam im Salzwasser."
-  },
-  "captain": {
-   "name": "die Kapitänskajüte",
-   "names": [
-    "kapitänskajüte",
-    "das zimmer des kapitäns",
-    "kapitän"
-   ],
-   "description": "Eine etwas größere Kajüte mit einem am Boden verschraubten Schreibtisch. Was einmal Bücher waren, liegt als grauer Brei auf dem Boden. Unter der Decke ist eine kleine Luftblase."
-  },
-  "engine": {
-   "name": "der Maschinenraum",
-   "names": [
-    "maschinenraum",
-    "die maschine",
-    "unten"
-   ],
-   "description": "Ein Haufen rostender Maschinen. Sogar das Wasser fühlt sich hier unten schmutzig an."
-  },
-  "outside": {
-   "name": "das offene Meer",
-   "names": [
-    "draußen",
-    "das meer"
-   ],
-   "description": "Das offene Meer, mit der Sonne weit oben."
-  }
- },
- "items": {
-  "torch": {
-   "name": "die Taschenlampe",
-   "names": [
-    "taschenlampe",
-    "die lampe",
-    "lampe",
-    "das licht"
-   ],
-   "here": "Deine Taschenlampe liegt auf dem Boden und wirft einen schwachen Lichtkegel.",
-   "description": "Deine treue Taschenlampe. Du hast sie seit Ewigkeiten, und sie hat dich nie im Stich gelassen."
-  },
-  "thing": {
-   "name": "das Ding",
-   "names": [
-    "ding",
-    "das ding in der ecke"
-   ],
-   "here": "In der Ecke liegt ein Ding.",
-   "description": "Es ist ein Ding. Besser nicht zu viel darüber nachdenken."
-  },
-  "plaque": {
-   "name": "das Plakat",
-   "names": [
-    "plakat",
-    "das schild",
-    "schild",
-    "das poster"
-   ],
-   "here": "Neben einem der Schotten hängt ein großes Plakat. In seiner Ecke glänzt etwas im Licht der Lampe.",
-   "description": "Ein altes Plakat: Die Ersten im Kampf für die Freiheit!"
-  },
-  "key": {
-   "name": "der Schlüssel",
-   "names": [
-    "schlüssel",
-    "den schlüssel",
-    "der kleine schlüssel"
-   ],
-   "here": "Hinter dem Plakat steckt ein kleiner Schlüssel.",
-   "description": "Ein kleiner Messingschlüssel. Der Buchstabe C ist eingraviert."
-  },
-  "drawer": {
-   "name": "die Schublade",
-   "names": [
-    "schublade",
-    "der tisch",
-    "tisch"
-   ],
-   "here": "Eine Schublade in einem der Tische steht einen Spalt offen.",
-   "description": "Was für ein Durcheinander."
-  },
-  "knife": {
-   "name": "das Tafelmesser",
-   "names": [
-    "tafelmesser",
-    "das messer",
-    "messer"
-   ],
-   "here": "Das Einzige in brauchbarem Zustand in der Schublade ist ein Tafelmesser.",
-   "description": "Ein sehr stumpfes Messer mit flacher Spitze."
-  },
-  "controls": {
-   "name": "die Hebel",
-   "names": [
-    "hebel",
-    "die steuerung",
-    "das steuerrad"
-   ],
-   "description": "Keiner der Hebel bewegt sich, und keine Lampe leuchtet. Das Schiff ist nicht gerade neuwertig."
-  },
-  "panels": {
-   "name": "die Anzeigen",
-   "names": [
-    "anzeigen",
-    "die instrumente",
-    "instrumente"
-   ],
-   "description": "Die Zeiger der Anzeigen stehen völlig still."
-  },
-  "desk": {
-   "name": "der Schreibtisch",
-   "names": [
-    "schreibtisch",
-    "den schreibtisch",
-    "der schreibtisch des kapitäns"
-   ],
-   "description": "Der Schreibtisch ist am Boden verschraubt."
-  },
-  "oxygen": {
-   "name": "die Sauerstoffflasche",
-   "names": [
-    "sauerstoffflasche",
-    "den sauerstoff",
-    "sauerstoff",
-    "die flasche mit sauerstoff"
-   ],
-   "here": "Unter dem Schreibtisch liegt eine Sauerstoffflasche.",
-   "description": "Eine Flasche mit reinem Sauerstoff."
-  },
-  "bottle": {
-   "name": "das Buddelschiff",
-   "names": [
-    "buddelschiff",
-    "das schiff in der flasche",
-    "die buddel"
-   ],
-   "here": "Ein altes Buddelschiff schwebt unter der Decke.",
-   "description": "Komisch, dass das kleine Schiff besser davongekommen ist als das, in dem du steckst."
-  },
-  "welder": {
-   "name": "das Schweißgerät",
-   "names": [
-    "schweißgerät",
-    "den schweißer",
-    "schweißer"
-   ],
-   "here": "In einem Schrank steht ein altes Schweißgerät.",
-   "description": "Ein altes Schweißgerät in erstaunlich gutem Zustand. Unter Wasser funktioniert es nicht. Es ist mit ein paar Schlitzschrauben an der Wand befestigt."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "das schott",
-    "schott",
-    "die dunkelheit",
-    "raus",
-    "hinaus"
-   ],
-   "here": "Ein Schott führt hinaus in die Dunkelheit."
-  },
-  "cabin.hatch": {
-   "names": [
-    "die luke",
-    "luke",
-    "hoch",
-    "nach oben"
-   ],
-   "here": "In der Decke ist eine schwere Luke."
-  },
-  "corridor.cabin": {
-   "names": [
-    "zurück",
-    "die kajüte"
-   ],
-   "here": "Ein offenes Schott führt zurück in deine Kajüte."
-  },
-  "corridor.galley": {
-   "names": [
-    "die kombüsentür"
-   ],
-   "here": "Ein anderes Schott öffnet sich zu etwas, das nach einer Kombüse aussieht."
-  },
-  "corridor.bridge": {
-   "names": [
-    "hoch",
-    "nach oben",
-    "die treppe hoch"
-   ],
-   "here": "Die Treppe hinauf liegt die Brücke."
-  },
-  "corridor.engine": {
-   "names": [
-    "runter",
-    "nach unten",
-    "die treppe runter"
-   ],
-   "here": "Die Treppe hinunter liegt der Maschinenraum."
-  },
-  "galley.corridor": {
-   "names": [
-    "zurück",
-    "raus",
-    "die tür"
-   ],
-   "here": "Eine Tür führt zurück in den Gang."
-  },
-  "bridge.corridor": {
-   "names": [
-    "runter",
-    "zurück",
-    "die treppe"
-   ],
-   "here": "Eine Treppe führt hinunter zum Gang."
-  },
-  "bridge.captain": {
-   "names": [
-    "die tür",
-    "tür",
-    "die tür des kapitäns"
-   ],
-   "here": "Eine Tür mit einem Schild: Kapitän."
-  },
-  "captain.bridge": {
-   "names": [
-    "zurück",
-    "raus",
-    "die tür"
-   ],
-   "here": "Die Tür führt zurück auf die Brücke."
-  },
-  "engine.corridor": {
-   "names": [
-    "zurück",
-    "hoch",
-    "die treppe"
-   ],
-   "here": "Die Treppe führt zurück hinauf zum Gang."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Um die Luke hat sich eine Luftblase gebildet."
- },
- "say": {
-  "key_seen": "Als du genauer hinsiehst, findest du einen kleinen Schlüssel hinter dem Plakat.",
-  "knife_seen": "Im Durcheinander der Schublade liegt ein Tafelmesser – das Einzige in brauchbarem Zustand.",
-  "welder_unscrewed": "Mit dem Tafelmesser drehst du die Schrauben eine nach der anderen heraus, bis das Schweißgerät lose ist.",
-  "welder_stuck": "Es ist noch an die Wand geschraubt.",
-  "door_unlocked": "Erstaunlicherweise dreht sich der Schlüssel ganz leicht. Die Tür des Kapitäns ist offen.",
-  "door_locked": "Die Tür des Kapitäns ist verschlossen.",
-  "hatch_locked": "Die Luke ist von außen verriegelt. Du müsstest das Schloss irgendwie durchbrennen.",
-  "air_pocket": "Du öffnest das Ventil. Der Sauerstoff sprudelt nach oben und bildet eine Luftblase um die Luke.",
-  "air_already": "Hier drin gibt es schon eine Luftblase.",
-  "oxygen_leaks": "Nein – das Gas würde hier einfach wegblubbern.",
-  "welder_needs_air": "Das Schweißgerät funktioniert nicht unter Wasser. Du brauchst erst Luft um die Luke.",
-  "hatch_welded": "In der Luftblase brennt das Schweißgerät den Riegel durch. Die Luke ist frei!",
-  "welder_not_here": "Hier gibt es nichts zu schweißen.",
-  "hint_torch_1": "Da draußen ist es dunkel. Gibt es hier etwas, das Licht macht?",
-  "hint_torch_2": "Nimm die Taschenlampe vom Boden: Sag nimm die Taschenlampe.",
-  "hint_key_1": "Irgendwo im Gang hat etwas im Licht der Lampe geglänzt.",
-  "hint_key_2": "Untersuche das Plakat im Gang.",
-  "hint_key_3": "Untersuche das Plakat und nimm dann den Schlüssel.",
-  "hint_door_1": "Eine verschlossene Tür mit einem C ... und ein Schlüssel mit einem C.",
-  "hint_door_2": "Sag auf der Brücke: benutze den Schlüssel an der Tür.",
-  "hint_oxygen_1": "Die Kapitänskajüte hat mehr zu bieten als alte Bücher.",
-  "hint_oxygen_2": "Nimm die Sauerstoffflasche unter dem Schreibtisch des Kapitäns.",
-  "hint_knife_1": "Die Schublade in der Kombüse könnte etwas Nützliches enthalten.",
-  "hint_knife_2": "Untersuche die Schublade in der Kombüse und nimm dann das Messer.",
-  "hint_welder_1": "Das Schweißgerät im Maschinenraum hängt an Schlitzschrauben. Was hat eine flache Kante?",
-  "hint_welder_2": "Sag im Maschinenraum: benutze das Messer am Schweißgerät.",
-  "hint_take_welder": "Jetzt ist das Schweißgerät lose – nimm es.",
-  "hint_air_1": "Ein Schweißgerät braucht Luft. Woher könnte Luft kommen?",
-  "hint_air_2": "Sag in deiner Kajüte: benutze den Sauerstoff an der Luke.",
-  "hint_weld_1": "Jetzt ist Luft um die Luke. Benutze das Schweißgerät an der Luke.",
-  "hint_out": "Die Luke ist offen – schwimm durch die Luke nach oben!"
- }
+ "room.cabin.name": "die Kajüte",
+ "room.cabin.names": [
+  "kajüte",
+  "der dunkle raum",
+  "der erste raum"
+ ],
+ "room.cabin.description": "Du bist in einer kleinen Kajüte. Bläuliches Licht fällt durch ein kleines rundes Fenster, und die Wände sind nacktes Metall.",
+ "room.corridor.name": "der Gang",
+ "room.corridor.names": [
+  "gang",
+  "der flur",
+  "flur",
+  "korridor"
+ ],
+ "room.corridor.description": "Ein dunkler Gang fast ohne Schmuck. Schotten auf beiden Seiten, und am Ende führt eine Treppe nach oben und unten.",
+ "room.galley.name": "die Kombüse",
+ "room.galley.names": [
+  "kombüse",
+  "die küche",
+  "küche"
+ ],
+ "room.galley.description": "Die Kombüse des Schiffs. Der Boden ist voller Trümmer, Töpfe und Pfannen liegen an der Wand verstreut, und der rostige Herd hat sein letztes Ei gebraten.",
+ "room.bridge.name": "die Brücke",
+ "room.bridge.names": [
+  "brücke",
+  "das steuerhaus",
+  "oben"
+ ],
+ "room.bridge.description": "Das war die Brücke – vorne ist sie eingedrückt, aber hinten rostet eine Reihe von Hebeln und Anzeigen langsam im Salzwasser.",
+ "room.captain.name": "die Kapitänskajüte",
+ "room.captain.names": [
+  "kapitänskajüte",
+  "das zimmer des kapitäns",
+  "kapitän"
+ ],
+ "room.captain.description": "Eine etwas größere Kajüte mit einem am Boden verschraubten Schreibtisch. Was einmal Bücher waren, liegt als grauer Brei auf dem Boden. Unter der Decke ist eine kleine Luftblase.",
+ "room.engine.name": "der Maschinenraum",
+ "room.engine.names": [
+  "maschinenraum",
+  "die maschine",
+  "unten"
+ ],
+ "room.engine.description": "Ein Haufen rostender Maschinen. Sogar das Wasser fühlt sich hier unten schmutzig an.",
+ "room.outside.name": "das offene Meer",
+ "room.outside.names": [
+  "draußen",
+  "das meer"
+ ],
+ "room.outside.description": "Das offene Meer, mit der Sonne weit oben.",
+ "item.torch.name": "die Taschenlampe",
+ "item.torch.names": [
+  "taschenlampe",
+  "die lampe",
+  "lampe",
+  "das licht"
+ ],
+ "item.torch.here": "Deine Taschenlampe liegt auf dem Boden und wirft einen schwachen Lichtkegel.",
+ "item.torch.description": "Deine treue Taschenlampe. Du hast sie seit Ewigkeiten, und sie hat dich nie im Stich gelassen.",
+ "item.thing.name": "das Ding",
+ "item.thing.names": [
+  "ding",
+  "das ding in der ecke"
+ ],
+ "item.thing.here": "In der Ecke liegt ein Ding.",
+ "item.thing.description": "Es ist ein Ding. Besser nicht zu viel darüber nachdenken.",
+ "item.plaque.name": "das Plakat",
+ "item.plaque.names": [
+  "plakat",
+  "das schild",
+  "schild",
+  "das poster"
+ ],
+ "item.plaque.here": "Neben einem der Schotten hängt ein großes Plakat. In seiner Ecke glänzt etwas im Licht der Lampe.",
+ "item.plaque.description": "Ein altes Plakat: Die Ersten im Kampf für die Freiheit!",
+ "item.key.name": "der Schlüssel",
+ "item.key.names": [
+  "schlüssel",
+  "den schlüssel",
+  "der kleine schlüssel"
+ ],
+ "item.key.here": "Hinter dem Plakat steckt ein kleiner Schlüssel.",
+ "item.key.description": "Ein kleiner Messingschlüssel. Der Buchstabe C ist eingraviert.",
+ "item.drawer.name": "die Schublade",
+ "item.drawer.names": [
+  "schublade",
+  "der tisch",
+  "tisch"
+ ],
+ "item.drawer.here": "Eine Schublade in einem der Tische steht einen Spalt offen.",
+ "item.drawer.description": "Was für ein Durcheinander.",
+ "item.knife.name": "das Tafelmesser",
+ "item.knife.names": [
+  "tafelmesser",
+  "das messer",
+  "messer"
+ ],
+ "item.knife.here": "Das Einzige in brauchbarem Zustand in der Schublade ist ein Tafelmesser.",
+ "item.knife.description": "Ein sehr stumpfes Messer mit flacher Spitze.",
+ "item.controls.name": "die Hebel",
+ "item.controls.names": [
+  "hebel",
+  "die steuerung",
+  "das steuerrad"
+ ],
+ "item.controls.description": "Keiner der Hebel bewegt sich, und keine Lampe leuchtet. Das Schiff ist nicht gerade neuwertig.",
+ "item.panels.name": "die Anzeigen",
+ "item.panels.names": [
+  "anzeigen",
+  "die instrumente",
+  "instrumente"
+ ],
+ "item.panels.description": "Die Zeiger der Anzeigen stehen völlig still.",
+ "item.desk.name": "der Schreibtisch",
+ "item.desk.names": [
+  "schreibtisch",
+  "den schreibtisch",
+  "der schreibtisch des kapitäns"
+ ],
+ "item.desk.description": "Der Schreibtisch ist am Boden verschraubt.",
+ "item.oxygen.name": "die Sauerstoffflasche",
+ "item.oxygen.names": [
+  "sauerstoffflasche",
+  "den sauerstoff",
+  "sauerstoff",
+  "die flasche mit sauerstoff"
+ ],
+ "item.oxygen.here": "Unter dem Schreibtisch liegt eine Sauerstoffflasche.",
+ "item.oxygen.description": "Eine Flasche mit reinem Sauerstoff.",
+ "item.bottle.name": "das Buddelschiff",
+ "item.bottle.names": [
+  "buddelschiff",
+  "das schiff in der flasche",
+  "die buddel"
+ ],
+ "item.bottle.here": "Ein altes Buddelschiff schwebt unter der Decke.",
+ "item.bottle.description": "Komisch, dass das kleine Schiff besser davongekommen ist als das, in dem du steckst.",
+ "item.welder.name": "das Schweißgerät",
+ "item.welder.names": [
+  "schweißgerät",
+  "den schweißer",
+  "schweißer"
+ ],
+ "item.welder.here": "In einem Schrank steht ein altes Schweißgerät.",
+ "item.welder.description": "Ein altes Schweißgerät in erstaunlich gutem Zustand. Unter Wasser funktioniert es nicht. Es ist mit ein paar Schlitzschrauben an der Wand befestigt.",
+ "exit.cabin.corridor.names": [
+  "das schott",
+  "schott",
+  "die dunkelheit",
+  "raus",
+  "hinaus"
+ ],
+ "exit.cabin.corridor.here": "Ein Schott führt hinaus in die Dunkelheit.",
+ "exit.cabin.hatch.names": [
+  "die luke",
+  "luke",
+  "hoch",
+  "nach oben"
+ ],
+ "exit.cabin.hatch.here": "In der Decke ist eine schwere Luke.",
+ "exit.corridor.cabin.names": [
+  "zurück",
+  "die kajüte"
+ ],
+ "exit.corridor.cabin.here": "Ein offenes Schott führt zurück in deine Kajüte.",
+ "exit.corridor.galley.names": [
+  "die kombüsentür"
+ ],
+ "exit.corridor.galley.here": "Ein anderes Schott öffnet sich zu etwas, das nach einer Kombüse aussieht.",
+ "exit.corridor.bridge.names": [
+  "hoch",
+  "nach oben",
+  "die treppe hoch"
+ ],
+ "exit.corridor.bridge.here": "Die Treppe hinauf liegt die Brücke.",
+ "exit.corridor.engine.names": [
+  "runter",
+  "nach unten",
+  "die treppe runter"
+ ],
+ "exit.corridor.engine.here": "Die Treppe hinunter liegt der Maschinenraum.",
+ "exit.galley.corridor.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.galley.corridor.here": "Eine Tür führt zurück in den Gang.",
+ "exit.bridge.corridor.names": [
+  "runter",
+  "zurück",
+  "die treppe"
+ ],
+ "exit.bridge.corridor.here": "Eine Treppe führt hinunter zum Gang.",
+ "exit.bridge.captain.names": [
+  "die tür",
+  "tür",
+  "die tür des kapitäns"
+ ],
+ "exit.bridge.captain.here": "Eine Tür mit einem Schild: Kapitän.",
+ "exit.captain.bridge.names": [
+  "zurück",
+  "raus",
+  "die tür"
+ ],
+ "exit.captain.bridge.here": "Die Tür führt zurück auf die Brücke.",
+ "exit.engine.corridor.names": [
+  "zurück",
+  "hoch",
+  "die treppe"
+ ],
+ "exit.engine.corridor.here": "Die Treppe führt zurück hinauf zum Gang.",
+ "flag.cabin:air_pocket": "Um die Luke hat sich eine Luftblase gebildet.",
+ "say.key_seen": "Als du genauer hinsiehst, findest du einen kleinen Schlüssel hinter dem Plakat.",
+ "say.knife_seen": "Im Durcheinander der Schublade liegt ein Tafelmesser – das Einzige in brauchbarem Zustand.",
+ "say.welder_unscrewed": "Mit dem Tafelmesser drehst du die Schrauben eine nach der anderen heraus, bis das Schweißgerät lose ist.",
+ "say.welder_stuck": "Es ist noch an die Wand geschraubt.",
+ "say.door_unlocked": "Erstaunlicherweise dreht sich der Schlüssel ganz leicht. Die Tür des Kapitäns ist offen.",
+ "say.door_locked": "Die Tür des Kapitäns ist verschlossen.",
+ "say.hatch_locked": "Die Luke ist von außen verriegelt. Du müsstest das Schloss irgendwie durchbrennen.",
+ "say.air_pocket": "Du öffnest das Ventil. Der Sauerstoff sprudelt nach oben und bildet eine Luftblase um die Luke.",
+ "say.air_already": "Hier drin gibt es schon eine Luftblase.",
+ "say.oxygen_leaks": "Nein – das Gas würde hier einfach wegblubbern.",
+ "say.welder_needs_air": "Das Schweißgerät funktioniert nicht unter Wasser. Du brauchst erst Luft um die Luke.",
+ "say.hatch_welded": "In der Luftblase brennt das Schweißgerät den Riegel durch. Die Luke ist frei!",
+ "say.welder_not_here": "Hier gibt es nichts zu schweißen.",
+ "say.hint_torch_1": "Da draußen ist es dunkel. Gibt es hier etwas, das Licht macht?",
+ "say.hint_torch_2": "Nimm die Taschenlampe vom Boden: Sag nimm die Taschenlampe.",
+ "say.hint_key_1": "Irgendwo im Gang hat etwas im Licht der Lampe geglänzt.",
+ "say.hint_key_2": "Untersuche das Plakat im Gang.",
+ "say.hint_key_3": "Untersuche das Plakat und nimm dann den Schlüssel.",
+ "say.hint_door_1": "Eine verschlossene Tür mit einem C ... und ein Schlüssel mit einem C.",
+ "say.hint_door_2": "Sag auf der Brücke: benutze den Schlüssel an der Tür.",
+ "say.hint_oxygen_1": "Die Kapitänskajüte hat mehr zu bieten als alte Bücher.",
+ "say.hint_oxygen_2": "Nimm die Sauerstoffflasche unter dem Schreibtisch des Kapitäns.",
+ "say.hint_knife_1": "Die Schublade in der Kombüse könnte etwas Nützliches enthalten.",
+ "say.hint_knife_2": "Untersuche die Schublade in der Kombüse und nimm dann das Messer.",
+ "say.hint_welder_1": "Das Schweißgerät im Maschinenraum hängt an Schlitzschrauben. Was hat eine flache Kante?",
+ "say.hint_welder_2": "Sag im Maschinenraum: benutze das Messer am Schweißgerät.",
+ "say.hint_take_welder": "Jetzt ist das Schweißgerät lose – nimm es.",
+ "say.hint_air_1": "Ein Schweißgerät braucht Luft. Woher könnte Luft kommen?",
+ "say.hint_air_2": "Sag in deiner Kajüte: benutze den Sauerstoff an der Luke.",
+ "say.hint_weld_1": "Jetzt ist Luft um die Luke. Benutze das Schweißgerät an der Luke.",
+ "say.hint_out": "Die Luke ist offen – schwimm durch die Luke nach oben!"
 }

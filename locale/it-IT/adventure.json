@@ -18,312 +18,242 @@
   "Il portello si spalanca e, lassù in alto, il sole luccica attraverso l'acqua. Sei libero!",
   "Mentre risali piano verso la superficie, guardi giù la nave che ti teneva prigioniero. Da qui fuori sembra proprio tranquilla. Qualche bolla sfugge mentre ridi di sollievo nella maschera."
  ],
- "rooms": {
-  "cabin": {
-   "name": "la cabina",
-   "names": [
-    "cabina",
-    "la stanza buia",
-    "la prima stanza"
-   ],
-   "description": "Sei in una piccola cabina. Una luce bluastra filtra da un piccolo oblò, e le pareti sono di metallo nudo."
-  },
-  "corridor": {
-   "name": "il corridoio",
-   "names": [
-    "corridoio",
-    "il passaggio",
-    "passaggio"
-   ],
-   "description": "Un corridoio buio, quasi senza decorazioni. Paratie su entrambi i lati e, in fondo, una scala che sale e scende."
-  },
-  "galley": {
-   "name": "la cambusa",
-   "names": [
-    "cambusa",
-    "la cucina",
-    "cucina"
-   ],
-   "description": "La cambusa della nave. Il pavimento è pieno di detriti, pentole e padelle sparse lungo la parete, e la stufa arrugginita ha fritto il suo ultimo uovo."
-  },
-  "bridge": {
-   "name": "il ponte di comando",
-   "names": [
-    "ponte di comando",
-    "la plancia",
-    "plancia",
-    "di sopra"
-   ],
-   "description": "Questo era il ponte di comando: la parte anteriore è schiacciata, ma in fondo una fila di comandi e quadranti arrugginisce lentamente nell'acqua salata."
-  },
-  "captain": {
-   "name": "la cabina del capitano",
-   "names": [
-    "cabina del capitano",
-    "la stanza del capitano",
-    "capitano"
-   ],
-   "description": "Una cabina un po' più grande, con una scrivania imbullonata al pavimento. Quelli che una volta erano libri giacciono a terra come una poltiglia grigia. Sotto il soffitto c'è una piccola bolla d'aria."
-  },
-  "engine": {
-   "name": "la sala macchine",
-   "names": [
-    "sala macchine",
-    "le macchine",
-    "di sotto"
-   ],
-   "description": "Un mucchio di macchinari arrugginiti. Persino l'acqua sembra sporca quaggiù."
-  },
-  "outside": {
-   "name": "il mare aperto",
-   "names": [
-    "il mare",
-    "mare aperto"
-   ],
-   "description": "Il mare aperto, con il sole lassù in alto."
-  }
- },
- "items": {
-  "torch": {
-   "name": "la torcia",
-   "names": [
-    "torcia",
-    "la lampada",
-    "lampada",
-    "la luce"
-   ],
-   "here": "La tua torcia è sul pavimento e proietta un debole cono di luce.",
-   "description": "La tua fedele torcia. Ce l'hai da sempre e non ti ha mai tradito."
-  },
-  "thing": {
-   "name": "l'aggeggio",
-   "names": [
-    "aggeggio",
-    "l'aggeggio nell'angolo",
-    "la cosa"
-   ],
-   "here": "C'è un aggeggio nell'angolo.",
-   "description": "È un aggeggio. Meglio non pensarci troppo."
-  },
-  "plaque": {
-   "name": "il manifesto",
-   "names": [
-    "manifesto",
-    "il poster",
-    "poster",
-    "il cartello"
-   ],
-   "here": "Accanto a una delle paratie è appeso un grande manifesto. In un angolo qualcosa luccica alla luce della torcia.",
-   "description": "Un vecchio manifesto: I primi a lottare per la libertà!"
-  },
-  "key": {
-   "name": "la chiave",
-   "names": [
-    "chiave",
-    "la chiavetta"
-   ],
-   "here": "Una piccola chiave è incastrata dietro il manifesto.",
-   "description": "Una piccola chiave d'ottone. Ha incisa la lettera C."
-  },
-  "drawer": {
-   "name": "il cassetto",
-   "names": [
-    "cassetto",
-    "il tavolo",
-    "tavolo"
-   ],
-   "here": "Il cassetto di uno dei tavoli è socchiuso.",
-   "description": "Che disordine."
-  },
-  "knife": {
-   "name": "il coltello da tavola",
-   "names": [
-    "coltello da tavola",
-    "il coltello",
-    "coltello"
-   ],
-   "here": "L'unica cosa in buono stato nel cassetto è un coltello da tavola.",
-   "description": "Un coltello molto smussato con la punta piatta."
-  },
-  "controls": {
-   "name": "i comandi",
-   "names": [
-    "comandi",
-    "le leve",
-    "leve",
-    "il timone"
-   ],
-   "description": "Nessuna leva si muove e nessuna spia è accesa. Questa nave non è esattamente nuova di zecca."
-  },
-  "panels": {
-   "name": "i quadranti",
-   "names": [
-    "quadranti",
-    "gli strumenti",
-    "strumenti"
-   ],
-   "description": "Gli aghi dei quadranti sono perfettamente immobili."
-  },
-  "desk": {
-   "name": "la scrivania",
-   "names": [
-    "scrivania",
-    "la scrivania del capitano"
-   ],
-   "description": "La scrivania è imbullonata al pavimento."
-  },
-  "oxygen": {
-   "name": "la bombola d'ossigeno",
-   "names": [
-    "bombola d'ossigeno",
-    "la bombola",
-    "bombola",
-    "l'ossigeno",
-    "ossigeno"
-   ],
-   "here": "Sotto la scrivania c'è una bombola d'ossigeno.",
-   "description": "Una bombola di ossigeno puro."
-  },
-  "bottle": {
-   "name": "la nave in bottiglia",
-   "names": [
-    "nave in bottiglia",
-    "la bottiglia",
-    "bottiglia"
-   ],
-   "here": "Una vecchia nave in bottiglia galleggia vicino al soffitto.",
-   "description": "Buffo che questa navicella se la sia cavata meglio di quella in cui ti trovi."
-  },
-  "welder": {
-   "name": "la saldatrice",
-   "names": [
-    "saldatrice",
-    "il saldatore",
-    "saldatore"
-   ],
-   "here": "In un armadietto c'è una vecchia saldatrice.",
-   "description": "Una vecchia saldatrice, sorprendentemente in buono stato. Sott'acqua non funziona. È fissata alla parete con un paio di viti a testa piatta."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "la paratia",
-    "paratia",
-    "il buio",
-    "fuori"
-   ],
-   "here": "Una paratia dà sul buio."
-  },
-  "cabin.hatch": {
-   "names": [
-    "il portello",
-    "portello",
-    "su"
-   ],
-   "here": "Nel soffitto c'è un pesante portello."
-  },
-  "corridor.cabin": {
-   "names": [
-    "indietro",
-    "la cabina"
-   ],
-   "here": "Una paratia aperta riporta alla tua cabina."
-  },
-  "corridor.galley": {
-   "names": [
-    "la porta della cambusa"
-   ],
-   "here": "Un'altra paratia si apre su qualcosa che sembra una cambusa."
-  },
-  "corridor.bridge": {
-   "names": [
-    "su",
-    "su per le scale"
-   ],
-   "here": "Su per le scale c'è il ponte di comando."
-  },
-  "corridor.engine": {
-   "names": [
-    "giù",
-    "giù per le scale"
-   ],
-   "here": "Giù per le scale c'è la sala macchine."
-  },
-  "galley.corridor": {
-   "names": [
-    "indietro",
-    "fuori",
-    "la porta"
-   ],
-   "here": "Una porta riporta nel corridoio."
-  },
-  "bridge.corridor": {
-   "names": [
-    "giù",
-    "indietro",
-    "la scala"
-   ],
-   "here": "Una scala scende al corridoio."
-  },
-  "bridge.captain": {
-   "names": [
-    "la porta",
-    "porta",
-    "la porta del capitano"
-   ],
-   "here": "Una porta con un cartello: Capitano."
-  },
-  "captain.bridge": {
-   "names": [
-    "indietro",
-    "fuori"
-   ],
-   "here": "La porta riporta al ponte di comando."
-  },
-  "engine.corridor": {
-   "names": [
-    "indietro",
-    "su",
-    "la scala"
-   ],
-   "here": "La scala risale al corridoio."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Intorno al portello si è formata una bolla d'aria."
- },
- "say": {
-  "key_seen": "Guardando meglio, trovi una piccola chiave dietro il manifesto.",
-  "knife_seen": "Nel disordine del cassetto c'è un coltello da tavola, l'unica cosa in buono stato.",
-  "welder_unscrewed": "Con il coltello da tavola sviti le viti una a una, finché la saldatrice non si stacca.",
-  "welder_stuck": "È ancora avvitata alla parete.",
-  "door_unlocked": "Sorprendentemente, la chiave gira senza sforzo. La porta del capitano è aperta.",
-  "door_locked": "La porta del capitano è chiusa a chiave.",
-  "hatch_locked": "Il portello è sprangato dall'esterno. Dovresti bruciare la serratura in qualche modo.",
-  "air_pocket": "Apri la valvola. L'ossigeno sale gorgogliando e forma una bolla d'aria intorno al portello.",
-  "air_already": "Qui c'è già una bolla d'aria.",
-  "oxygen_leaks": "No: qui il gas se ne andrebbe in bolle.",
-  "welder_needs_air": "La saldatrice non funziona sott'acqua. Prima ti serve aria intorno al portello.",
-  "hatch_welded": "Nella bolla d'aria, la saldatrice brucia il chiavistello. Il portello è libero!",
-  "welder_not_here": "Qui non c'è niente da saldare.",
-  "hint_torch_1": "Là fuori è buio. C'è qualcosa qui che fa luce?",
-  "hint_torch_2": "Prendi la torcia dal pavimento: di' prendi la torcia.",
-  "hint_key_1": "Da qualche parte nel corridoio qualcosa ha luccicato alla luce della torcia.",
-  "hint_key_2": "Guarda il manifesto nel corridoio.",
-  "hint_key_3": "Guarda il manifesto e poi prendi la chiave.",
-  "hint_door_1": "Una porta chiusa con una C ... e una chiave con una C.",
-  "hint_door_2": "Sul ponte di comando, di': usa la chiave sulla porta.",
-  "hint_oxygen_1": "La cabina del capitano ha più da offrire che vecchi libri.",
-  "hint_oxygen_2": "Prendi la bombola d'ossigeno sotto la scrivania del capitano.",
-  "hint_knife_1": "Il cassetto della cambusa potrebbe nascondere qualcosa di utile.",
-  "hint_knife_2": "Guarda il cassetto nella cambusa e poi prendi il coltello.",
-  "hint_welder_1": "La saldatrice in sala macchine è fissata con viti a testa piatta. Cosa ha un bordo piatto?",
-  "hint_welder_2": "In sala macchine, di': usa il coltello sulla saldatrice.",
-  "hint_take_welder": "Ora la saldatrice è libera: prendila.",
-  "hint_air_1": "Una saldatrice ha bisogno d'aria per funzionare. Da dove potrebbe arrivare l'aria?",
-  "hint_air_2": "Nella tua cabina, di': usa l'ossigeno sul portello.",
-  "hint_weld_1": "Ora c'è aria intorno al portello. Usa la saldatrice sul portello.",
-  "hint_out": "Il portello è aperto: nuota su attraverso il portello!"
- }
+ "room.cabin.name": "la cabina",
+ "room.cabin.names": [
+  "cabina",
+  "la stanza buia",
+  "la prima stanza"
+ ],
+ "room.cabin.description": "Sei in una piccola cabina. Una luce bluastra filtra da un piccolo oblò, e le pareti sono di metallo nudo.",
+ "room.corridor.name": "il corridoio",
+ "room.corridor.names": [
+  "corridoio",
+  "il passaggio",
+  "passaggio"
+ ],
+ "room.corridor.description": "Un corridoio buio, quasi senza decorazioni. Paratie su entrambi i lati e, in fondo, una scala che sale e scende.",
+ "room.galley.name": "la cambusa",
+ "room.galley.names": [
+  "cambusa",
+  "la cucina",
+  "cucina"
+ ],
+ "room.galley.description": "La cambusa della nave. Il pavimento è pieno di detriti, pentole e padelle sparse lungo la parete, e la stufa arrugginita ha fritto il suo ultimo uovo.",
+ "room.bridge.name": "il ponte di comando",
+ "room.bridge.names": [
+  "ponte di comando",
+  "la plancia",
+  "plancia",
+  "di sopra"
+ ],
+ "room.bridge.description": "Questo era il ponte di comando: la parte anteriore è schiacciata, ma in fondo una fila di comandi e quadranti arrugginisce lentamente nell'acqua salata.",
+ "room.captain.name": "la cabina del capitano",
+ "room.captain.names": [
+  "cabina del capitano",
+  "la stanza del capitano",
+  "capitano"
+ ],
+ "room.captain.description": "Una cabina un po' più grande, con una scrivania imbullonata al pavimento. Quelli che una volta erano libri giacciono a terra come una poltiglia grigia. Sotto il soffitto c'è una piccola bolla d'aria.",
+ "room.engine.name": "la sala macchine",
+ "room.engine.names": [
+  "sala macchine",
+  "le macchine",
+  "di sotto"
+ ],
+ "room.engine.description": "Un mucchio di macchinari arrugginiti. Persino l'acqua sembra sporca quaggiù.",
+ "room.outside.name": "il mare aperto",
+ "room.outside.names": [
+  "il mare",
+  "mare aperto"
+ ],
+ "room.outside.description": "Il mare aperto, con il sole lassù in alto.",
+ "item.torch.name": "la torcia",
+ "item.torch.names": [
+  "torcia",
+  "la lampada",
+  "lampada",
+  "la luce"
+ ],
+ "item.torch.here": "La tua torcia è sul pavimento e proietta un debole cono di luce.",
+ "item.torch.description": "La tua fedele torcia. Ce l'hai da sempre e non ti ha mai tradito.",
+ "item.thing.name": "l'aggeggio",
+ "item.thing.names": [
+  "aggeggio",
+  "l'aggeggio nell'angolo",
+  "la cosa"
+ ],
+ "item.thing.here": "C'è un aggeggio nell'angolo.",
+ "item.thing.description": "È un aggeggio. Meglio non pensarci troppo.",
+ "item.plaque.name": "il manifesto",
+ "item.plaque.names": [
+  "manifesto",
+  "il poster",
+  "poster",
+  "il cartello"
+ ],
+ "item.plaque.here": "Accanto a una delle paratie è appeso un grande manifesto. In un angolo qualcosa luccica alla luce della torcia.",
+ "item.plaque.description": "Un vecchio manifesto: I primi a lottare per la libertà!",
+ "item.key.name": "la chiave",
+ "item.key.names": [
+  "chiave",
+  "la chiavetta"
+ ],
+ "item.key.here": "Una piccola chiave è incastrata dietro il manifesto.",
+ "item.key.description": "Una piccola chiave d'ottone. Ha incisa la lettera C.",
+ "item.drawer.name": "il cassetto",
+ "item.drawer.names": [
+  "cassetto",
+  "il tavolo",
+  "tavolo"
+ ],
+ "item.drawer.here": "Il cassetto di uno dei tavoli è socchiuso.",
+ "item.drawer.description": "Che disordine.",
+ "item.knife.name": "il coltello da tavola",
+ "item.knife.names": [
+  "coltello da tavola",
+  "il coltello",
+  "coltello"
+ ],
+ "item.knife.here": "L'unica cosa in buono stato nel cassetto è un coltello da tavola.",
+ "item.knife.description": "Un coltello molto smussato con la punta piatta.",
+ "item.controls.name": "i comandi",
+ "item.controls.names": [
+  "comandi",
+  "le leve",
+  "leve",
+  "il timone"
+ ],
+ "item.controls.description": "Nessuna leva si muove e nessuna spia è accesa. Questa nave non è esattamente nuova di zecca.",
+ "item.panels.name": "i quadranti",
+ "item.panels.names": [
+  "quadranti",
+  "gli strumenti",
+  "strumenti"
+ ],
+ "item.panels.description": "Gli aghi dei quadranti sono perfettamente immobili.",
+ "item.desk.name": "la scrivania",
+ "item.desk.names": [
+  "scrivania",
+  "la scrivania del capitano"
+ ],
+ "item.desk.description": "La scrivania è imbullonata al pavimento.",
+ "item.oxygen.name": "la bombola d'ossigeno",
+ "item.oxygen.names": [
+  "bombola d'ossigeno",
+  "la bombola",
+  "bombola",
+  "l'ossigeno",
+  "ossigeno"
+ ],
+ "item.oxygen.here": "Sotto la scrivania c'è una bombola d'ossigeno.",
+ "item.oxygen.description": "Una bombola di ossigeno puro.",
+ "item.bottle.name": "la nave in bottiglia",
+ "item.bottle.names": [
+  "nave in bottiglia",
+  "la bottiglia",
+  "bottiglia"
+ ],
+ "item.bottle.here": "Una vecchia nave in bottiglia galleggia vicino al soffitto.",
+ "item.bottle.description": "Buffo che questa navicella se la sia cavata meglio di quella in cui ti trovi.",
+ "item.welder.name": "la saldatrice",
+ "item.welder.names": [
+  "saldatrice",
+  "il saldatore",
+  "saldatore"
+ ],
+ "item.welder.here": "In un armadietto c'è una vecchia saldatrice.",
+ "item.welder.description": "Una vecchia saldatrice, sorprendentemente in buono stato. Sott'acqua non funziona. È fissata alla parete con un paio di viti a testa piatta.",
+ "exit.cabin.corridor.names": [
+  "la paratia",
+  "paratia",
+  "il buio",
+  "fuori"
+ ],
+ "exit.cabin.corridor.here": "Una paratia dà sul buio.",
+ "exit.cabin.hatch.names": [
+  "il portello",
+  "portello",
+  "su"
+ ],
+ "exit.cabin.hatch.here": "Nel soffitto c'è un pesante portello.",
+ "exit.corridor.cabin.names": [
+  "indietro",
+  "la cabina"
+ ],
+ "exit.corridor.cabin.here": "Una paratia aperta riporta alla tua cabina.",
+ "exit.corridor.galley.names": [
+  "la porta della cambusa"
+ ],
+ "exit.corridor.galley.here": "Un'altra paratia si apre su qualcosa che sembra una cambusa.",
+ "exit.corridor.bridge.names": [
+  "su",
+  "su per le scale"
+ ],
+ "exit.corridor.bridge.here": "Su per le scale c'è il ponte di comando.",
+ "exit.corridor.engine.names": [
+  "giù",
+  "giù per le scale"
+ ],
+ "exit.corridor.engine.here": "Giù per le scale c'è la sala macchine.",
+ "exit.galley.corridor.names": [
+  "indietro",
+  "fuori",
+  "la porta"
+ ],
+ "exit.galley.corridor.here": "Una porta riporta nel corridoio.",
+ "exit.bridge.corridor.names": [
+  "giù",
+  "indietro",
+  "la scala"
+ ],
+ "exit.bridge.corridor.here": "Una scala scende al corridoio.",
+ "exit.bridge.captain.names": [
+  "la porta",
+  "porta",
+  "la porta del capitano"
+ ],
+ "exit.bridge.captain.here": "Una porta con un cartello: Capitano.",
+ "exit.captain.bridge.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.captain.bridge.here": "La porta riporta al ponte di comando.",
+ "exit.engine.corridor.names": [
+  "indietro",
+  "su",
+  "la scala"
+ ],
+ "exit.engine.corridor.here": "La scala risale al corridoio.",
+ "flag.cabin:air_pocket": "Intorno al portello si è formata una bolla d'aria.",
+ "say.key_seen": "Guardando meglio, trovi una piccola chiave dietro il manifesto.",
+ "say.knife_seen": "Nel disordine del cassetto c'è un coltello da tavola, l'unica cosa in buono stato.",
+ "say.welder_unscrewed": "Con il coltello da tavola sviti le viti una a una, finché la saldatrice non si stacca.",
+ "say.welder_stuck": "È ancora avvitata alla parete.",
+ "say.door_unlocked": "Sorprendentemente, la chiave gira senza sforzo. La porta del capitano è aperta.",
+ "say.door_locked": "La porta del capitano è chiusa a chiave.",
+ "say.hatch_locked": "Il portello è sprangato dall'esterno. Dovresti bruciare la serratura in qualche modo.",
+ "say.air_pocket": "Apri la valvola. L'ossigeno sale gorgogliando e forma una bolla d'aria intorno al portello.",
+ "say.air_already": "Qui c'è già una bolla d'aria.",
+ "say.oxygen_leaks": "No: qui il gas se ne andrebbe in bolle.",
+ "say.welder_needs_air": "La saldatrice non funziona sott'acqua. Prima ti serve aria intorno al portello.",
+ "say.hatch_welded": "Nella bolla d'aria, la saldatrice brucia il chiavistello. Il portello è libero!",
+ "say.welder_not_here": "Qui non c'è niente da saldare.",
+ "say.hint_torch_1": "Là fuori è buio. C'è qualcosa qui che fa luce?",
+ "say.hint_torch_2": "Prendi la torcia dal pavimento: di' prendi la torcia.",
+ "say.hint_key_1": "Da qualche parte nel corridoio qualcosa ha luccicato alla luce della torcia.",
+ "say.hint_key_2": "Guarda il manifesto nel corridoio.",
+ "say.hint_key_3": "Guarda il manifesto e poi prendi la chiave.",
+ "say.hint_door_1": "Una porta chiusa con una C ... e una chiave con una C.",
+ "say.hint_door_2": "Sul ponte di comando, di': usa la chiave sulla porta.",
+ "say.hint_oxygen_1": "La cabina del capitano ha più da offrire che vecchi libri.",
+ "say.hint_oxygen_2": "Prendi la bombola d'ossigeno sotto la scrivania del capitano.",
+ "say.hint_knife_1": "Il cassetto della cambusa potrebbe nascondere qualcosa di utile.",
+ "say.hint_knife_2": "Guarda il cassetto nella cambusa e poi prendi il coltello.",
+ "say.hint_welder_1": "La saldatrice in sala macchine è fissata con viti a testa piatta. Cosa ha un bordo piatto?",
+ "say.hint_welder_2": "In sala macchine, di': usa il coltello sulla saldatrice.",
+ "say.hint_take_welder": "Ora la saldatrice è libera: prendila.",
+ "say.hint_air_1": "Una saldatrice ha bisogno d'aria per funzionare. Da dove potrebbe arrivare l'aria?",
+ "say.hint_air_2": "Nella tua cabina, di': usa l'ossigeno sul portello.",
+ "say.hint_weld_1": "Ora c'è aria intorno al portello. Usa la saldatrice sul portello.",
+ "say.hint_out": "Il portello è aperto: nuota su attraverso il portello!"
 }

@@ -17,307 +17,237 @@
   "Luckan glider upp, och långt ovanför glittrar solen genom vattnet. Du är fri!",
   "Medan du sakta stiger mot ytan tittar du ner på skeppet som höll dig fången. Härifrån ser det riktigt fridfullt ut. Några bubblor slipper ut när du skrattar av lättnad i masken."
  ],
- "rooms": {
-  "cabin": {
-   "name": "hytten",
-   "names": [
-    "hytt",
-    "det mörka rummet",
-    "första rummet"
-   ],
-   "description": "Du är i en liten hytt. Ett blåaktigt ljus silar in genom ett litet runt fönster, och väggarna är bar metall."
-  },
-  "corridor": {
-   "name": "korridoren",
-   "names": [
-    "korridor",
-    "gången"
-   ],
-   "description": "En mörk korridor nästan utan utsmyckning. Skott på båda sidor, och längst bort leder en trappa upp och ner."
-  },
-  "galley": {
-   "name": "byssan",
-   "names": [
-    "bysse",
-    "köket",
-    "kök"
-   ],
-   "description": "Skeppets bysse. Golvet är täckt av skräp, kastruller och pannor ligger längs väggen, och den rostiga spisen har stekt sitt sista ägg."
-  },
-  "bridge": {
-   "name": "bryggan",
-   "names": [
-    "brygga",
-    "styrhytten",
-    "uppe"
-   ],
-   "description": "Här var bryggan – fronten är krossad, men längst bak rostar en rad reglage och mätare sakta i saltvattnet."
-  },
-  "captain": {
-   "name": "kaptenens hytt",
-   "names": [
-    "kaptenshytten",
-    "kaptenens rum",
-    "kaptenen"
-   ],
-   "description": "En lite större hytt med ett skrivbord fastskruvat i golvet. Det som en gång var böcker ligger som grå gröt på golvet. Under taket finns en liten luftficka."
-  },
-  "engine": {
-   "name": "maskinrummet",
-   "names": [
-    "maskinrum",
-    "maskinen",
-    "nere"
-   ],
-   "description": "En hög rostande maskiner. Till och med vattnet känns smutsigt här nere."
-  },
-  "outside": {
-   "name": "öppna havet",
-   "names": [
-    "ute",
-    "havet"
-   ],
-   "description": "Det öppna havet, med solen långt ovanför."
-  }
- },
- "items": {
-  "torch": {
-   "name": "lampan",
-   "names": [
-    "lampa",
-    "ficklampan",
-    "ficklampa",
-    "ljuset"
-   ],
-   "here": "Din lampa ligger på golvet och kastar en svag ljuskägla.",
-   "description": "Din pålitliga lampa. Du har haft den i evigheter, och den har aldrig svikit dig."
-  },
-  "thing": {
-   "name": "grejen",
-   "names": [
-    "grej",
-    "grejen i hörnet",
-    "saken"
-   ],
-   "here": "Det ligger en grej i hörnet.",
-   "description": "Det är en grej. Bäst att inte tänka för mycket på den."
-  },
-  "plaque": {
-   "name": "affischen",
-   "names": [
-    "affisch",
-    "skylten",
-    "plakatet"
-   ],
-   "here": "En stor affisch hänger bredvid ett av skotten. Något i hörnet glimmar i lampans sken.",
-   "description": "En gammal affisch: Först i kampen för friheten!"
-  },
-  "key": {
-   "name": "nyckeln",
-   "names": [
-    "nyckel",
-    "den lilla nyckeln"
-   ],
-   "here": "En liten nyckel sitter fast bakom affischen.",
-   "description": "En liten mässingsnyckel. Bokstaven C är ingraverad."
-  },
-  "drawer": {
-   "name": "lådan",
-   "names": [
-    "låda",
-    "bordet",
-    "bord"
-   ],
-   "here": "En låda i ett av borden står på glänt.",
-   "description": "Vilken röra."
-  },
-  "knife": {
-   "name": "bordskniven",
-   "names": [
-    "kniven",
-    "kniv"
-   ],
-   "here": "Det enda i hyggligt skick i lådan är en bordskniv.",
-   "description": "En mycket slö kniv med platt spets."
-  },
-  "controls": {
-   "name": "reglagen",
-   "names": [
-    "reglage",
-    "spakarna",
-    "spakar",
-    "ratten"
-   ],
-   "description": "Ingen av spakarna rör sig, och inga lampor lyser. Skeppet är inte direkt i nyskick."
-  },
-  "panels": {
-   "name": "mätarna",
-   "names": [
-    "mätare",
-    "instrumenten",
-    "panelerna"
-   ],
-   "description": "Visarna i mätarna står helt stilla."
-  },
-  "desk": {
-   "name": "skrivbordet",
-   "names": [
-    "skrivbord",
-    "kaptenens skrivbord"
-   ],
-   "description": "Skrivbordet är fastskruvat i golvet."
-  },
-  "oxygen": {
-   "name": "syrgastuben",
-   "names": [
-    "syrgastub",
-    "syrgasen",
-    "syrgas",
-    "tuben"
-   ],
-   "here": "En syrgastub ligger under skrivbordet.",
-   "description": "En tub med ren syrgas."
-  },
-  "bottle": {
-   "name": "buteljskeppet",
-   "names": [
-    "skeppet i flaskan",
-    "flaskan",
-    "flaska"
-   ],
-   "here": "Ett gammalt buteljskepp flyter nära taket.",
-   "description": "Lustigt att det lilla skeppet har klarat sig bättre än det du är i."
-  },
-  "welder": {
-   "name": "svetsen",
-   "names": [
-    "svets",
-    "svetsaggregatet",
-    "svetsapparaten"
-   ],
-   "here": "I ett skåp står en gammal svets.",
-   "description": "Ett gammalt svetsaggregat i förvånansvärt gott skick. Det fungerar inte under vatten. Det hålls fast i väggen av ett par spårskruvar."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "skottet",
-    "mörkret",
-    "ut"
-   ],
-   "here": "Ett skott leder ut i mörkret."
-  },
-  "cabin.hatch": {
-   "names": [
-    "luckan",
-    "lucka",
-    "upp"
-   ],
-   "here": "Det finns en tung lucka i taket."
-  },
-  "corridor.cabin": {
-   "names": [
-    "tillbaka",
-    "hytten"
-   ],
-   "here": "Ett öppet skott leder tillbaka till din hytt."
-  },
-  "corridor.galley": {
-   "names": [
-    "byssdörren"
-   ],
-   "here": "Ett annat skott öppnar sig mot något som ser ut som en bysse."
-  },
-  "corridor.bridge": {
-   "names": [
-    "upp",
-    "uppför trappan"
-   ],
-   "here": "Uppför trappan ligger bryggan."
-  },
-  "corridor.engine": {
-   "names": [
-    "ner",
-    "nedför trappan"
-   ],
-   "here": "Nedför trappan ligger maskinrummet."
-  },
-  "galley.corridor": {
-   "names": [
-    "tillbaka",
-    "ut",
-    "dörren"
-   ],
-   "here": "En dörr leder tillbaka ut i korridoren."
-  },
-  "bridge.corridor": {
-   "names": [
-    "ner",
-    "tillbaka",
-    "trappan"
-   ],
-   "here": "En trappa leder ner till korridoren."
-  },
-  "bridge.captain": {
-   "names": [
-    "dörren",
-    "dörr",
-    "kaptenens dörr"
-   ],
-   "here": "En dörr med en skylt: Kapten."
-  },
-  "captain.bridge": {
-   "names": [
-    "tillbaka",
-    "ut",
-    "dörren"
-   ],
-   "here": "Dörren leder tillbaka ut till bryggan."
-  },
-  "engine.corridor": {
-   "names": [
-    "tillbaka",
-    "upp",
-    "trappan"
-   ],
-   "here": "Trappan leder tillbaka upp till korridoren."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "En luftficka har bildats runt luckan."
- },
- "say": {
-  "key_seen": "När du tittar närmare hittar du en liten nyckel bakom affischen.",
-  "knife_seen": "Bland röran i lådan ligger en bordskniv – det enda i hyggligt skick.",
-  "welder_unscrewed": "Med bordskniven skruvar du loss skruvarna en efter en, tills svetsen sitter löst.",
-  "welder_stuck": "Den sitter fortfarande fastskruvad i väggen.",
-  "door_unlocked": "Förvånansvärt nog vrids nyckeln lätt. Kaptenens dörr är upplåst.",
-  "door_locked": "Kaptenens dörr är låst.",
-  "hatch_locked": "Luckan är reglad utifrån. Du måste på något sätt bränna dig igenom låset.",
-  "air_pocket": "Du öppnar ventilen. Syrgasen bubblar upp och bildar en luftficka runt luckan.",
-  "air_already": "Det finns redan en luftficka här inne.",
-  "oxygen_leaks": "Nej – gasen skulle bara bubbla bort här.",
-  "welder_needs_air": "Svetsen fungerar inte under vatten. Du behöver luft runt luckan först.",
-  "hatch_welded": "I luftfickan bränner svetsen igenom regeln. Luckan är fri!",
-  "welder_not_here": "Det finns inget att svetsa här.",
-  "hint_torch_1": "Det är mörkt där ute. Finns det något här som ger ljus?",
-  "hint_torch_2": "Ta lampan från golvet: säg ta lampan.",
-  "hint_key_1": "Någonstans i korridoren glimmade något i lampans sken.",
-  "hint_key_2": "Titta på affischen i korridoren.",
-  "hint_key_3": "Titta på affischen och ta sedan nyckeln.",
-  "hint_door_1": "En låst dörr med ett C ... och en nyckel med ett C.",
-  "hint_door_2": "På bryggan, säg: använd nyckeln på dörren.",
-  "hint_oxygen_1": "Kaptenens hytt har mer att bjuda på än gamla böcker.",
-  "hint_oxygen_2": "Ta syrgastuben under kaptenens skrivbord.",
-  "hint_knife_1": "Lådan i byssan kanske gömmer något användbart.",
-  "hint_knife_2": "Titta på lådan i byssan och ta sedan kniven.",
-  "hint_welder_1": "Svetsen i maskinrummet hålls av spårskruvar. Vad har en platt kant?",
-  "hint_welder_2": "I maskinrummet, säg: använd kniven på svetsen.",
-  "hint_take_welder": "Nu sitter svetsen löst – ta den.",
-  "hint_air_1": "En svets behöver luft för att fungera. Var kan luft komma ifrån?",
-  "hint_air_2": "I din hytt, säg: använd syrgasen på luckan.",
-  "hint_weld_1": "Nu finns det luft runt luckan. Använd svetsen på luckan.",
-  "hint_out": "Luckan är öppen – simma upp genom luckan!"
- }
+ "room.cabin.name": "hytten",
+ "room.cabin.names": [
+  "hytt",
+  "det mörka rummet",
+  "första rummet"
+ ],
+ "room.cabin.description": "Du är i en liten hytt. Ett blåaktigt ljus silar in genom ett litet runt fönster, och väggarna är bar metall.",
+ "room.corridor.name": "korridoren",
+ "room.corridor.names": [
+  "korridor",
+  "gången"
+ ],
+ "room.corridor.description": "En mörk korridor nästan utan utsmyckning. Skott på båda sidor, och längst bort leder en trappa upp och ner.",
+ "room.galley.name": "byssan",
+ "room.galley.names": [
+  "bysse",
+  "köket",
+  "kök"
+ ],
+ "room.galley.description": "Skeppets bysse. Golvet är täckt av skräp, kastruller och pannor ligger längs väggen, och den rostiga spisen har stekt sitt sista ägg.",
+ "room.bridge.name": "bryggan",
+ "room.bridge.names": [
+  "brygga",
+  "styrhytten",
+  "uppe"
+ ],
+ "room.bridge.description": "Här var bryggan – fronten är krossad, men längst bak rostar en rad reglage och mätare sakta i saltvattnet.",
+ "room.captain.name": "kaptenens hytt",
+ "room.captain.names": [
+  "kaptenshytten",
+  "kaptenens rum",
+  "kaptenen"
+ ],
+ "room.captain.description": "En lite större hytt med ett skrivbord fastskruvat i golvet. Det som en gång var böcker ligger som grå gröt på golvet. Under taket finns en liten luftficka.",
+ "room.engine.name": "maskinrummet",
+ "room.engine.names": [
+  "maskinrum",
+  "maskinen",
+  "nere"
+ ],
+ "room.engine.description": "En hög rostande maskiner. Till och med vattnet känns smutsigt här nere.",
+ "room.outside.name": "öppna havet",
+ "room.outside.names": [
+  "ute",
+  "havet"
+ ],
+ "room.outside.description": "Det öppna havet, med solen långt ovanför.",
+ "item.torch.name": "lampan",
+ "item.torch.names": [
+  "lampa",
+  "ficklampan",
+  "ficklampa",
+  "ljuset"
+ ],
+ "item.torch.here": "Din lampa ligger på golvet och kastar en svag ljuskägla.",
+ "item.torch.description": "Din pålitliga lampa. Du har haft den i evigheter, och den har aldrig svikit dig.",
+ "item.thing.name": "grejen",
+ "item.thing.names": [
+  "grej",
+  "grejen i hörnet",
+  "saken"
+ ],
+ "item.thing.here": "Det ligger en grej i hörnet.",
+ "item.thing.description": "Det är en grej. Bäst att inte tänka för mycket på den.",
+ "item.plaque.name": "affischen",
+ "item.plaque.names": [
+  "affisch",
+  "skylten",
+  "plakatet"
+ ],
+ "item.plaque.here": "En stor affisch hänger bredvid ett av skotten. Något i hörnet glimmar i lampans sken.",
+ "item.plaque.description": "En gammal affisch: Först i kampen för friheten!",
+ "item.key.name": "nyckeln",
+ "item.key.names": [
+  "nyckel",
+  "den lilla nyckeln"
+ ],
+ "item.key.here": "En liten nyckel sitter fast bakom affischen.",
+ "item.key.description": "En liten mässingsnyckel. Bokstaven C är ingraverad.",
+ "item.drawer.name": "lådan",
+ "item.drawer.names": [
+  "låda",
+  "bordet",
+  "bord"
+ ],
+ "item.drawer.here": "En låda i ett av borden står på glänt.",
+ "item.drawer.description": "Vilken röra.",
+ "item.knife.name": "bordskniven",
+ "item.knife.names": [
+  "kniven",
+  "kniv"
+ ],
+ "item.knife.here": "Det enda i hyggligt skick i lådan är en bordskniv.",
+ "item.knife.description": "En mycket slö kniv med platt spets.",
+ "item.controls.name": "reglagen",
+ "item.controls.names": [
+  "reglage",
+  "spakarna",
+  "spakar",
+  "ratten"
+ ],
+ "item.controls.description": "Ingen av spakarna rör sig, och inga lampor lyser. Skeppet är inte direkt i nyskick.",
+ "item.panels.name": "mätarna",
+ "item.panels.names": [
+  "mätare",
+  "instrumenten",
+  "panelerna"
+ ],
+ "item.panels.description": "Visarna i mätarna står helt stilla.",
+ "item.desk.name": "skrivbordet",
+ "item.desk.names": [
+  "skrivbord",
+  "kaptenens skrivbord"
+ ],
+ "item.desk.description": "Skrivbordet är fastskruvat i golvet.",
+ "item.oxygen.name": "syrgastuben",
+ "item.oxygen.names": [
+  "syrgastub",
+  "syrgasen",
+  "syrgas",
+  "tuben"
+ ],
+ "item.oxygen.here": "En syrgastub ligger under skrivbordet.",
+ "item.oxygen.description": "En tub med ren syrgas.",
+ "item.bottle.name": "buteljskeppet",
+ "item.bottle.names": [
+  "skeppet i flaskan",
+  "flaskan",
+  "flaska"
+ ],
+ "item.bottle.here": "Ett gammalt buteljskepp flyter nära taket.",
+ "item.bottle.description": "Lustigt att det lilla skeppet har klarat sig bättre än det du är i.",
+ "item.welder.name": "svetsen",
+ "item.welder.names": [
+  "svets",
+  "svetsaggregatet",
+  "svetsapparaten"
+ ],
+ "item.welder.here": "I ett skåp står en gammal svets.",
+ "item.welder.description": "Ett gammalt svetsaggregat i förvånansvärt gott skick. Det fungerar inte under vatten. Det hålls fast i väggen av ett par spårskruvar.",
+ "exit.cabin.corridor.names": [
+  "skottet",
+  "mörkret",
+  "ut"
+ ],
+ "exit.cabin.corridor.here": "Ett skott leder ut i mörkret.",
+ "exit.cabin.hatch.names": [
+  "luckan",
+  "lucka",
+  "upp"
+ ],
+ "exit.cabin.hatch.here": "Det finns en tung lucka i taket.",
+ "exit.corridor.cabin.names": [
+  "tillbaka",
+  "hytten"
+ ],
+ "exit.corridor.cabin.here": "Ett öppet skott leder tillbaka till din hytt.",
+ "exit.corridor.galley.names": [
+  "byssdörren"
+ ],
+ "exit.corridor.galley.here": "Ett annat skott öppnar sig mot något som ser ut som en bysse.",
+ "exit.corridor.bridge.names": [
+  "upp",
+  "uppför trappan"
+ ],
+ "exit.corridor.bridge.here": "Uppför trappan ligger bryggan.",
+ "exit.corridor.engine.names": [
+  "ner",
+  "nedför trappan"
+ ],
+ "exit.corridor.engine.here": "Nedför trappan ligger maskinrummet.",
+ "exit.galley.corridor.names": [
+  "tillbaka",
+  "ut",
+  "dörren"
+ ],
+ "exit.galley.corridor.here": "En dörr leder tillbaka ut i korridoren.",
+ "exit.bridge.corridor.names": [
+  "ner",
+  "tillbaka",
+  "trappan"
+ ],
+ "exit.bridge.corridor.here": "En trappa leder ner till korridoren.",
+ "exit.bridge.captain.names": [
+  "dörren",
+  "dörr",
+  "kaptenens dörr"
+ ],
+ "exit.bridge.captain.here": "En dörr med en skylt: Kapten.",
+ "exit.captain.bridge.names": [
+  "tillbaka",
+  "ut",
+  "dörren"
+ ],
+ "exit.captain.bridge.here": "Dörren leder tillbaka ut till bryggan.",
+ "exit.engine.corridor.names": [
+  "tillbaka",
+  "upp",
+  "trappan"
+ ],
+ "exit.engine.corridor.here": "Trappan leder tillbaka upp till korridoren.",
+ "flag.cabin:air_pocket": "En luftficka har bildats runt luckan.",
+ "say.key_seen": "När du tittar närmare hittar du en liten nyckel bakom affischen.",
+ "say.knife_seen": "Bland röran i lådan ligger en bordskniv – det enda i hyggligt skick.",
+ "say.welder_unscrewed": "Med bordskniven skruvar du loss skruvarna en efter en, tills svetsen sitter löst.",
+ "say.welder_stuck": "Den sitter fortfarande fastskruvad i väggen.",
+ "say.door_unlocked": "Förvånansvärt nog vrids nyckeln lätt. Kaptenens dörr är upplåst.",
+ "say.door_locked": "Kaptenens dörr är låst.",
+ "say.hatch_locked": "Luckan är reglad utifrån. Du måste på något sätt bränna dig igenom låset.",
+ "say.air_pocket": "Du öppnar ventilen. Syrgasen bubblar upp och bildar en luftficka runt luckan.",
+ "say.air_already": "Det finns redan en luftficka här inne.",
+ "say.oxygen_leaks": "Nej – gasen skulle bara bubbla bort här.",
+ "say.welder_needs_air": "Svetsen fungerar inte under vatten. Du behöver luft runt luckan först.",
+ "say.hatch_welded": "I luftfickan bränner svetsen igenom regeln. Luckan är fri!",
+ "say.welder_not_here": "Det finns inget att svetsa här.",
+ "say.hint_torch_1": "Det är mörkt där ute. Finns det något här som ger ljus?",
+ "say.hint_torch_2": "Ta lampan från golvet: säg ta lampan.",
+ "say.hint_key_1": "Någonstans i korridoren glimmade något i lampans sken.",
+ "say.hint_key_2": "Titta på affischen i korridoren.",
+ "say.hint_key_3": "Titta på affischen och ta sedan nyckeln.",
+ "say.hint_door_1": "En låst dörr med ett C ... och en nyckel med ett C.",
+ "say.hint_door_2": "På bryggan, säg: använd nyckeln på dörren.",
+ "say.hint_oxygen_1": "Kaptenens hytt har mer att bjuda på än gamla böcker.",
+ "say.hint_oxygen_2": "Ta syrgastuben under kaptenens skrivbord.",
+ "say.hint_knife_1": "Lådan i byssan kanske gömmer något användbart.",
+ "say.hint_knife_2": "Titta på lådan i byssan och ta sedan kniven.",
+ "say.hint_welder_1": "Svetsen i maskinrummet hålls av spårskruvar. Vad har en platt kant?",
+ "say.hint_welder_2": "I maskinrummet, säg: använd kniven på svetsen.",
+ "say.hint_take_welder": "Nu sitter svetsen löst – ta den.",
+ "say.hint_air_1": "En svets behöver luft för att fungera. Var kan luft komma ifrån?",
+ "say.hint_air_2": "I din hytt, säg: använd syrgasen på luckan.",
+ "say.hint_weld_1": "Nu finns det luft runt luckan. Använd svetsen på luckan.",
+ "say.hint_out": "Luckan är öppen – simma upp genom luckan!"
 }

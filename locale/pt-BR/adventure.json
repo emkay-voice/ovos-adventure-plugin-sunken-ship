@@ -18,317 +18,247 @@
   "A escotilha se abre e, lá no alto, o sol brilha através da água. Você está livre!",
   "Enquanto sobe devagar para a superfície, você olha para o navio que o prendeu. Daqui de fora ele parece bem tranquilo. Algumas bolhas escapam quando você ri de alívio dentro da máscara."
  ],
- "rooms": {
-  "cabin": {
-   "name": "a cabine",
-   "names": [
-    "cabine",
-    "camarote",
-    "o quarto escuro",
-    "o primeiro quarto"
-   ],
-   "description": "Você está em uma cabine pequena. Uma luz azulada entra por uma pequena vigia, e as paredes são de metal nu."
-  },
-  "corridor": {
-   "name": "o corredor",
-   "names": [
-    "corredor",
-    "a passagem"
-   ],
-   "description": "Um corredor escuro, quase sem decoração. Anteparas dos dois lados e, no fundo, uma escada que sobe e desce."
-  },
-  "galley": {
-   "name": "a cozinha",
-   "names": [
-    "cozinha",
-    "a copa"
-   ],
-   "description": "A cozinha do navio. O chão está coberto de destroços, panelas espalhadas junto à parede, e o fogão enferrujado já fritou seu último ovo."
-  },
-  "bridge": {
-   "name": "a ponte",
-   "names": [
-    "ponte",
-    "a casa do leme",
-    "lá em cima"
-   ],
-   "description": "Isto era a ponte – a frente está esmagada, mas ao fundo uma fila de comandos e mostradores enferruja lentamente na água salgada."
-  },
-  "captain": {
-   "name": "a cabine do capitão",
-   "names": [
-    "cabine do capitão",
-    "camarote do capitão",
-    "o quarto do capitão",
-    "capitão"
-   ],
-   "description": "Uma cabine um pouco maior, com uma escrivaninha parafusada no chão. O que antes eram livros está no chão como um mingau cinza. Sob o teto há um pequeno bolsão de ar."
-  },
-  "engine": {
-   "name": "a casa de máquinas",
-   "names": [
-    "casa de máquinas",
-    "as máquinas",
-    "lá embaixo"
-   ],
-   "description": "Um monte de máquinas enferrujadas. Até a água parece suja aqui embaixo."
-  },
-  "outside": {
-   "name": "o mar aberto",
-   "names": [
-    "o mar",
-    "alto-mar"
-   ],
-   "description": "O mar aberto, com o sol lá no alto."
-  }
- },
- "items": {
-  "torch": {
-   "name": "a lanterna",
-   "names": [
-    "lanterna",
-    "a luz"
-   ],
-   "here": "Sua lanterna está no chão, lançando um fraco cone de luz.",
-   "description": "Sua fiel lanterna. Você a tem desde sempre, e ela nunca o deixou na mão."
-  },
-  "thing": {
-   "name": "a coisa",
-   "names": [
-    "coisa",
-    "a coisa no canto",
-    "o treco"
-   ],
-   "here": "Há uma coisa no canto.",
-   "description": "É uma coisa. Melhor não pensar muito nela."
-  },
-  "plaque": {
-   "name": "o cartaz",
-   "names": [
-    "cartaz",
-    "o pôster",
-    "a placa"
-   ],
-   "here": "Um grande cartaz está pendurado junto a uma das anteparas. Algo brilha no canto à luz da lanterna.",
-   "description": "Um cartaz antigo: Os primeiros a lutar pela liberdade!"
-  },
-  "key": {
-   "name": "a chave",
-   "names": [
-    "chave",
-    "a chavinha"
-   ],
-   "here": "Uma pequena chave está presa atrás do cartaz.",
-   "description": "Uma pequena chave de latão. A letra C está gravada nela."
-  },
-  "drawer": {
-   "name": "a gaveta",
-   "names": [
-    "gaveta",
-    "a mesa",
-    "mesa"
-   ],
-   "here": "A gaveta de uma das mesas está entreaberta.",
-   "description": "Que bagunça."
-  },
-  "knife": {
-   "name": "a faca de mesa",
-   "names": [
-    "faca de mesa",
-    "a faca",
-    "faca"
-   ],
-   "here": "A única coisa em bom estado na gaveta é uma faca de mesa.",
-   "description": "Uma faca muito cega, de ponta chata."
-  },
-  "controls": {
-   "name": "os comandos",
-   "names": [
-    "comandos",
-    "as alavancas",
-    "alavancas",
-    "o leme"
-   ],
-   "description": "Nenhuma alavanca se mexe, e nenhuma luz está acesa. Este navio não está exatamente novo em folha."
-  },
-  "panels": {
-   "name": "os mostradores",
-   "names": [
-    "mostradores",
-    "os instrumentos",
-    "instrumentos"
-   ],
-   "description": "Os ponteiros dos mostradores estão completamente parados."
-  },
-  "desk": {
-   "name": "a escrivaninha",
-   "names": [
-    "escrivaninha",
-    "secretária",
-    "a mesa do capitão"
-   ],
-   "description": "A escrivaninha está parafusada no chão."
-  },
-  "oxygen": {
-   "name": "o cilindro de oxigênio",
-   "names": [
-    "cilindro de oxigênio",
-    "o cilindro",
-    "cilindro",
-    "o oxigênio",
-    "oxigênio"
-   ],
-   "here": "Há um cilindro de oxigênio embaixo da escrivaninha.",
-   "description": "Um cilindro de oxigênio puro."
-  },
-  "bottle": {
-   "name": "o navio na garrafa",
-   "names": [
-    "navio na garrafa",
-    "a garrafa"
-   ],
-   "here": "Um velho navio na garrafa flutua perto do teto.",
-   "description": "Engraçado como este naviozinho se saiu melhor do que aquele em que você está."
-  },
-  "welder": {
-   "name": "a máquina de solda",
-   "names": [
-    "máquina de solda",
-    "a solda",
-    "solda",
-    "o soldador"
-   ],
-   "here": "Em um armário há uma velha máquina de solda.",
-   "description": "Uma velha máquina de solda, surpreendentemente em bom estado. Não funciona debaixo d'água. Está presa à parede por alguns parafusos de fenda."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "a antepara",
-    "antepara",
-    "a escuridão",
-    "para fora",
-    "lá fora"
-   ],
-   "here": "Uma antepara dá para a escuridão."
-  },
-  "cabin.hatch": {
-   "names": [
-    "a escotilha",
-    "escotilha",
-    "para cima"
-   ],
-   "here": "Há uma pesada escotilha no teto."
-  },
-  "corridor.cabin": {
-   "names": [
-    "de volta",
-    "voltar",
-    "para trás"
-   ],
-   "here": "Uma antepara aberta leva de volta à sua cabine."
-  },
-  "corridor.galley": {
-   "names": [
-    "a porta da cozinha"
-   ],
-   "here": "Outra antepara dá para algo que parece uma cozinha."
-  },
-  "corridor.bridge": {
-   "names": [
-    "para cima",
-    "escada acima"
-   ],
-   "here": "Escada acima fica a ponte."
-  },
-  "corridor.engine": {
-   "names": [
-    "para baixo",
-    "escada abaixo"
-   ],
-   "here": "Escada abaixo fica a casa de máquinas."
-  },
-  "galley.corridor": {
-   "names": [
-    "de volta",
-    "voltar",
-    "para trás",
-    "a porta"
-   ],
-   "here": "Uma porta leva de volta ao corredor."
-  },
-  "bridge.corridor": {
-   "names": [
-    "para baixo",
-    "de volta",
-    "voltar",
-    "para trás",
-    "a escada"
-   ],
-   "here": "Uma escada desce até o corredor."
-  },
-  "bridge.captain": {
-   "names": [
-    "a porta",
-    "porta",
-    "a porta do capitão"
-   ],
-   "here": "Uma porta com uma placa: Capitão."
-  },
-  "captain.bridge": {
-   "names": [
-    "de volta",
-    "voltar",
-    "para trás"
-   ],
-   "here": "A porta leva de volta à ponte."
-  },
-  "engine.corridor": {
-   "names": [
-    "de volta",
-    "voltar",
-    "para trás",
-    "para cima",
-    "a escada"
-   ],
-   "here": "A escada sobe de volta ao corredor."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Um bolsão de ar se formou ao redor da escotilha."
- },
- "say": {
-  "key_seen": "Olhando de perto, você encontra uma pequena chave atrás do cartaz.",
-  "knife_seen": "Na bagunça da gaveta há uma faca de mesa – a única coisa em bom estado.",
-  "welder_unscrewed": "Com a faca de mesa, você solta os parafusos um a um, até a máquina de solda ficar solta.",
-  "welder_stuck": "Ela ainda está parafusada na parede.",
-  "door_unlocked": "Surpreendentemente, a chave gira com facilidade. A porta do capitão está destrancada.",
-  "door_locked": "A porta do capitão está trancada.",
-  "hatch_locked": "A escotilha está trancada por fora. Você teria que queimar a tranca de algum jeito.",
-  "air_pocket": "Você abre a válvula. O oxigênio sobe borbulhando e forma um bolsão de ar ao redor da escotilha.",
-  "air_already": "Já há um bolsão de ar aqui.",
-  "oxygen_leaks": "Não – aqui o gás simplesmente escaparia em bolhas.",
-  "welder_needs_air": "A máquina de solda não funciona debaixo d'água. Primeiro você precisa de ar ao redor da escotilha.",
-  "hatch_welded": "No bolsão de ar, a máquina de solda queima o ferrolho. A escotilha está livre!",
-  "welder_not_here": "Não há nada para soldar aqui.",
-  "hint_torch_1": "Está escuro lá fora. Há algo aqui que dê luz?",
-  "hint_torch_2": "Pegue a lanterna do chão: diga pegue a lanterna.",
-  "hint_key_1": "Em algum lugar do corredor algo brilhou à luz da lanterna.",
-  "hint_key_2": "Olhe o cartaz no corredor.",
-  "hint_key_3": "Olhe o cartaz e depois pegue a chave.",
-  "hint_door_1": "Uma porta trancada com um C ... e uma chave com um C.",
-  "hint_door_2": "Na ponte, diga: use a chave na porta.",
-  "hint_oxygen_1": "A cabine do capitão tem mais a oferecer do que livros velhos.",
-  "hint_oxygen_2": "Pegue o cilindro de oxigênio embaixo da escrivaninha do capitão.",
-  "hint_knife_1": "A gaveta da cozinha pode esconder algo útil.",
-  "hint_knife_2": "Olhe a gaveta na cozinha e depois pegue a faca.",
-  "hint_welder_1": "A máquina de solda na casa de máquinas está presa por parafusos de fenda. O que tem uma borda chata?",
-  "hint_welder_2": "Na casa de máquinas, diga: use a faca na máquina de solda.",
-  "hint_take_welder": "Agora a máquina de solda está solta – pegue-a.",
-  "hint_air_1": "Uma máquina de solda precisa de ar para funcionar. De onde poderia vir ar?",
-  "hint_air_2": "Na sua cabine, diga: use o oxigênio na escotilha.",
-  "hint_weld_1": "Agora há ar ao redor da escotilha. Use a máquina de solda na escotilha.",
-  "hint_out": "A escotilha está aberta – nade para cima pela escotilha!"
- }
+ "room.cabin.name": "a cabine",
+ "room.cabin.names": [
+  "cabine",
+  "camarote",
+  "o quarto escuro",
+  "o primeiro quarto"
+ ],
+ "room.cabin.description": "Você está em uma cabine pequena. Uma luz azulada entra por uma pequena vigia, e as paredes são de metal nu.",
+ "room.corridor.name": "o corredor",
+ "room.corridor.names": [
+  "corredor",
+  "a passagem"
+ ],
+ "room.corridor.description": "Um corredor escuro, quase sem decoração. Anteparas dos dois lados e, no fundo, uma escada que sobe e desce.",
+ "room.galley.name": "a cozinha",
+ "room.galley.names": [
+  "cozinha",
+  "a copa"
+ ],
+ "room.galley.description": "A cozinha do navio. O chão está coberto de destroços, panelas espalhadas junto à parede, e o fogão enferrujado já fritou seu último ovo.",
+ "room.bridge.name": "a ponte",
+ "room.bridge.names": [
+  "ponte",
+  "a casa do leme",
+  "lá em cima"
+ ],
+ "room.bridge.description": "Isto era a ponte – a frente está esmagada, mas ao fundo uma fila de comandos e mostradores enferruja lentamente na água salgada.",
+ "room.captain.name": "a cabine do capitão",
+ "room.captain.names": [
+  "cabine do capitão",
+  "camarote do capitão",
+  "o quarto do capitão",
+  "capitão"
+ ],
+ "room.captain.description": "Uma cabine um pouco maior, com uma escrivaninha parafusada no chão. O que antes eram livros está no chão como um mingau cinza. Sob o teto há um pequeno bolsão de ar.",
+ "room.engine.name": "a casa de máquinas",
+ "room.engine.names": [
+  "casa de máquinas",
+  "as máquinas",
+  "lá embaixo"
+ ],
+ "room.engine.description": "Um monte de máquinas enferrujadas. Até a água parece suja aqui embaixo.",
+ "room.outside.name": "o mar aberto",
+ "room.outside.names": [
+  "o mar",
+  "alto-mar"
+ ],
+ "room.outside.description": "O mar aberto, com o sol lá no alto.",
+ "item.torch.name": "a lanterna",
+ "item.torch.names": [
+  "lanterna",
+  "a luz"
+ ],
+ "item.torch.here": "Sua lanterna está no chão, lançando um fraco cone de luz.",
+ "item.torch.description": "Sua fiel lanterna. Você a tem desde sempre, e ela nunca o deixou na mão.",
+ "item.thing.name": "a coisa",
+ "item.thing.names": [
+  "coisa",
+  "a coisa no canto",
+  "o treco"
+ ],
+ "item.thing.here": "Há uma coisa no canto.",
+ "item.thing.description": "É uma coisa. Melhor não pensar muito nela.",
+ "item.plaque.name": "o cartaz",
+ "item.plaque.names": [
+  "cartaz",
+  "o pôster",
+  "a placa"
+ ],
+ "item.plaque.here": "Um grande cartaz está pendurado junto a uma das anteparas. Algo brilha no canto à luz da lanterna.",
+ "item.plaque.description": "Um cartaz antigo: Os primeiros a lutar pela liberdade!",
+ "item.key.name": "a chave",
+ "item.key.names": [
+  "chave",
+  "a chavinha"
+ ],
+ "item.key.here": "Uma pequena chave está presa atrás do cartaz.",
+ "item.key.description": "Uma pequena chave de latão. A letra C está gravada nela.",
+ "item.drawer.name": "a gaveta",
+ "item.drawer.names": [
+  "gaveta",
+  "a mesa",
+  "mesa"
+ ],
+ "item.drawer.here": "A gaveta de uma das mesas está entreaberta.",
+ "item.drawer.description": "Que bagunça.",
+ "item.knife.name": "a faca de mesa",
+ "item.knife.names": [
+  "faca de mesa",
+  "a faca",
+  "faca"
+ ],
+ "item.knife.here": "A única coisa em bom estado na gaveta é uma faca de mesa.",
+ "item.knife.description": "Uma faca muito cega, de ponta chata.",
+ "item.controls.name": "os comandos",
+ "item.controls.names": [
+  "comandos",
+  "as alavancas",
+  "alavancas",
+  "o leme"
+ ],
+ "item.controls.description": "Nenhuma alavanca se mexe, e nenhuma luz está acesa. Este navio não está exatamente novo em folha.",
+ "item.panels.name": "os mostradores",
+ "item.panels.names": [
+  "mostradores",
+  "os instrumentos",
+  "instrumentos"
+ ],
+ "item.panels.description": "Os ponteiros dos mostradores estão completamente parados.",
+ "item.desk.name": "a escrivaninha",
+ "item.desk.names": [
+  "escrivaninha",
+  "secretária",
+  "a mesa do capitão"
+ ],
+ "item.desk.description": "A escrivaninha está parafusada no chão.",
+ "item.oxygen.name": "o cilindro de oxigênio",
+ "item.oxygen.names": [
+  "cilindro de oxigênio",
+  "o cilindro",
+  "cilindro",
+  "o oxigênio",
+  "oxigênio"
+ ],
+ "item.oxygen.here": "Há um cilindro de oxigênio embaixo da escrivaninha.",
+ "item.oxygen.description": "Um cilindro de oxigênio puro.",
+ "item.bottle.name": "o navio na garrafa",
+ "item.bottle.names": [
+  "navio na garrafa",
+  "a garrafa"
+ ],
+ "item.bottle.here": "Um velho navio na garrafa flutua perto do teto.",
+ "item.bottle.description": "Engraçado como este naviozinho se saiu melhor do que aquele em que você está.",
+ "item.welder.name": "a máquina de solda",
+ "item.welder.names": [
+  "máquina de solda",
+  "a solda",
+  "solda",
+  "o soldador"
+ ],
+ "item.welder.here": "Em um armário há uma velha máquina de solda.",
+ "item.welder.description": "Uma velha máquina de solda, surpreendentemente em bom estado. Não funciona debaixo d'água. Está presa à parede por alguns parafusos de fenda.",
+ "exit.cabin.corridor.names": [
+  "a antepara",
+  "antepara",
+  "a escuridão",
+  "para fora",
+  "lá fora"
+ ],
+ "exit.cabin.corridor.here": "Uma antepara dá para a escuridão.",
+ "exit.cabin.hatch.names": [
+  "a escotilha",
+  "escotilha",
+  "para cima"
+ ],
+ "exit.cabin.hatch.here": "Há uma pesada escotilha no teto.",
+ "exit.corridor.cabin.names": [
+  "de volta",
+  "voltar",
+  "para trás"
+ ],
+ "exit.corridor.cabin.here": "Uma antepara aberta leva de volta à sua cabine.",
+ "exit.corridor.galley.names": [
+  "a porta da cozinha"
+ ],
+ "exit.corridor.galley.here": "Outra antepara dá para algo que parece uma cozinha.",
+ "exit.corridor.bridge.names": [
+  "para cima",
+  "escada acima"
+ ],
+ "exit.corridor.bridge.here": "Escada acima fica a ponte.",
+ "exit.corridor.engine.names": [
+  "para baixo",
+  "escada abaixo"
+ ],
+ "exit.corridor.engine.here": "Escada abaixo fica a casa de máquinas.",
+ "exit.galley.corridor.names": [
+  "de volta",
+  "voltar",
+  "para trás",
+  "a porta"
+ ],
+ "exit.galley.corridor.here": "Uma porta leva de volta ao corredor.",
+ "exit.bridge.corridor.names": [
+  "para baixo",
+  "de volta",
+  "voltar",
+  "para trás",
+  "a escada"
+ ],
+ "exit.bridge.corridor.here": "Uma escada desce até o corredor.",
+ "exit.bridge.captain.names": [
+  "a porta",
+  "porta",
+  "a porta do capitão"
+ ],
+ "exit.bridge.captain.here": "Uma porta com uma placa: Capitão.",
+ "exit.captain.bridge.names": [
+  "de volta",
+  "voltar",
+  "para trás"
+ ],
+ "exit.captain.bridge.here": "A porta leva de volta à ponte.",
+ "exit.engine.corridor.names": [
+  "de volta",
+  "voltar",
+  "para trás",
+  "para cima",
+  "a escada"
+ ],
+ "exit.engine.corridor.here": "A escada sobe de volta ao corredor.",
+ "flag.cabin:air_pocket": "Um bolsão de ar se formou ao redor da escotilha.",
+ "say.key_seen": "Olhando de perto, você encontra uma pequena chave atrás do cartaz.",
+ "say.knife_seen": "Na bagunça da gaveta há uma faca de mesa – a única coisa em bom estado.",
+ "say.welder_unscrewed": "Com a faca de mesa, você solta os parafusos um a um, até a máquina de solda ficar solta.",
+ "say.welder_stuck": "Ela ainda está parafusada na parede.",
+ "say.door_unlocked": "Surpreendentemente, a chave gira com facilidade. A porta do capitão está destrancada.",
+ "say.door_locked": "A porta do capitão está trancada.",
+ "say.hatch_locked": "A escotilha está trancada por fora. Você teria que queimar a tranca de algum jeito.",
+ "say.air_pocket": "Você abre a válvula. O oxigênio sobe borbulhando e forma um bolsão de ar ao redor da escotilha.",
+ "say.air_already": "Já há um bolsão de ar aqui.",
+ "say.oxygen_leaks": "Não – aqui o gás simplesmente escaparia em bolhas.",
+ "say.welder_needs_air": "A máquina de solda não funciona debaixo d'água. Primeiro você precisa de ar ao redor da escotilha.",
+ "say.hatch_welded": "No bolsão de ar, a máquina de solda queima o ferrolho. A escotilha está livre!",
+ "say.welder_not_here": "Não há nada para soldar aqui.",
+ "say.hint_torch_1": "Está escuro lá fora. Há algo aqui que dê luz?",
+ "say.hint_torch_2": "Pegue a lanterna do chão: diga pegue a lanterna.",
+ "say.hint_key_1": "Em algum lugar do corredor algo brilhou à luz da lanterna.",
+ "say.hint_key_2": "Olhe o cartaz no corredor.",
+ "say.hint_key_3": "Olhe o cartaz e depois pegue a chave.",
+ "say.hint_door_1": "Uma porta trancada com um C ... e uma chave com um C.",
+ "say.hint_door_2": "Na ponte, diga: use a chave na porta.",
+ "say.hint_oxygen_1": "A cabine do capitão tem mais a oferecer do que livros velhos.",
+ "say.hint_oxygen_2": "Pegue o cilindro de oxigênio embaixo da escrivaninha do capitão.",
+ "say.hint_knife_1": "A gaveta da cozinha pode esconder algo útil.",
+ "say.hint_knife_2": "Olhe a gaveta na cozinha e depois pegue a faca.",
+ "say.hint_welder_1": "A máquina de solda na casa de máquinas está presa por parafusos de fenda. O que tem uma borda chata?",
+ "say.hint_welder_2": "Na casa de máquinas, diga: use a faca na máquina de solda.",
+ "say.hint_take_welder": "Agora a máquina de solda está solta – pegue-a.",
+ "say.hint_air_1": "Uma máquina de solda precisa de ar para funcionar. De onde poderia vir ar?",
+ "say.hint_air_2": "Na sua cabine, diga: use o oxigênio na escotilha.",
+ "say.hint_weld_1": "Agora há ar ao redor da escotilha. Use a máquina de solda na escotilha.",
+ "say.hint_out": "A escotilha está aberta – nade para cima pela escotilha!"
 }

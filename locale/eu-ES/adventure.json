@@ -17,314 +17,244 @@
   "Eskotila irekitzen da, eta goian-goian eguzkia distiraka ikusten da uretan zehar. Libre zaude!",
   "Poliki azalerantz igotzen zaren bitartean, behera begiratzen diozu harrapatuta eduki zaituen itsasontziari. Hemendik oso lasaia dirudi. Burbuila batzuk ihes egiten dute maskaran lasaituta barre egiten duzunean."
  ],
- "rooms": {
-  "cabin": {
-   "name": "kabina",
-   "names": [
-    "kabinara",
-    "kabinan",
-    "gela iluna",
-    "lehen gela"
-   ],
-   "description": "Kabina txiki batean zaude. Argi urdinxka bat sartzen da leiho biribil txiki batetik, eta hormak metal hutsezkoak dira."
-  },
-  "corridor": {
-   "name": "korridorea",
-   "names": [
-    "korridorera",
-    "korridorean",
-    "pasabidea"
-   ],
-   "description": "Korridore ilun bat, ia apaingarririk gabea. Mamparak bi aldeetan, eta amaieran eskailera bat gora eta behera doa."
-  },
-  "galley": {
-   "name": "sukaldea",
-   "names": [
-    "sukaldera",
-    "sukaldean",
-    "ontziko sukaldea"
-   ],
-   "description": "Ontziko sukaldea. Zorua hondakinez beteta dago, lapikoak eta zartaginak hormaren ondoan sakabanatuta, eta sukalde herdoilduak bere azken arrautza frijitu du."
-  },
-  "bridge": {
-   "name": "zubia",
-   "names": [
-    "zubira",
-    "zubian",
-    "lema etxea",
-    "goian"
-   ],
-   "description": "Hau zubia zen: aurrealdea zapalduta dago, baina atzean kontrol eta neurgailu ilara bat poliki herdoiltzen ari da ur gazitan."
-  },
-  "captain": {
-   "name": "kapitainaren kabina",
-   "names": [
-    "kapitainaren kabinara",
-    "kapitainaren gela",
-    "kapitaina"
-   ],
-   "description": "Kabina pixka bat handiagoa, zoruari torlojuz lotutako idazmahai batekin. Garai batean liburuak zirenak ore gris gisa daude lurrean. Sabaiaren azpian aire poltsa txiki bat dago."
-  },
-  "engine": {
-   "name": "makina gela",
-   "names": [
-    "makina gelara",
-    "makina gelan",
-    "makinak",
-    "behean"
-   ],
-   "description": "Makina herdoilduen pila bat. Ura bera ere zikina dirudi hemen behean."
-  },
-  "outside": {
-   "name": "itsaso zabala",
-   "names": [
-    "itsasoa",
-    "itsas zabala"
-   ],
-   "description": "Itsaso zabala, eguzkia goian-goian."
-  }
- },
- "items": {
-  "torch": {
-   "name": "linterna",
-   "names": [
-    "linternarekin",
-    "lanpara",
-    "argia"
-   ],
-   "here": "Zure linterna lurrean dago, argi kono ahul bat botatzen.",
-   "description": "Zure linterna leiala. Betidanik duzu, eta ez dizu inoiz hutsik egin."
-  },
-  "thing": {
-   "name": "tramankulua",
-   "names": [
-    "tramankulu",
-    "txokoko tramankulua",
-    "gauza"
-   ],
-   "here": "Tramankulu bat dago txokoan.",
-   "description": "Tramankulu bat da. Hobe ez pentsatzea gehiegi."
-  },
-  "plaque": {
-   "name": "kartela",
-   "names": [
-    "kartel",
-    "posterra",
-    "seinalea"
-   ],
-   "here": "Kartel handi bat dago zintzilik mampara baten ondoan. Bere txoko batean zerbaitek distira egiten du linternaren argian.",
-   "description": "Kartel zahar bat: Askatasunaren alde borrokatzen lehenak!"
-  },
-  "key": {
-   "name": "giltza",
-   "names": [
-    "giltz",
-    "giltza txikia"
-   ],
-   "here": "Giltza txiki bat trabatuta dago kartelaren atzean.",
-   "description": "Letoizko giltza txiki bat. C letra du grabatuta."
-  },
-  "drawer": {
-   "name": "tiradera",
-   "names": [
-    "tiraderan",
-    "mahaia",
-    "mahai"
-   ],
-   "here": "Mahai bateko tiradera bat erdi irekita dago.",
-   "description": "Hau nahastea."
-  },
-  "knife": {
-   "name": "mahaiko labana",
-   "names": [
-    "labana",
-    "labanarekin",
-    "mahai labana"
-   ],
-   "here": "Tiraderan egoera onean dagoen gauza bakarra mahaiko labana bat da.",
-   "description": "Labana oso kamuts bat, punta laua duena."
-  },
-  "controls": {
-   "name": "kontrolak",
-   "names": [
-    "kontrol",
-    "palankak",
-    "lema"
-   ],
-   "description": "Palankarik ez da mugitzen, eta argirik ez dago piztuta. Itsasontzi hau ez dago berri-berria."
-  },
-  "panels": {
-   "name": "neurgailuak",
-   "names": [
-    "neurgailu",
-    "tresnak",
-    "panelak"
-   ],
-   "description": "Neurgailuetako orratzak geldi-geldi daude."
-  },
-  "desk": {
-   "name": "idazmahaia",
-   "names": [
-    "idazmahai",
-    "kapitainaren idazmahaia"
-   ],
-   "description": "Idazmahaia zoruari torlojuz lotuta dago."
-  },
-  "oxygen": {
-   "name": "oxigeno botila",
-   "names": [
-    "oxigeno botilarekin",
-    "oxigenoa",
-    "oxigenoarekin",
-    "oxigeno"
-   ],
-   "here": "Oxigeno botila bat dago idazmahaiaren azpian.",
-   "description": "Oxigeno purudun botila bat."
-  },
-  "bottle": {
-   "name": "botilako itsasontzia",
-   "names": [
-    "botilako itsasontzi",
-    "botila txikia"
-   ],
-   "here": "Botila bateko itsasontzi zahar bat sabaiaren ondoan dabil flotatzen.",
-   "description": "Bitxia da itsasontzi txiki hau zu zauden hura baino hobeto atera izana."
-  },
-  "welder": {
-   "name": "soldagailua",
-   "names": [
-    "soldagailu",
-    "soldagailuan",
-    "soldagailuarekin",
-    "soldatzeko makina"
-   ],
-   "here": "Armairu batean soldagailu zahar bat dago.",
-   "description": "Soldagailu zahar bat, harrigarriro egoera onean. Ez du urpean funtzionatzen. Hormari lotuta dago buru zuzeneko torloju pare batekin."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "mamparatik",
-    "mampara",
-    "iluntasunera",
-    "kanpora"
-   ],
-   "here": "Mampara batek iluntasunera ematen du."
-  },
-  "cabin.hatch": {
-   "names": [
-    "eskotila",
-    "eskotilatik",
-    "eskotilan",
-    "gora"
-   ],
-   "here": "Eskotila astun bat dago sabaian."
-  },
-  "corridor.cabin": {
-   "names": [
-    "atzera",
-    "itzuli"
-   ],
-   "here": "Mampara ireki batek zure kabinara itzultzen da."
-  },
-  "corridor.galley": {
-   "names": [
-    "sukaldeko atea"
-   ],
-   "here": "Beste mampara batek sukalde bat dirudien zerbaitera ematen du."
-  },
-  "corridor.bridge": {
-   "names": [
-    "gora",
-    "eskaileretan gora"
-   ],
-   "here": "Eskaileretan gora zubia dago."
-  },
-  "corridor.engine": {
-   "names": [
-    "behera",
-    "eskaileretan behera"
-   ],
-   "here": "Eskaileretan behera makina gela dago."
-  },
-  "galley.corridor": {
-   "names": [
-    "atzera",
-    "itzuli",
-    "atea"
-   ],
-   "here": "Ate batek korridorera itzultzen da."
-  },
-  "bridge.corridor": {
-   "names": [
-    "behera",
-    "atzera",
-    "itzuli",
-    "eskailera"
-   ],
-   "here": "Eskailera bat korridorera jaisten da."
-  },
-  "bridge.captain": {
-   "names": [
-    "atea",
-    "atean",
-    "atetik",
-    "kapitainaren atea"
-   ],
-   "here": "Ate bat kartel batekin: Kapitaina."
-  },
-  "captain.bridge": {
-   "names": [
-    "atzera",
-    "itzuli"
-   ],
-   "here": "Ateak zubira itzultzen da."
-  },
-  "engine.corridor": {
-   "names": [
-    "atzera",
-    "itzuli",
-    "gora",
-    "eskailera"
-   ],
-   "here": "Eskailera korridorera igotzen da berriro."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Aire poltsa bat sortu da eskotilaren inguruan."
- },
- "say": {
-  "key_seen": "Hurbilagotik begiratuta, giltza txiki bat aurkitzen duzu kartelaren atzean.",
-  "knife_seen": "Tiraderako nahastearen artean mahaiko labana bat dago, egoera onean dagoen gauza bakarra.",
-  "welder_unscrewed": "Mahaiko labanarekin torlojuak banan-banan askatzen dituzu, soldagailua askatu arte.",
-  "welder_stuck": "Oraindik hormari torlojuz lotuta dago.",
-  "door_unlocked": "Harrigarriro, giltzak erraz biratzen du. Kapitainaren atea irekita dago.",
-  "door_locked": "Kapitainaren atea giltzaz itxita dago.",
-  "hatch_locked": "Eskotila kanpotik krisketatuta dago. Sarraila erre beharko zenuke nolabait.",
-  "air_pocket": "Balbula irekitzen duzu. Oxigenoa burbuilaka igotzen da eta aire poltsa bat sortzen du eskotilaren inguruan.",
-  "air_already": "Badago aire poltsa bat hemen.",
-  "oxygen_leaks": "Ez: gasa burbuilaka joango litzateke hemen.",
-  "welder_needs_air": "Soldagailuak ez du urpean funtzionatzen. Lehenik airea behar duzu eskotilaren inguruan.",
-  "hatch_welded": "Aire poltsan, soldagailuak krisketa erretzen du. Eskotila libre dago!",
-  "welder_not_here": "Ez dago ezer soldatzeko hemen.",
-  "hint_torch_1": "Iluna dago hor kanpoan. Ba al dago hemen argia ematen duen zerbait?",
-  "hint_torch_2": "Hartu linterna lurretik: esan hartu linterna.",
-  "hint_key_1": "Korridoreko nonbaitean zerbaitek distira egin du linternaren argian.",
-  "hint_key_2": "Begiratu korridoreko kartela.",
-  "hint_key_3": "Begiratu kartela, eta gero hartu giltza.",
-  "hint_door_1": "C bat duen ate itxi bat ... eta C bat duen giltza bat.",
-  "hint_door_2": "Zubian, esan: erabili giltza atean.",
-  "hint_oxygen_1": "Kapitainaren kabinak liburu zaharrak baino gehiago eskaintzen ditu.",
-  "hint_oxygen_2": "Hartu oxigeno botila kapitainaren idazmahaiaren azpitik.",
-  "hint_knife_1": "Sukaldeko tiraderak zerbait erabilgarria gorde dezake.",
-  "hint_knife_2": "Begiratu sukaldeko tiradera, eta gero hartu labana.",
-  "hint_welder_1": "Makina gelako soldagailua buru zuzeneko torlojuekin lotuta dago. Zerk du ertz laua?",
-  "hint_welder_2": "Makina gelan, esan: erabili labana soldagailuan.",
-  "hint_take_welder": "Orain soldagailua askatuta dago: hartu.",
-  "hint_air_1": "Soldagailu batek airea behar du funtzionatzeko. Nondik etor liteke airea?",
-  "hint_air_2": "Zure kabinan, esan: erabili oxigenoa eskotilan.",
-  "hint_weld_1": "Orain airea dago eskotilaren inguruan. Erabili soldagailua eskotilan.",
-  "hint_out": "Eskotila irekita dago: igeri egin gora eskotilatik!"
- }
+ "room.cabin.name": "kabina",
+ "room.cabin.names": [
+  "kabinara",
+  "kabinan",
+  "gela iluna",
+  "lehen gela"
+ ],
+ "room.cabin.description": "Kabina txiki batean zaude. Argi urdinxka bat sartzen da leiho biribil txiki batetik, eta hormak metal hutsezkoak dira.",
+ "room.corridor.name": "korridorea",
+ "room.corridor.names": [
+  "korridorera",
+  "korridorean",
+  "pasabidea"
+ ],
+ "room.corridor.description": "Korridore ilun bat, ia apaingarririk gabea. Mamparak bi aldeetan, eta amaieran eskailera bat gora eta behera doa.",
+ "room.galley.name": "sukaldea",
+ "room.galley.names": [
+  "sukaldera",
+  "sukaldean",
+  "ontziko sukaldea"
+ ],
+ "room.galley.description": "Ontziko sukaldea. Zorua hondakinez beteta dago, lapikoak eta zartaginak hormaren ondoan sakabanatuta, eta sukalde herdoilduak bere azken arrautza frijitu du.",
+ "room.bridge.name": "zubia",
+ "room.bridge.names": [
+  "zubira",
+  "zubian",
+  "lema etxea",
+  "goian"
+ ],
+ "room.bridge.description": "Hau zubia zen: aurrealdea zapalduta dago, baina atzean kontrol eta neurgailu ilara bat poliki herdoiltzen ari da ur gazitan.",
+ "room.captain.name": "kapitainaren kabina",
+ "room.captain.names": [
+  "kapitainaren kabinara",
+  "kapitainaren gela",
+  "kapitaina"
+ ],
+ "room.captain.description": "Kabina pixka bat handiagoa, zoruari torlojuz lotutako idazmahai batekin. Garai batean liburuak zirenak ore gris gisa daude lurrean. Sabaiaren azpian aire poltsa txiki bat dago.",
+ "room.engine.name": "makina gela",
+ "room.engine.names": [
+  "makina gelara",
+  "makina gelan",
+  "makinak",
+  "behean"
+ ],
+ "room.engine.description": "Makina herdoilduen pila bat. Ura bera ere zikina dirudi hemen behean.",
+ "room.outside.name": "itsaso zabala",
+ "room.outside.names": [
+  "itsasoa",
+  "itsas zabala"
+ ],
+ "room.outside.description": "Itsaso zabala, eguzkia goian-goian.",
+ "item.torch.name": "linterna",
+ "item.torch.names": [
+  "linternarekin",
+  "lanpara",
+  "argia"
+ ],
+ "item.torch.here": "Zure linterna lurrean dago, argi kono ahul bat botatzen.",
+ "item.torch.description": "Zure linterna leiala. Betidanik duzu, eta ez dizu inoiz hutsik egin.",
+ "item.thing.name": "tramankulua",
+ "item.thing.names": [
+  "tramankulu",
+  "txokoko tramankulua",
+  "gauza"
+ ],
+ "item.thing.here": "Tramankulu bat dago txokoan.",
+ "item.thing.description": "Tramankulu bat da. Hobe ez pentsatzea gehiegi.",
+ "item.plaque.name": "kartela",
+ "item.plaque.names": [
+  "kartel",
+  "posterra",
+  "seinalea"
+ ],
+ "item.plaque.here": "Kartel handi bat dago zintzilik mampara baten ondoan. Bere txoko batean zerbaitek distira egiten du linternaren argian.",
+ "item.plaque.description": "Kartel zahar bat: Askatasunaren alde borrokatzen lehenak!",
+ "item.key.name": "giltza",
+ "item.key.names": [
+  "giltz",
+  "giltza txikia"
+ ],
+ "item.key.here": "Giltza txiki bat trabatuta dago kartelaren atzean.",
+ "item.key.description": "Letoizko giltza txiki bat. C letra du grabatuta.",
+ "item.drawer.name": "tiradera",
+ "item.drawer.names": [
+  "tiraderan",
+  "mahaia",
+  "mahai"
+ ],
+ "item.drawer.here": "Mahai bateko tiradera bat erdi irekita dago.",
+ "item.drawer.description": "Hau nahastea.",
+ "item.knife.name": "mahaiko labana",
+ "item.knife.names": [
+  "labana",
+  "labanarekin",
+  "mahai labana"
+ ],
+ "item.knife.here": "Tiraderan egoera onean dagoen gauza bakarra mahaiko labana bat da.",
+ "item.knife.description": "Labana oso kamuts bat, punta laua duena.",
+ "item.controls.name": "kontrolak",
+ "item.controls.names": [
+  "kontrol",
+  "palankak",
+  "lema"
+ ],
+ "item.controls.description": "Palankarik ez da mugitzen, eta argirik ez dago piztuta. Itsasontzi hau ez dago berri-berria.",
+ "item.panels.name": "neurgailuak",
+ "item.panels.names": [
+  "neurgailu",
+  "tresnak",
+  "panelak"
+ ],
+ "item.panels.description": "Neurgailuetako orratzak geldi-geldi daude.",
+ "item.desk.name": "idazmahaia",
+ "item.desk.names": [
+  "idazmahai",
+  "kapitainaren idazmahaia"
+ ],
+ "item.desk.description": "Idazmahaia zoruari torlojuz lotuta dago.",
+ "item.oxygen.name": "oxigeno botila",
+ "item.oxygen.names": [
+  "oxigeno botilarekin",
+  "oxigenoa",
+  "oxigenoarekin",
+  "oxigeno"
+ ],
+ "item.oxygen.here": "Oxigeno botila bat dago idazmahaiaren azpian.",
+ "item.oxygen.description": "Oxigeno purudun botila bat.",
+ "item.bottle.name": "botilako itsasontzia",
+ "item.bottle.names": [
+  "botilako itsasontzi",
+  "botila txikia"
+ ],
+ "item.bottle.here": "Botila bateko itsasontzi zahar bat sabaiaren ondoan dabil flotatzen.",
+ "item.bottle.description": "Bitxia da itsasontzi txiki hau zu zauden hura baino hobeto atera izana.",
+ "item.welder.name": "soldagailua",
+ "item.welder.names": [
+  "soldagailu",
+  "soldagailuan",
+  "soldagailuarekin",
+  "soldatzeko makina"
+ ],
+ "item.welder.here": "Armairu batean soldagailu zahar bat dago.",
+ "item.welder.description": "Soldagailu zahar bat, harrigarriro egoera onean. Ez du urpean funtzionatzen. Hormari lotuta dago buru zuzeneko torloju pare batekin.",
+ "exit.cabin.corridor.names": [
+  "mamparatik",
+  "mampara",
+  "iluntasunera",
+  "kanpora"
+ ],
+ "exit.cabin.corridor.here": "Mampara batek iluntasunera ematen du.",
+ "exit.cabin.hatch.names": [
+  "eskotila",
+  "eskotilatik",
+  "eskotilan",
+  "gora"
+ ],
+ "exit.cabin.hatch.here": "Eskotila astun bat dago sabaian.",
+ "exit.corridor.cabin.names": [
+  "atzera",
+  "itzuli"
+ ],
+ "exit.corridor.cabin.here": "Mampara ireki batek zure kabinara itzultzen da.",
+ "exit.corridor.galley.names": [
+  "sukaldeko atea"
+ ],
+ "exit.corridor.galley.here": "Beste mampara batek sukalde bat dirudien zerbaitera ematen du.",
+ "exit.corridor.bridge.names": [
+  "gora",
+  "eskaileretan gora"
+ ],
+ "exit.corridor.bridge.here": "Eskaileretan gora zubia dago.",
+ "exit.corridor.engine.names": [
+  "behera",
+  "eskaileretan behera"
+ ],
+ "exit.corridor.engine.here": "Eskaileretan behera makina gela dago.",
+ "exit.galley.corridor.names": [
+  "atzera",
+  "itzuli",
+  "atea"
+ ],
+ "exit.galley.corridor.here": "Ate batek korridorera itzultzen da.",
+ "exit.bridge.corridor.names": [
+  "behera",
+  "atzera",
+  "itzuli",
+  "eskailera"
+ ],
+ "exit.bridge.corridor.here": "Eskailera bat korridorera jaisten da.",
+ "exit.bridge.captain.names": [
+  "atea",
+  "atean",
+  "atetik",
+  "kapitainaren atea"
+ ],
+ "exit.bridge.captain.here": "Ate bat kartel batekin: Kapitaina.",
+ "exit.captain.bridge.names": [
+  "atzera",
+  "itzuli"
+ ],
+ "exit.captain.bridge.here": "Ateak zubira itzultzen da.",
+ "exit.engine.corridor.names": [
+  "atzera",
+  "itzuli",
+  "gora",
+  "eskailera"
+ ],
+ "exit.engine.corridor.here": "Eskailera korridorera igotzen da berriro.",
+ "flag.cabin:air_pocket": "Aire poltsa bat sortu da eskotilaren inguruan.",
+ "say.key_seen": "Hurbilagotik begiratuta, giltza txiki bat aurkitzen duzu kartelaren atzean.",
+ "say.knife_seen": "Tiraderako nahastearen artean mahaiko labana bat dago, egoera onean dagoen gauza bakarra.",
+ "say.welder_unscrewed": "Mahaiko labanarekin torlojuak banan-banan askatzen dituzu, soldagailua askatu arte.",
+ "say.welder_stuck": "Oraindik hormari torlojuz lotuta dago.",
+ "say.door_unlocked": "Harrigarriro, giltzak erraz biratzen du. Kapitainaren atea irekita dago.",
+ "say.door_locked": "Kapitainaren atea giltzaz itxita dago.",
+ "say.hatch_locked": "Eskotila kanpotik krisketatuta dago. Sarraila erre beharko zenuke nolabait.",
+ "say.air_pocket": "Balbula irekitzen duzu. Oxigenoa burbuilaka igotzen da eta aire poltsa bat sortzen du eskotilaren inguruan.",
+ "say.air_already": "Badago aire poltsa bat hemen.",
+ "say.oxygen_leaks": "Ez: gasa burbuilaka joango litzateke hemen.",
+ "say.welder_needs_air": "Soldagailuak ez du urpean funtzionatzen. Lehenik airea behar duzu eskotilaren inguruan.",
+ "say.hatch_welded": "Aire poltsan, soldagailuak krisketa erretzen du. Eskotila libre dago!",
+ "say.welder_not_here": "Ez dago ezer soldatzeko hemen.",
+ "say.hint_torch_1": "Iluna dago hor kanpoan. Ba al dago hemen argia ematen duen zerbait?",
+ "say.hint_torch_2": "Hartu linterna lurretik: esan hartu linterna.",
+ "say.hint_key_1": "Korridoreko nonbaitean zerbaitek distira egin du linternaren argian.",
+ "say.hint_key_2": "Begiratu korridoreko kartela.",
+ "say.hint_key_3": "Begiratu kartela, eta gero hartu giltza.",
+ "say.hint_door_1": "C bat duen ate itxi bat ... eta C bat duen giltza bat.",
+ "say.hint_door_2": "Zubian, esan: erabili giltza atean.",
+ "say.hint_oxygen_1": "Kapitainaren kabinak liburu zaharrak baino gehiago eskaintzen ditu.",
+ "say.hint_oxygen_2": "Hartu oxigeno botila kapitainaren idazmahaiaren azpitik.",
+ "say.hint_knife_1": "Sukaldeko tiraderak zerbait erabilgarria gorde dezake.",
+ "say.hint_knife_2": "Begiratu sukaldeko tiradera, eta gero hartu labana.",
+ "say.hint_welder_1": "Makina gelako soldagailua buru zuzeneko torlojuekin lotuta dago. Zerk du ertz laua?",
+ "say.hint_welder_2": "Makina gelan, esan: erabili labana soldagailuan.",
+ "say.hint_take_welder": "Orain soldagailua askatuta dago: hartu.",
+ "say.hint_air_1": "Soldagailu batek airea behar du funtzionatzeko. Nondik etor liteke airea?",
+ "say.hint_air_2": "Zure kabinan, esan: erabili oxigenoa eskotilan.",
+ "say.hint_weld_1": "Orain airea dago eskotilaren inguruan. Erabili soldagailua eskotilan.",
+ "say.hint_out": "Eskotila irekita dago: igeri egin gora eskotilatik!"
 }

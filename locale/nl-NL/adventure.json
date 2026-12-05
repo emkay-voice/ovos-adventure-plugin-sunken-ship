@@ -18,313 +18,243 @@
   "Het luik zwaait open, en hoog boven je schittert de zon door het water. Je bent vrij!",
   "Terwijl je langzaam naar het oppervlak stijgt, kijk je neer op het schip dat je gevangen hield. Van hieruit ziet het er heel vredig uit. Een paar bellen ontsnappen als je opgelucht in je masker lacht."
  ],
- "rooms": {
-  "cabin": {
-   "name": "de hut",
-   "names": [
-    "hut",
-    "de donkere kamer",
-    "de eerste kamer"
-   ],
-   "description": "Je bent in een kleine hut. Blauwig licht valt door een klein rond raampje naar binnen, en de wanden zijn kaal metaal."
-  },
-  "corridor": {
-   "name": "de gang",
-   "names": [
-    "gang",
-    "de corridor",
-    "corridor"
-   ],
-   "description": "Een donkere gang zonder veel versiering. Schotten aan beide kanten, en helemaal achteraan leidt een trap naar boven en beneden."
-  },
-  "galley": {
-   "name": "de kombuis",
-   "names": [
-    "kombuis",
-    "de keuken",
-    "keuken"
-   ],
-   "description": "De kombuis van het schip. De vloer ligt vol rommel, pannen liggen langs de muur verspreid, en het roestige fornuis heeft zijn laatste ei gebakken."
-  },
-  "bridge": {
-   "name": "de brug",
-   "names": [
-    "brug",
-    "de stuurhut",
-    "boven"
-   ],
-   "description": "Dit was de brug – de voorkant is ingedeukt, maar achterin roest een rij hendels en meters langzaam weg in het zoute water."
-  },
-  "captain": {
-   "name": "de kapiteinshut",
-   "names": [
-    "kapiteinshut",
-    "de kamer van de kapitein",
-    "kapitein"
-   ],
-   "description": "Een iets grotere hut met een bureau dat aan de vloer vastzit. Wat ooit boeken waren, ligt als grijze pap op de vloer. Onder het plafond zit een kleine luchtbel."
-  },
-  "engine": {
-   "name": "de machinekamer",
-   "names": [
-    "machinekamer",
-    "de machine",
-    "beneden"
-   ],
-   "description": "Een berg roestende machines. Zelfs het water voelt hier beneden vies."
-  },
-  "outside": {
-   "name": "de open zee",
-   "names": [
-    "buiten",
-    "de zee"
-   ],
-   "description": "De open zee, met de zon hoog boven je."
-  }
- },
- "items": {
-  "torch": {
-   "name": "de zaklamp",
-   "names": [
-    "zaklamp",
-    "de lamp",
-    "lamp",
-    "het licht"
-   ],
-   "here": "Je zaklamp ligt op de vloer en werpt een zwakke lichtbundel.",
-   "description": "Je trouwe zaklamp. Je hebt hem al eeuwen, en hij heeft je nooit in de steek gelaten."
-  },
-  "thing": {
-   "name": "het ding",
-   "names": [
-    "ding",
-    "het ding in de hoek"
-   ],
-   "here": "Er ligt een ding in de hoek.",
-   "description": "Het is een ding. Beter er niet te veel over na te denken."
-  },
-  "plaque": {
-   "name": "de poster",
-   "names": [
-    "poster",
-    "het bord",
-    "bord",
-    "de plaat"
-   ],
-   "here": "Naast een van de schotten hangt een grote poster. In de hoek glinstert iets in het licht van je zaklamp.",
-   "description": "Een oude poster: De eersten in de strijd voor vrijheid!"
-  },
-  "key": {
-   "name": "de sleutel",
-   "names": [
-    "sleutel",
-    "het sleuteltje"
-   ],
-   "here": "Achter de poster zit een klein sleuteltje vast.",
-   "description": "Een klein messing sleuteltje. De letter C staat erin gegraveerd."
-  },
-  "drawer": {
-   "name": "de la",
-   "names": [
-    "la",
-    "de tafel",
-    "tafel"
-   ],
-   "here": "Een la in een van de tafels staat op een kier.",
-   "description": "Wat een rommel."
-  },
-  "knife": {
-   "name": "het tafelmes",
-   "names": [
-    "tafelmes",
-    "het mes",
-    "mes"
-   ],
-   "here": "Het enige dat nog heel is in de la, is een tafelmes.",
-   "description": "Een heel bot mes met een platte punt."
-  },
-  "controls": {
-   "name": "de hendels",
-   "names": [
-    "hendels",
-    "de besturing",
-    "het stuurwiel"
-   ],
-   "description": "Geen van de hendels beweegt, en er brandt geen enkel lampje. Dit schip is niet bepaald als nieuw."
-  },
-  "panels": {
-   "name": "de meters",
-   "names": [
-    "meters",
-    "de instrumenten",
-    "instrumenten"
-   ],
-   "description": "De naalden in de meters staan doodstil."
-  },
-  "desk": {
-   "name": "het bureau",
-   "names": [
-    "bureau",
-    "het bureau van de kapitein"
-   ],
-   "description": "Het bureau zit vast aan de vloer."
-  },
-  "oxygen": {
-   "name": "de zuurstoffles",
-   "names": [
-    "zuurstoffles",
-    "de zuurstof",
-    "zuurstof",
-    "de tank"
-   ],
-   "here": "Onder het bureau ligt een zuurstoffles.",
-   "description": "Een fles met pure zuurstof."
-  },
-  "bottle": {
-   "name": "het fleskeschip",
-   "names": [
-    "fleskeschip",
-    "het schip in de fles",
-    "de fles"
-   ],
-   "here": "Een oud fleskeschip drijft vlak onder het plafond.",
-   "description": "Grappig dat dit scheepje er beter van af is gekomen dan het schip waar jij in zit."
-  },
-  "welder": {
-   "name": "het lasapparaat",
-   "names": [
-    "lasapparaat",
-    "de lasser",
-    "lasser"
-   ],
-   "here": "In een kast staat een oud lasapparaat.",
-   "description": "Een oud lasapparaat in verrassend goede staat. Onder water werkt het niet. Het zit met een paar sleufschroeven aan de muur vast."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "het schot",
-    "schot",
-    "het donker",
-    "naar buiten",
-    "eruit"
-   ],
-   "here": "Een schot leidt naar buiten, het donker in."
-  },
-  "cabin.hatch": {
-   "names": [
-    "het luik",
-    "luik",
-    "omhoog",
-    "naar boven"
-   ],
-   "here": "In het plafond zit een zwaar luik."
-  },
-  "corridor.cabin": {
-   "names": [
-    "terug",
-    "de hut"
-   ],
-   "here": "Een open schot leidt terug naar je hut."
-  },
-  "corridor.galley": {
-   "names": [
-    "de kombuisdeur"
-   ],
-   "here": "Een ander schot komt uit op iets dat op een kombuis lijkt."
-  },
-  "corridor.bridge": {
-   "names": [
-    "omhoog",
-    "naar boven",
-    "de trap op"
-   ],
-   "here": "De trap op is de brug."
-  },
-  "corridor.engine": {
-   "names": [
-    "omlaag",
-    "naar beneden",
-    "de trap af"
-   ],
-   "here": "De trap af is de machinekamer."
-  },
-  "galley.corridor": {
-   "names": [
-    "terug",
-    "naar buiten",
-    "de deur"
-   ],
-   "here": "Een deur leidt terug naar de gang."
-  },
-  "bridge.corridor": {
-   "names": [
-    "omlaag",
-    "terug",
-    "de trap"
-   ],
-   "here": "Een trap leidt naar beneden, naar de gang."
-  },
-  "bridge.captain": {
-   "names": [
-    "de deur",
-    "deur",
-    "de deur van de kapitein"
-   ],
-   "here": "Een deur met een bordje: Kapitein."
-  },
-  "captain.bridge": {
-   "names": [
-    "terug",
-    "naar buiten",
-    "de deur"
-   ],
-   "here": "De deur leidt terug naar de brug."
-  },
-  "engine.corridor": {
-   "names": [
-    "terug",
-    "omhoog",
-    "de trap"
-   ],
-   "here": "De trap leidt terug naar boven, naar de gang."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Rond het luik heeft zich een luchtbel gevormd."
- },
- "say": {
-  "key_seen": "Als je beter kijkt, vind je een klein sleuteltje achter de poster.",
-  "knife_seen": "Tussen de rommel in de la ligt een tafelmes – het enige dat nog heel is.",
-  "welder_unscrewed": "Met het tafelmes draai je de schroeven één voor één los, tot het lasapparaat loskomt.",
-  "welder_stuck": "Het zit nog vastgeschroefd aan de muur.",
-  "door_unlocked": "Verrassend genoeg draait de sleutel soepel om. De deur van de kapitein is open.",
-  "door_locked": "De deur van de kapitein zit op slot.",
-  "hatch_locked": "Het luik is van buitenaf vergrendeld. Je zou op de een of andere manier door het slot heen moeten branden.",
-  "air_pocket": "Je opent de kraan. De zuurstof borrelt omhoog en vormt een luchtbel rond het luik.",
-  "air_already": "Hier is al een luchtbel.",
-  "oxygen_leaks": "Nee – het gas zou hier gewoon wegborrelen.",
-  "welder_needs_air": "Het lasapparaat werkt niet onder water. Je hebt eerst lucht rond het luik nodig.",
-  "hatch_welded": "In de luchtbel brandt het lasapparaat door de grendel heen. Het luik is vrij!",
-  "welder_not_here": "Hier valt niets te lassen.",
-  "hint_torch_1": "Het is daar donker. Is hier iets dat licht geeft?",
-  "hint_torch_2": "Pak de zaklamp van de vloer: zeg pak de zaklamp.",
-  "hint_key_1": "Ergens in de gang glinsterde iets in het licht van je zaklamp.",
-  "hint_key_2": "Bekijk de poster in de gang.",
-  "hint_key_3": "Bekijk de poster en pak dan de sleutel.",
-  "hint_door_1": "Een deur op slot met een C erop ... en een sleutel met een C erop.",
-  "hint_door_2": "Zeg op de brug: gebruik de sleutel op de deur.",
-  "hint_oxygen_1": "De kapiteinshut heeft meer te bieden dan oude boeken.",
-  "hint_oxygen_2": "Pak de zuurstoffles onder het bureau van de kapitein.",
-  "hint_knife_1": "De la in de kombuis bevat misschien iets nuttigs.",
-  "hint_knife_2": "Bekijk de la in de kombuis en pak dan het mes.",
-  "hint_welder_1": "Het lasapparaat in de machinekamer zit vast met sleufschroeven. Wat heeft een platte rand?",
-  "hint_welder_2": "Zeg in de machinekamer: gebruik het mes op het lasapparaat.",
-  "hint_take_welder": "Nu zit het lasapparaat los – pak het.",
-  "hint_air_1": "Een lasapparaat heeft lucht nodig. Waar zou lucht vandaan kunnen komen?",
-  "hint_air_2": "Zeg in je hut: gebruik de zuurstof op het luik.",
-  "hint_weld_1": "Nu is er lucht rond het luik. Gebruik het lasapparaat op het luik.",
-  "hint_out": "Het luik is open – zwem omhoog door het luik!"
- }
+ "room.cabin.name": "de hut",
+ "room.cabin.names": [
+  "hut",
+  "de donkere kamer",
+  "de eerste kamer"
+ ],
+ "room.cabin.description": "Je bent in een kleine hut. Blauwig licht valt door een klein rond raampje naar binnen, en de wanden zijn kaal metaal.",
+ "room.corridor.name": "de gang",
+ "room.corridor.names": [
+  "gang",
+  "de corridor",
+  "corridor"
+ ],
+ "room.corridor.description": "Een donkere gang zonder veel versiering. Schotten aan beide kanten, en helemaal achteraan leidt een trap naar boven en beneden.",
+ "room.galley.name": "de kombuis",
+ "room.galley.names": [
+  "kombuis",
+  "de keuken",
+  "keuken"
+ ],
+ "room.galley.description": "De kombuis van het schip. De vloer ligt vol rommel, pannen liggen langs de muur verspreid, en het roestige fornuis heeft zijn laatste ei gebakken.",
+ "room.bridge.name": "de brug",
+ "room.bridge.names": [
+  "brug",
+  "de stuurhut",
+  "boven"
+ ],
+ "room.bridge.description": "Dit was de brug – de voorkant is ingedeukt, maar achterin roest een rij hendels en meters langzaam weg in het zoute water.",
+ "room.captain.name": "de kapiteinshut",
+ "room.captain.names": [
+  "kapiteinshut",
+  "de kamer van de kapitein",
+  "kapitein"
+ ],
+ "room.captain.description": "Een iets grotere hut met een bureau dat aan de vloer vastzit. Wat ooit boeken waren, ligt als grijze pap op de vloer. Onder het plafond zit een kleine luchtbel.",
+ "room.engine.name": "de machinekamer",
+ "room.engine.names": [
+  "machinekamer",
+  "de machine",
+  "beneden"
+ ],
+ "room.engine.description": "Een berg roestende machines. Zelfs het water voelt hier beneden vies.",
+ "room.outside.name": "de open zee",
+ "room.outside.names": [
+  "buiten",
+  "de zee"
+ ],
+ "room.outside.description": "De open zee, met de zon hoog boven je.",
+ "item.torch.name": "de zaklamp",
+ "item.torch.names": [
+  "zaklamp",
+  "de lamp",
+  "lamp",
+  "het licht"
+ ],
+ "item.torch.here": "Je zaklamp ligt op de vloer en werpt een zwakke lichtbundel.",
+ "item.torch.description": "Je trouwe zaklamp. Je hebt hem al eeuwen, en hij heeft je nooit in de steek gelaten.",
+ "item.thing.name": "het ding",
+ "item.thing.names": [
+  "ding",
+  "het ding in de hoek"
+ ],
+ "item.thing.here": "Er ligt een ding in de hoek.",
+ "item.thing.description": "Het is een ding. Beter er niet te veel over na te denken.",
+ "item.plaque.name": "de poster",
+ "item.plaque.names": [
+  "poster",
+  "het bord",
+  "bord",
+  "de plaat"
+ ],
+ "item.plaque.here": "Naast een van de schotten hangt een grote poster. In de hoek glinstert iets in het licht van je zaklamp.",
+ "item.plaque.description": "Een oude poster: De eersten in de strijd voor vrijheid!",
+ "item.key.name": "de sleutel",
+ "item.key.names": [
+  "sleutel",
+  "het sleuteltje"
+ ],
+ "item.key.here": "Achter de poster zit een klein sleuteltje vast.",
+ "item.key.description": "Een klein messing sleuteltje. De letter C staat erin gegraveerd.",
+ "item.drawer.name": "de la",
+ "item.drawer.names": [
+  "la",
+  "de tafel",
+  "tafel"
+ ],
+ "item.drawer.here": "Een la in een van de tafels staat op een kier.",
+ "item.drawer.description": "Wat een rommel.",
+ "item.knife.name": "het tafelmes",
+ "item.knife.names": [
+  "tafelmes",
+  "het mes",
+  "mes"
+ ],
+ "item.knife.here": "Het enige dat nog heel is in de la, is een tafelmes.",
+ "item.knife.description": "Een heel bot mes met een platte punt.",
+ "item.controls.name": "de hendels",
+ "item.controls.names": [
+  "hendels",
+  "de besturing",
+  "het stuurwiel"
+ ],
+ "item.controls.description": "Geen van de hendels beweegt, en er brandt geen enkel lampje. Dit schip is niet bepaald als nieuw.",
+ "item.panels.name": "de meters",
+ "item.panels.names": [
+  "meters",
+  "de instrumenten",
+  "instrumenten"
+ ],
+ "item.panels.description": "De naalden in de meters staan doodstil.",
+ "item.desk.name": "het bureau",
+ "item.desk.names": [
+  "bureau",
+  "het bureau van de kapitein"
+ ],
+ "item.desk.description": "Het bureau zit vast aan de vloer.",
+ "item.oxygen.name": "de zuurstoffles",
+ "item.oxygen.names": [
+  "zuurstoffles",
+  "de zuurstof",
+  "zuurstof",
+  "de tank"
+ ],
+ "item.oxygen.here": "Onder het bureau ligt een zuurstoffles.",
+ "item.oxygen.description": "Een fles met pure zuurstof.",
+ "item.bottle.name": "het fleskeschip",
+ "item.bottle.names": [
+  "fleskeschip",
+  "het schip in de fles",
+  "de fles"
+ ],
+ "item.bottle.here": "Een oud fleskeschip drijft vlak onder het plafond.",
+ "item.bottle.description": "Grappig dat dit scheepje er beter van af is gekomen dan het schip waar jij in zit.",
+ "item.welder.name": "het lasapparaat",
+ "item.welder.names": [
+  "lasapparaat",
+  "de lasser",
+  "lasser"
+ ],
+ "item.welder.here": "In een kast staat een oud lasapparaat.",
+ "item.welder.description": "Een oud lasapparaat in verrassend goede staat. Onder water werkt het niet. Het zit met een paar sleufschroeven aan de muur vast.",
+ "exit.cabin.corridor.names": [
+  "het schot",
+  "schot",
+  "het donker",
+  "naar buiten",
+  "eruit"
+ ],
+ "exit.cabin.corridor.here": "Een schot leidt naar buiten, het donker in.",
+ "exit.cabin.hatch.names": [
+  "het luik",
+  "luik",
+  "omhoog",
+  "naar boven"
+ ],
+ "exit.cabin.hatch.here": "In het plafond zit een zwaar luik.",
+ "exit.corridor.cabin.names": [
+  "terug",
+  "de hut"
+ ],
+ "exit.corridor.cabin.here": "Een open schot leidt terug naar je hut.",
+ "exit.corridor.galley.names": [
+  "de kombuisdeur"
+ ],
+ "exit.corridor.galley.here": "Een ander schot komt uit op iets dat op een kombuis lijkt.",
+ "exit.corridor.bridge.names": [
+  "omhoog",
+  "naar boven",
+  "de trap op"
+ ],
+ "exit.corridor.bridge.here": "De trap op is de brug.",
+ "exit.corridor.engine.names": [
+  "omlaag",
+  "naar beneden",
+  "de trap af"
+ ],
+ "exit.corridor.engine.here": "De trap af is de machinekamer.",
+ "exit.galley.corridor.names": [
+  "terug",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.galley.corridor.here": "Een deur leidt terug naar de gang.",
+ "exit.bridge.corridor.names": [
+  "omlaag",
+  "terug",
+  "de trap"
+ ],
+ "exit.bridge.corridor.here": "Een trap leidt naar beneden, naar de gang.",
+ "exit.bridge.captain.names": [
+  "de deur",
+  "deur",
+  "de deur van de kapitein"
+ ],
+ "exit.bridge.captain.here": "Een deur met een bordje: Kapitein.",
+ "exit.captain.bridge.names": [
+  "terug",
+  "naar buiten",
+  "de deur"
+ ],
+ "exit.captain.bridge.here": "De deur leidt terug naar de brug.",
+ "exit.engine.corridor.names": [
+  "terug",
+  "omhoog",
+  "de trap"
+ ],
+ "exit.engine.corridor.here": "De trap leidt terug naar boven, naar de gang.",
+ "flag.cabin:air_pocket": "Rond het luik heeft zich een luchtbel gevormd.",
+ "say.key_seen": "Als je beter kijkt, vind je een klein sleuteltje achter de poster.",
+ "say.knife_seen": "Tussen de rommel in de la ligt een tafelmes – het enige dat nog heel is.",
+ "say.welder_unscrewed": "Met het tafelmes draai je de schroeven één voor één los, tot het lasapparaat loskomt.",
+ "say.welder_stuck": "Het zit nog vastgeschroefd aan de muur.",
+ "say.door_unlocked": "Verrassend genoeg draait de sleutel soepel om. De deur van de kapitein is open.",
+ "say.door_locked": "De deur van de kapitein zit op slot.",
+ "say.hatch_locked": "Het luik is van buitenaf vergrendeld. Je zou op de een of andere manier door het slot heen moeten branden.",
+ "say.air_pocket": "Je opent de kraan. De zuurstof borrelt omhoog en vormt een luchtbel rond het luik.",
+ "say.air_already": "Hier is al een luchtbel.",
+ "say.oxygen_leaks": "Nee – het gas zou hier gewoon wegborrelen.",
+ "say.welder_needs_air": "Het lasapparaat werkt niet onder water. Je hebt eerst lucht rond het luik nodig.",
+ "say.hatch_welded": "In de luchtbel brandt het lasapparaat door de grendel heen. Het luik is vrij!",
+ "say.welder_not_here": "Hier valt niets te lassen.",
+ "say.hint_torch_1": "Het is daar donker. Is hier iets dat licht geeft?",
+ "say.hint_torch_2": "Pak de zaklamp van de vloer: zeg pak de zaklamp.",
+ "say.hint_key_1": "Ergens in de gang glinsterde iets in het licht van je zaklamp.",
+ "say.hint_key_2": "Bekijk de poster in de gang.",
+ "say.hint_key_3": "Bekijk de poster en pak dan de sleutel.",
+ "say.hint_door_1": "Een deur op slot met een C erop ... en een sleutel met een C erop.",
+ "say.hint_door_2": "Zeg op de brug: gebruik de sleutel op de deur.",
+ "say.hint_oxygen_1": "De kapiteinshut heeft meer te bieden dan oude boeken.",
+ "say.hint_oxygen_2": "Pak de zuurstoffles onder het bureau van de kapitein.",
+ "say.hint_knife_1": "De la in de kombuis bevat misschien iets nuttigs.",
+ "say.hint_knife_2": "Bekijk de la in de kombuis en pak dan het mes.",
+ "say.hint_welder_1": "Het lasapparaat in de machinekamer zit vast met sleufschroeven. Wat heeft een platte rand?",
+ "say.hint_welder_2": "Zeg in de machinekamer: gebruik het mes op het lasapparaat.",
+ "say.hint_take_welder": "Nu zit het lasapparaat los – pak het.",
+ "say.hint_air_1": "Een lasapparaat heeft lucht nodig. Waar zou lucht vandaan kunnen komen?",
+ "say.hint_air_2": "Zeg in je hut: gebruik de zuurstof op het luik.",
+ "say.hint_weld_1": "Nu is er lucht rond het luik. Gebruik het lasapparaat op het luik.",
+ "say.hint_out": "Het luik is open – zwem omhoog door het luik!"
 }

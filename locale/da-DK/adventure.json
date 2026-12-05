@@ -18,316 +18,246 @@
   "Lugen svinger op, og langt over dig glimter solen gennem vandet. Du er fri!",
   "Mens du langsomt stiger op mod overfladen, ser du ned på skibet, der holdt dig fanget. Herude fra ser det helt fredeligt ud. Et par bobler slipper ud, da du griner lettet ind i masken."
  ],
- "rooms": {
-  "cabin": {
-   "name": "kahytten",
-   "names": [
-    "kahyt",
-    "det mørke rum",
-    "det første rum"
-   ],
-   "description": "Du er i en lille kahyt. Et blåligt lys siver ind gennem et lille rundt koøje, og væggene er af bart metal."
-  },
-  "corridor": {
-   "name": "gangen",
-   "names": [
-    "gang",
-    "korridoren",
-    "korridor"
-   ],
-   "description": "En mørk gang næsten uden udsmykning. Der er skotter på begge sider, og for enden fører en trappe op og ned."
-  },
-  "galley": {
-   "name": "kabyssen",
-   "names": [
-    "kabys",
-    "køkkenet",
-    "køkken"
-   ],
-   "description": "Skibets kabys. Gulvet er dækket af affald, gryder og pander ligger hulter til bulter langs væggen, og det rustne komfur har stegt sit sidste æg."
-  },
-  "bridge": {
-   "name": "broen",
-   "names": [
-    "bro",
-    "styrehuset",
-    "styrehus",
-    "ovenpå"
-   ],
-   "description": "Det her var broen – forenden er mast sammen, men bagest ruster en hel række håndtag og måleinstrumenter langsomt i det salte vand."
-  },
-  "captain": {
-   "name": "kaptajnens kahyt",
-   "names": [
-    "kaptajnens kahyt",
-    "kaptajnens rum",
-    "kaptajnen"
-   ],
-   "description": "En lidt større kahyt med et skrivebord boltet fast midt på gulvet. Det, der engang var bøger, ligger som en grå grød på gulvet. Oppe under loftet er der en lille luftlomme."
-  },
-  "engine": {
-   "name": "maskinrummet",
-   "names": [
-    "maskinrum",
-    "motoren",
-    "nedenunder"
-   ],
-   "description": "En bunke rustende maskineri. Selv vandet føles beskidt hernede."
-  },
-  "outside": {
-   "name": "det åbne hav",
-   "names": [
-    "udenfor",
-    "havet"
-   ],
-   "description": "Det åbne hav, med solen langt over dig."
-  }
- },
- "items": {
-  "torch": {
-   "name": "lygten",
-   "names": [
-    "lygte",
-    "lommelygten",
-    "lommelygte",
-    "lampen",
-    "lampe",
-    "lys"
-   ],
-   "here": "Din lygte ligger på gulvet og kaster en svag lyskegle.",
-   "description": "Din trofaste lygte. Du har haft den altid, og den har aldrig svigtet dig."
-  },
-  "thing": {
-   "name": "tingen",
-   "names": [
-    "ting",
-    "tingen i hjørnet"
-   ],
-   "here": "Der er en ting i hjørnet.",
-   "description": "Det er en ting. Bedst ikke at tænke for meget over den."
-  },
-  "plaque": {
-   "name": "plakaten",
-   "names": [
-    "plakat",
-    "skiltet",
-    "skilt",
-    "tavlen"
-   ],
-   "here": "En stor plakat hænger ved siden af et af skotterne. Noget i hjørnet af den glimter i lyset fra din lygte.",
-   "description": "En gammel plakat: Først til at kæmpe for friheden!"
-  },
-  "key": {
-   "name": "nøglen",
-   "names": [
-    "nøgle",
-    "den lille nøgle"
-   ],
-   "here": "En lille nøgle sidder klemt fast bag plakaten.",
-   "description": "En lille messingnøgle. Der er indgraveret et C i den."
-  },
-  "drawer": {
-   "name": "skuffen",
-   "names": [
-    "skuffe",
-    "bordet",
-    "bord"
-   ],
-   "here": "En skuffe i et af bordene står lidt åben.",
-   "description": "Sikke et rod."
-  },
-  "knife": {
-   "name": "bordkniven",
-   "names": [
-    "bordkniv",
-    "kniven",
-    "kniv"
-   ],
-   "here": "Det eneste i skuffen, der er i ordentlig stand, er en bordkniv.",
-   "description": "En meget sløv kniv med en flad spids."
-  },
-  "controls": {
-   "name": "håndtagene",
-   "names": [
-    "håndtag",
-    "styringen",
-    "rattet",
-    "ror"
-   ],
-   "description": "Ingen af håndtagene kan rokkes, og ingen af lamperne lyser. Skibet er ikke ligefrem i topform."
-  },
-  "panels": {
-   "name": "målerne",
-   "names": [
-    "målere",
-    "instrumenterne",
-    "instrumenter",
-    "panelerne"
-   ],
-   "description": "Viserne i målerne står helt stille."
-  },
-  "desk": {
-   "name": "skrivebordet",
-   "names": [
-    "skrivebord",
-    "kaptajnens skrivebord"
-   ],
-   "description": "Skrivebordet er boltet fast i gulvet."
-  },
-  "oxygen": {
-   "name": "ilttanken",
-   "names": [
-    "ilttank",
-    "ilten",
-    "ilt",
-    "tanken",
-    "flasken",
-    "iltflasken"
-   ],
-   "here": "En ilttank ligger under skrivebordet.",
-   "description": "En tank med ren ilt."
-  },
-  "bottle": {
-   "name": "flaskeskibet",
-   "names": [
-    "flaskeskib",
-    "buddelskibet",
-    "flasken med skibet"
-   ],
-   "here": "Et gammelt flaskeskib svæver oppe under loftet.",
-   "description": "Pudsigt, at det lille skib har klaret sig bedre end det, du er i."
-  },
-  "welder": {
-   "name": "svejseapparatet",
-   "names": [
-    "svejseapparat",
-    "svejseren",
-    "svejser"
-   ],
-   "here": "I et skab står et gammelt svejseapparat.",
-   "description": "Et gammelt svejseapparat i overraskende god stand. Det virker ikke under vand. Det er skruet fast til væggen med et par kærvskruer."
-  }
- },
- "exits": {
-  "cabin.corridor": {
-   "names": [
-    "skottet",
-    "skot",
-    "mørket",
-    "ud"
-   ],
-   "here": "Et skot fører ud i mørket."
-  },
-  "cabin.hatch": {
-   "names": [
-    "lugen",
-    "luge",
-    "op"
-   ],
-   "here": "Der er en tung luge i loftet."
-  },
-  "corridor.cabin": {
-   "names": [
-    "tilbage",
-    "kahytten"
-   ],
-   "here": "Et åbent skot fører tilbage til din kahyt."
-  },
-  "corridor.galley": {
-   "names": [
-    "døren til kabyssen"
-   ],
-   "here": "Et andet skot åbner ud til noget, der ligner en kabys."
-  },
-  "corridor.bridge": {
-   "names": [
-    "op",
-    "op ad trappen"
-   ],
-   "here": "Op ad trappen er broen."
-  },
-  "corridor.engine": {
-   "names": [
-    "ned",
-    "ned ad trappen"
-   ],
-   "here": "Ned ad trappen er maskinrummet."
-  },
-  "galley.corridor": {
-   "names": [
-    "tilbage",
-    "ud",
-    "døren"
-   ],
-   "here": "En dør fører tilbage ud til gangen."
-  },
-  "bridge.corridor": {
-   "names": [
-    "ned",
-    "tilbage",
-    "trappen"
-   ],
-   "here": "En trappe fører ned til gangen."
-  },
-  "bridge.captain": {
-   "names": [
-    "døren",
-    "dør",
-    "kaptajnens dør"
-   ],
-   "here": "En dør med et skilt: Kaptajn."
-  },
-  "captain.bridge": {
-   "names": [
-    "tilbage",
-    "ud",
-    "døren"
-   ],
-   "here": "Døren fører tilbage ud til broen."
-  },
-  "engine.corridor": {
-   "names": [
-    "tilbage",
-    "op",
-    "trappen"
-   ],
-   "here": "Trappen fører tilbage op til gangen."
-  }
- },
- "flags": {
-  "cabin:air_pocket": "Der har dannet sig en luftlomme omkring lugen."
- },
- "say": {
-  "key_seen": "Da du ser nærmere efter, finder du en lille nøgle klemt fast bag plakaten.",
-  "knife_seen": "Blandt rodet i skuffen ligger en bordkniv – det eneste, der er i ordentlig stand.",
-  "welder_unscrewed": "Med bordkniven løsner du skruerne én efter én, til svejseapparatet sidder løst.",
-  "welder_stuck": "Det sidder stadig skruet fast til væggen.",
-  "door_unlocked": "Nøglen drejer overraskende let. Kaptajnens dør er låst op.",
-  "door_locked": "Kaptajnens dør er låst.",
-  "hatch_locked": "Lugen er boltet fast udefra. Du må på en eller anden måde brænde dig gennem låsen.",
-  "air_pocket": "Du åbner ventilen. Ilten bobler op og danner en luftlomme omkring lugen.",
-  "air_already": "Der er allerede en luftlomme herinde.",
-  "oxygen_leaks": "Nej – gassen ville bare boble væk her.",
-  "welder_needs_air": "Svejseapparatet virker ikke under vand. Du skal først have noget luft omkring lugen.",
-  "hatch_welded": "I luftlommen brænder svejseapparatet sig gennem låsebolten. Lugen er fri!",
-  "welder_not_here": "Der er ikke noget at svejse her.",
-  "hint_torch_1": "Der er mørkt derude. Er der noget her, der giver lys?",
-  "hint_torch_2": "Tag lygten fra gulvet: sig tag lygten.",
-  "hint_key_1": "Et sted i gangen glimtede noget i lyset fra din lygte.",
-  "hint_key_2": "Kig på plakaten i gangen.",
-  "hint_key_3": "Kig på plakaten, og tag så nøglen.",
-  "hint_door_1": "En låst dør med et C på … og en nøgle med et C på.",
-  "hint_door_2": "Sig på broen: brug nøglen på døren.",
-  "hint_oxygen_1": "Kaptajnens kahyt har mere at byde på end gamle bøger.",
-  "hint_oxygen_2": "Tag ilttanken under kaptajnens skrivebord.",
-  "hint_knife_1": "Skuffen i kabyssen gemmer måske på noget brugbart.",
-  "hint_knife_2": "Kig på skuffen i kabyssen, og tag så kniven.",
-  "hint_welder_1": "Svejseapparatet i maskinrummet sidder fast med kærvskruer. Hvad har en flad kant?",
-  "hint_welder_2": "Sig i maskinrummet: brug kniven på svejseapparatet.",
-  "hint_take_welder": "Nu sidder svejseapparatet løst – tag det.",
-  "hint_air_1": "Et svejseapparat skal have luft for at virke. Hvor kunne der komme luft fra?",
-  "hint_air_2": "Sig i din kahyt: brug ilten på lugen.",
-  "hint_weld_1": "Nu er der luft omkring lugen. Brug svejseapparatet på lugen.",
-  "hint_out": "Lugen er åben – svøm op gennem lugen!"
- }
+ "room.cabin.name": "kahytten",
+ "room.cabin.names": [
+  "kahyt",
+  "det mørke rum",
+  "det første rum"
+ ],
+ "room.cabin.description": "Du er i en lille kahyt. Et blåligt lys siver ind gennem et lille rundt koøje, og væggene er af bart metal.",
+ "room.corridor.name": "gangen",
+ "room.corridor.names": [
+  "gang",
+  "korridoren",
+  "korridor"
+ ],
+ "room.corridor.description": "En mørk gang næsten uden udsmykning. Der er skotter på begge sider, og for enden fører en trappe op og ned.",
+ "room.galley.name": "kabyssen",
+ "room.galley.names": [
+  "kabys",
+  "køkkenet",
+  "køkken"
+ ],
+ "room.galley.description": "Skibets kabys. Gulvet er dækket af affald, gryder og pander ligger hulter til bulter langs væggen, og det rustne komfur har stegt sit sidste æg.",
+ "room.bridge.name": "broen",
+ "room.bridge.names": [
+  "bro",
+  "styrehuset",
+  "styrehus",
+  "ovenpå"
+ ],
+ "room.bridge.description": "Det her var broen – forenden er mast sammen, men bagest ruster en hel række håndtag og måleinstrumenter langsomt i det salte vand.",
+ "room.captain.name": "kaptajnens kahyt",
+ "room.captain.names": [
+  "kaptajnens kahyt",
+  "kaptajnens rum",
+  "kaptajnen"
+ ],
+ "room.captain.description": "En lidt større kahyt med et skrivebord boltet fast midt på gulvet. Det, der engang var bøger, ligger som en grå grød på gulvet. Oppe under loftet er der en lille luftlomme.",
+ "room.engine.name": "maskinrummet",
+ "room.engine.names": [
+  "maskinrum",
+  "motoren",
+  "nedenunder"
+ ],
+ "room.engine.description": "En bunke rustende maskineri. Selv vandet føles beskidt hernede.",
+ "room.outside.name": "det åbne hav",
+ "room.outside.names": [
+  "udenfor",
+  "havet"
+ ],
+ "room.outside.description": "Det åbne hav, med solen langt over dig.",
+ "item.torch.name": "lygten",
+ "item.torch.names": [
+  "lygte",
+  "lommelygten",
+  "lommelygte",
+  "lampen",
+  "lampe",
+  "lys"
+ ],
+ "item.torch.here": "Din lygte ligger på gulvet og kaster en svag lyskegle.",
+ "item.torch.description": "Din trofaste lygte. Du har haft den altid, og den har aldrig svigtet dig.",
+ "item.thing.name": "tingen",
+ "item.thing.names": [
+  "ting",
+  "tingen i hjørnet"
+ ],
+ "item.thing.here": "Der er en ting i hjørnet.",
+ "item.thing.description": "Det er en ting. Bedst ikke at tænke for meget over den.",
+ "item.plaque.name": "plakaten",
+ "item.plaque.names": [
+  "plakat",
+  "skiltet",
+  "skilt",
+  "tavlen"
+ ],
+ "item.plaque.here": "En stor plakat hænger ved siden af et af skotterne. Noget i hjørnet af den glimter i lyset fra din lygte.",
+ "item.plaque.description": "En gammel plakat: Først til at kæmpe for friheden!",
+ "item.key.name": "nøglen",
+ "item.key.names": [
+  "nøgle",
+  "den lille nøgle"
+ ],
+ "item.key.here": "En lille nøgle sidder klemt fast bag plakaten.",
+ "item.key.description": "En lille messingnøgle. Der er indgraveret et C i den.",
+ "item.drawer.name": "skuffen",
+ "item.drawer.names": [
+  "skuffe",
+  "bordet",
+  "bord"
+ ],
+ "item.drawer.here": "En skuffe i et af bordene står lidt åben.",
+ "item.drawer.description": "Sikke et rod.",
+ "item.knife.name": "bordkniven",
+ "item.knife.names": [
+  "bordkniv",
+  "kniven",
+  "kniv"
+ ],
+ "item.knife.here": "Det eneste i skuffen, der er i ordentlig stand, er en bordkniv.",
+ "item.knife.description": "En meget sløv kniv med en flad spids.",
+ "item.controls.name": "håndtagene",
+ "item.controls.names": [
+  "håndtag",
+  "styringen",
+  "rattet",
+  "ror"
+ ],
+ "item.controls.description": "Ingen af håndtagene kan rokkes, og ingen af lamperne lyser. Skibet er ikke ligefrem i topform.",
+ "item.panels.name": "målerne",
+ "item.panels.names": [
+  "målere",
+  "instrumenterne",
+  "instrumenter",
+  "panelerne"
+ ],
+ "item.panels.description": "Viserne i målerne står helt stille.",
+ "item.desk.name": "skrivebordet",
+ "item.desk.names": [
+  "skrivebord",
+  "kaptajnens skrivebord"
+ ],
+ "item.desk.description": "Skrivebordet er boltet fast i gulvet.",
+ "item.oxygen.name": "ilttanken",
+ "item.oxygen.names": [
+  "ilttank",
+  "ilten",
+  "ilt",
+  "tanken",
+  "flasken",
+  "iltflasken"
+ ],
+ "item.oxygen.here": "En ilttank ligger under skrivebordet.",
+ "item.oxygen.description": "En tank med ren ilt.",
+ "item.bottle.name": "flaskeskibet",
+ "item.bottle.names": [
+  "flaskeskib",
+  "buddelskibet",
+  "flasken med skibet"
+ ],
+ "item.bottle.here": "Et gammelt flaskeskib svæver oppe under loftet.",
+ "item.bottle.description": "Pudsigt, at det lille skib har klaret sig bedre end det, du er i.",
+ "item.welder.name": "svejseapparatet",
+ "item.welder.names": [
+  "svejseapparat",
+  "svejseren",
+  "svejser"
+ ],
+ "item.welder.here": "I et skab står et gammelt svejseapparat.",
+ "item.welder.description": "Et gammelt svejseapparat i overraskende god stand. Det virker ikke under vand. Det er skruet fast til væggen med et par kærvskruer.",
+ "exit.cabin.corridor.names": [
+  "skottet",
+  "skot",
+  "mørket",
+  "ud"
+ ],
+ "exit.cabin.corridor.here": "Et skot fører ud i mørket.",
+ "exit.cabin.hatch.names": [
+  "lugen",
+  "luge",
+  "op"
+ ],
+ "exit.cabin.hatch.here": "Der er en tung luge i loftet.",
+ "exit.corridor.cabin.names": [
+  "tilbage",
+  "kahytten"
+ ],
+ "exit.corridor.cabin.here": "Et åbent skot fører tilbage til din kahyt.",
+ "exit.corridor.galley.names": [
+  "døren til kabyssen"
+ ],
+ "exit.corridor.galley.here": "Et andet skot åbner ud til noget, der ligner en kabys.",
+ "exit.corridor.bridge.names": [
+  "op",
+  "op ad trappen"
+ ],
+ "exit.corridor.bridge.here": "Op ad trappen er broen.",
+ "exit.corridor.engine.names": [
+  "ned",
+  "ned ad trappen"
+ ],
+ "exit.corridor.engine.here": "Ned ad trappen er maskinrummet.",
+ "exit.galley.corridor.names": [
+  "tilbage",
+  "ud",
+  "døren"
+ ],
+ "exit.galley.corridor.here": "En dør fører tilbage ud til gangen.",
+ "exit.bridge.corridor.names": [
+  "ned",
+  "tilbage",
+  "trappen"
+ ],
+ "exit.bridge.corridor.here": "En trappe fører ned til gangen.",
+ "exit.bridge.captain.names": [
+  "døren",
+  "dør",
+  "kaptajnens dør"
+ ],
+ "exit.bridge.captain.here": "En dør med et skilt: Kaptajn.",
+ "exit.captain.bridge.names": [
+  "tilbage",
+  "ud",
+  "døren"
+ ],
+ "exit.captain.bridge.here": "Døren fører tilbage ud til broen.",
+ "exit.engine.corridor.names": [
+  "tilbage",
+  "op",
+  "trappen"
+ ],
+ "exit.engine.corridor.here": "Trappen fører tilbage op til gangen.",
+ "flag.cabin:air_pocket": "Der har dannet sig en luftlomme omkring lugen.",
+ "say.key_seen": "Da du ser nærmere efter, finder du en lille nøgle klemt fast bag plakaten.",
+ "say.knife_seen": "Blandt rodet i skuffen ligger en bordkniv – det eneste, der er i ordentlig stand.",
+ "say.welder_unscrewed": "Med bordkniven løsner du skruerne én efter én, til svejseapparatet sidder løst.",
+ "say.welder_stuck": "Det sidder stadig skruet fast til væggen.",
+ "say.door_unlocked": "Nøglen drejer overraskende let. Kaptajnens dør er låst op.",
+ "say.door_locked": "Kaptajnens dør er låst.",
+ "say.hatch_locked": "Lugen er boltet fast udefra. Du må på en eller anden måde brænde dig gennem låsen.",
+ "say.air_pocket": "Du åbner ventilen. Ilten bobler op og danner en luftlomme omkring lugen.",
+ "say.air_already": "Der er allerede en luftlomme herinde.",
+ "say.oxygen_leaks": "Nej – gassen ville bare boble væk her.",
+ "say.welder_needs_air": "Svejseapparatet virker ikke under vand. Du skal først have noget luft omkring lugen.",
+ "say.hatch_welded": "I luftlommen brænder svejseapparatet sig gennem låsebolten. Lugen er fri!",
+ "say.welder_not_here": "Der er ikke noget at svejse her.",
+ "say.hint_torch_1": "Der er mørkt derude. Er der noget her, der giver lys?",
+ "say.hint_torch_2": "Tag lygten fra gulvet: sig tag lygten.",
+ "say.hint_key_1": "Et sted i gangen glimtede noget i lyset fra din lygte.",
+ "say.hint_key_2": "Kig på plakaten i gangen.",
+ "say.hint_key_3": "Kig på plakaten, og tag så nøglen.",
+ "say.hint_door_1": "En låst dør med et C på … og en nøgle med et C på.",
+ "say.hint_door_2": "Sig på broen: brug nøglen på døren.",
+ "say.hint_oxygen_1": "Kaptajnens kahyt har mere at byde på end gamle bøger.",
+ "say.hint_oxygen_2": "Tag ilttanken under kaptajnens skrivebord.",
+ "say.hint_knife_1": "Skuffen i kabyssen gemmer måske på noget brugbart.",
+ "say.hint_knife_2": "Kig på skuffen i kabyssen, og tag så kniven.",
+ "say.hint_welder_1": "Svejseapparatet i maskinrummet sidder fast med kærvskruer. Hvad har en flad kant?",
+ "say.hint_welder_2": "Sig i maskinrummet: brug kniven på svejseapparatet.",
+ "say.hint_take_welder": "Nu sidder svejseapparatet løst – tag det.",
+ "say.hint_air_1": "Et svejseapparat skal have luft for at virke. Hvor kunne der komme luft fra?",
+ "say.hint_air_2": "Sig i din kahyt: brug ilten på lugen.",
+ "say.hint_weld_1": "Nu er der luft omkring lugen. Brug svejseapparatet på lugen.",
+ "say.hint_out": "Lugen er åben – svøm op gennem lugen!"
 }

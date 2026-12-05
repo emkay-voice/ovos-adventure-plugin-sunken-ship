@@ -11,8 +11,14 @@ LANGS = sorted(p.name for p in (ROOT / "locale").iterdir() if p.is_dir())
 PICTURES = {p.stem for p in (ROOT / "pictures").glob("*.svg")}
 
 
-def texts(lang):
+def flat(lang):
     return json.loads((ROOT / "locale" / lang / "adventure.json").read_text(encoding="utf-8"))
+
+
+def texts(lang):
+    """A language's texts as the engine uses them (the files keep flat keys, for OVOS Localize)."""
+    from ovos_skill_adventure.engine import nest
+    return nest(flat(lang))
 
 
 def exit_ids():
@@ -62,6 +68,8 @@ def _says(lang):
 
 @pytest.mark.parametrize("lang", LANGS)
 def test_every_language_has_every_text(lang):
+    assert not any(isinstance(v, dict) for v in flat(lang).values())      # flat, as OVOS Localize reads it
+    assert set(flat(lang)) == set(flat("en-US"))
     t, english = texts(lang), texts("en-US")
     assert t["title"] and t["names"] and t["about"] and t["intro"] and t["win"]
     assert set(t["rooms"]) == set(DATA["rooms"])
@@ -87,7 +95,7 @@ WALKTHROUGH = json.loads((Path(__file__).parent / "walkthroughs.json").read_text
 def test_the_game_can_be_won(lang):
     engine = pytest.importorskip("ovos_skill_adventure.engine")
     words_file = Path(engine.__file__).parent / "locale" / lang / "adventure.json"
-    words = json.loads(words_file.read_text(encoding="utf-8"))
+    words = engine.nest(json.loads(words_file.read_text(encoding="utf-8")))
     words["say"] = {k: (v[0] if isinstance(v, list) else v) for k, v in words["say"].items()}
     a = engine.Adventure("sunken-ship", DATA, texts(lang))
     g = a.new_game()
