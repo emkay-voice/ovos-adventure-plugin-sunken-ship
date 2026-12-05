@@ -44,7 +44,7 @@ def test_rules_name_what_exists():
     things, exits = set(DATA["items"]), exit_ids()
     for rule in DATA["actions"]:
         verb = next(v for v in ("look", "take", "use", "go") if v in rule)
-        assert rule[verb] in things | {"*"}, rule
+        assert rule[verb] in (set(DATA["rooms"]) if verb == "go" else things | {"*"}), rule
         if "on" in rule:
             assert rule["on"] in things | exits | {"*"}, rule
 
