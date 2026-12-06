@@ -12,6 +12,8 @@ and in 14 languages.
 
 ## Play
 
+Installing this adventure installs [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure) too, which plays it.
+
 Install it next to `ovos-skill-adventure`, and say:
 
 ```
