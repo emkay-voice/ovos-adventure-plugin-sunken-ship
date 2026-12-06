@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pip_spec": "ovos-adventure-plugin-sunken-ship",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Itsasontzi hondoratua",
+  "description": "Itsas hondoko ontzi hondakin batean harrapatuta: aurkitu irteera bat. Åke Forslunden Underwater Adventure-n oinarritua.",
+  "examples": [
+    "jolastu Itsasontzi hondoratua",
+    "hartu linterna",
+    "joan kanpora",
+    "begiratu kartela",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

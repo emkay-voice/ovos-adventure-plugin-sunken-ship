@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pip_spec": "ovos-adventure-plugin-sunken-ship",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "El barco hundido",
+  "description": "Atrapado en un pecio en el fondo del mar: encuentra una salida. Basado en Underwater Adventure de Åke Forslund.",
+  "examples": [
+    "juega a El barco hundido",
+    "coge la linterna",
+    "ve fuera",
+    "mira el cartel",
+    "ayuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "juego"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

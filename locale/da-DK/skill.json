@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pip_spec": "ovos-adventure-plugin-sunken-ship",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Det sunkne skib",
+  "description": "Fanget i et vrag på havets bund – find en vej ud. Bygget på Åke Forslunds Underwater Adventure.",
+  "examples": [
+    "spil Det sunkne skib",
+    "tag lygten",
+    "gå ud",
+    "kig på plakaten",
+    "hjælp"
+  ],
+  "tags": [
+    "emkay",
+    "eventyr",
+    "spil"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

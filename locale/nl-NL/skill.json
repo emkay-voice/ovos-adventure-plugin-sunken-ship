@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pip_spec": "ovos-adventure-plugin-sunken-ship",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Het gezonken schip",
+  "description": "Opgesloten in een wrak op de zeebodem – vind een uitweg. Gebaseerd op Underwater Adventure van Åke Forslund.",
+  "examples": [
+    "speel Het gezonken schip",
+    "pak de zaklamp",
+    "ga naar buiten",
+    "bekijk de poster",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

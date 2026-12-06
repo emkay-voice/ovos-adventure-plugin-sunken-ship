@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pip_spec": "ovos-adventure-plugin-sunken-ship",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Das versunkene Schiff",
+  "description": "Gefangen in einem Wrack am Meeresgrund – finde einen Weg hinaus. Nach Åke Forslunds Underwater Adventure.",
+  "examples": [
+    "spiel Das versunkene Schiff",
+    "nimm die taschenlampe",
+    "geh raus",
+    "untersuche das plakat",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

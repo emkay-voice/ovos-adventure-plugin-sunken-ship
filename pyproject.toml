@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-sunken-ship"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "The sunken ship: a voice adventure for ovos-skill-adventure - trapped in a wreck, find a way out. Based on Åke Forslund's Underwater Adventure. Made for Emkay."
 readme = "README.md"
 license = {text = "GPL-3.0-or-later"}
