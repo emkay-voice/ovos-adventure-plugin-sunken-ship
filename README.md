@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#0E4D64' width='50' height='50' style='vertical-align:bottom'/> The sunken ship
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png' card_color='#0E4D64' width='50' height='50' style='vertical-align:bottom'/> The sunken ship
 
 **Trapped in a wreck at the bottom of the sea – find a way out.** A voice adventure for
 [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure): seven places to explore,
