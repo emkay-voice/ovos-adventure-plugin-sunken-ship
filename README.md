@@ -49,6 +49,10 @@ the game in every language.
 
 #game #adventure #interactive-fiction #underwater #emkay
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship/issues).
+
 ## License
 
 GPL-3.0-or-later, like the game it is built on. Made by [emkay-voice](https://github.com/emkay-voice),
